@@ -49,7 +49,7 @@
   table{width:100%;border-collapse:collapse;font-size:14px}
   th{color:var(--muted);font-weight:600;font-size:12px;text-align:left;padding:8px;border-bottom:1px solid var(--line)}
   td{padding:10px 8px;border-bottom:1px solid var(--line)}
-  .n{text-align:right;font-variant-numeric:tabular-nums}
+  .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
   .tip{background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--muted);font-size:14px;margin-bottom:12px}
   .tip b{color:var(--text)}
   .empty{color:var(--muted);padding:26px 0;text-align:center}
@@ -73,35 +73,51 @@ const resTag = (r) => r ? `<span class="tag ${r}">${WORD[r]}</span>` : '';
 const resCorner = (r) => r ? `<span class="res ${r}">${WORD[r]}</span>` : '';
 const formTag = (f) => f && f.label ? `<span class="form ${f.label}" title="${esc(f.recent)}">${{Hot:'🔥 Hot',Cold:'❄ Cold',Steady:'Steady'}[f.label]}</span>` : '';
 
-let D, state = { tab: 'week', week: null };
-fetch('data.json?v=' + Date.now()).then(r => r.json()).then(d => { D = d; state.week = d.current_week; document.title = d.title; render(); })
-  .catch(() => { document.getElementById('app').innerHTML = '<div class="empty">Could not load this week\'s picks.</div>'; });
+const recOf = (ps) => { const r = { w: 0, l: 0, p: 0, units: 0 };
+  ps.forEach(p => { if (p.result === 'W') r.w++; else if (p.result === 'L') r.l++; else if (p.result === 'P') r.p++; if (p.result) r.units += p.units || 0; });
+  r.units = Math.round(r.units * 10) / 10; return r; };
+const graded = (ps) => ps.filter(p => p.result);
+const TABS = [['picks', "This Week's Picks"], ['season', 'This Season'], ['teasers', 'Teasers'], ['record', 'Track Record']];
+
+let D, state = { tab: 'picks', week: null };
+const fromHash = () => { const h = location.hash.slice(1); if (TABS.some(t => t[0] === h)) state.tab = h; };
+window.addEventListener('hashchange', () => { fromHash(); if (D) render(); });
+fetch('data.json?v=' + Date.now()).then(r => r.json()).then(d => {
+  D = d; document.title = d.title;
+  const done = D.by_week.filter(w => w.all.w + w.all.l + w.all.p > 0).map(w => w.week);
+  state.week = done.length ? done[done.length - 1] : d.current_week;
+  fromHash(); render();
+}).catch(() => { document.getElementById('app').innerHTML = '<div class="empty">Could not load this week\'s picks.</div>'; });
+
+function lastGradedWeeks(n) {
+  const ws = D.by_week.filter(w => w.all.w + w.all.l + w.all.p + w.teasers.w + w.teasers.l > 0).map(w => w.week);
+  return ws.slice(-n);
+}
 
 function render() {
   const app = document.getElementById('app'); app.innerHTML = '';
-  const head = state.tab === 'record' ? 'Track Record' : `Week ${state.week}`;
+  const head = { picks: `Week ${D.current_week}`, season: `${D.season} Season`, teasers: `Week ${state.week} Teasers`, record: 'Track Record' }[state.tab];
   app.append($(`<div><div class="kicker">${esc(D.title)} · ${D.season} season</div>
     <h1>${esc(head).replace(/(\d+)/, '<span class="acc">$1</span>')}</h1>
     <div class="meta">Updated ${esc(D.updated)}</div><div class="disclaimer">${esc(D.disclaimer)}</div></div>`));
   const tabs = $(`<div class="tabs"></div>`);
-  [['week', 'Picks'], ['teasers', 'Teasers'], ['record', 'Track record']].forEach(([k, label]) => {
+  TABS.forEach(([k, label]) => {
     const b = $(`<button class="tab ${state.tab === k ? 'on' : ''}">${label}</button>`);
-    b.onclick = () => { state.tab = k; render(); }; tabs.append(b);
+    b.onclick = () => { state.tab = k; history.replaceState(null, '', '#' + k); render(); }; tabs.append(b);
   });
   app.append(tabs);
-  if (state.tab !== 'record') {
+  if (state.tab === 'season' || state.tab === 'teasers') {
     const pills = $(`<div class="pills"></div>`);
     D.weeks.forEach(w => { const b = $(`<button class="pill ${w === state.week ? 'on' : ''}">W${w}</button>`); b.onclick = () => { state.week = w; render(); }; pills.append(b); });
     app.append(pills);
   }
-  ({ week: viewPicks, teasers: viewTeasers, record: viewRecord })[state.tab](app);
+  ({ picks: viewThisWeek, season: viewSeason, teasers: viewTeasers, record: viewRecord })[state.tab](app);
 }
 
-function viewPicks(app) {
-  const ps = D.plays.filter(p => p.week === state.week);
+function pickBlocks(app, ps, emptyTop, emptyLeans) {
   const top = ps.filter(p => p.strength === 'Top play'), leans = ps.filter(p => p.strength !== 'Top play');
   app.append($(`<div class="section">Top plays <small>our strongest signals</small></div>`));
-  if (!top.length) app.append($(`<div class="empty">No top plays this week.</div>`));
+  if (!top.length) app.append($(`<div class="empty">${emptyTop}</div>`));
   else {
     const g = $(`<div class="grid"></div>`);
     top.forEach(p => g.append($(`<div class="card top">${resCorner(p.result)}
@@ -110,10 +126,28 @@ function viewPicks(app) {
     app.append(g);
   }
   app.append($(`<div class="section">Leans <small>worth a look</small></div>`));
-  if (!leans.length) app.append($(`<div class="empty">No other leans this week.</div>`));
+  if (!leans.length) app.append($(`<div class="empty">${emptyLeans}</div>`));
   else app.append($(`<div class="card list">${leans.map(p => `<div class="item"><div>
-      <div class="p">${esc(p.pick)} <span class="s">· ${esc(p.game)}</span></div>
+      <div class="p">${esc(p.pick)} <span class="s">· ${esc(p.game)}${p.kickoff ? ' · ' + esc(p.kickoff) : ''}</span></div>
       <div class="s">${esc(p.label)}${p.reason && p.reason !== p.label ? ' · ' + esc(p.reason) : ''}</div></div>${resTag(p.result)}</div>`).join('')}</div>`));
+}
+
+function viewThisWeek(app) {
+  const ps = D.plays.filter(p => p.week === D.current_week);
+  const n = ps.length;
+  app.append($(`<div class="tip"><b>${n ? n + (n === 1 ? ' pick' : ' picks') + ' this week.' : 'No picks yet this week.'}</b> Lines and weather update through the weekend, so check back before kickoff. Teaser legs are on the Teasers tab.</div>`));
+  pickBlocks(app, ps, 'No top plays this week.', 'No leans this week.');
+}
+
+function viewSeason(app) {
+  const ps = D.plays.filter(p => p.week === state.week);
+  const r = recOf(ps);
+  if (r.w + r.l + r.p) app.append($(`<div class="stats">
+    <div class="stat"><div class="v">${recTxt(r)}</div><div class="l">Week ${state.week} · ${pct(r)} · <span class="${r.units >= 0 ? 'pos' : 'neg'}">${units(r.units)}</span></div></div>
+    <div class="stat"><div class="v" style="color:var(--accent)">${recTxt(recOf(ps.filter(p => p.strength === 'Top play')))}</div><div class="l">Top plays this week</div></div>
+  </div>`));
+  else if (ps.length) app.append($(`<div class="tip">Week ${state.week} picks haven't been graded yet.</div>`));
+  pickBlocks(app, ps, 'No top plays this week.', 'No leans this week.');
 }
 
 function viewTeasers(app) {
@@ -135,29 +169,32 @@ function viewTeasers(app) {
   }
 }
 
+function periodCards(weeks) {
+  const ps = D.plays.filter(p => weeks.includes(p.week));
+  const top = recOf(ps.filter(p => p.strength === 'Top play')), all = recOf(ps);
+  const tz = recOf(D.teaser_legs.filter(t => weeks.includes(t.week) && t.rate >= 0.76));
+  return `<div class="stats">
+    <div class="stat"><div class="v" style="color:var(--accent)">${recTxt(top)}</div><div class="l">Top plays · ${pct(top)} · <span class="${top.units >= 0 ? 'pos' : 'neg'}">${units(top.units)}</span></div></div>
+    <div class="stat"><div class="v">${recTxt(all)}</div><div class="l">All picks · ${pct(all)} · <span class="${all.units >= 0 ? 'pos' : 'neg'}">${units(all.units)}</span></div></div>
+    <div class="stat"><div class="v">${recTxt(tz)}</div><div class="l">Best teaser legs · ${pct(tz)}</div></div>
+  </div>`;
+}
+
 function viewRecord(app) {
-  const r = D.record;
-  app.append($(`<div class="stats">
-    <div class="stat"><div class="v" style="color:var(--accent)">${recTxt(r.top)}</div><div class="l">Top plays · ${pct(r.top)} · <span class="${r.top.units >= 0 ? 'pos' : 'neg'}">${units(r.top.units)}</span></div><div style="margin-top:8px">${formTag(r.top.form)}</div></div>
-    <div class="stat"><div class="v">${recTxt(r.all)}</div><div class="l">All picks · ${pct(r.all)} · <span class="${r.all.units >= 0 ? 'pos' : 'neg'}">${units(r.all.units)}</span></div><div style="margin-top:8px">${formTag(r.all.form)}</div></div>
-    <div class="stat"><div class="v">${recTxt(r.teasers)}</div><div class="l">Best teaser legs · ${pct(r.teasers)}</div><div style="margin-top:8px">${formTag(r.teasers.form)}</div></div>
-  </div>`));
-  app.append($(`<div class="meta" style="margin-bottom:12px">Units assume 1 unit on each pick at the listed price. Hot or cold means 60%+ wins or losses over the last 10 results. It shows recent form, not a prediction.</div>`));
-  const types = (D.by_type || []).filter(t => t.w + t.l + t.p > 0);
-  if (types.length) {
-    app.append($(`<div class="section">By pick type <small>season record and recent form</small></div>`));
-    app.append($(`<div class="card"><table><thead><tr><th>Pick type</th><th class="n">Record</th><th class="n">Win %</th><th class="n">Recent</th><th class="n">Form</th></tr></thead><tbody>
-      ${types.map(t => `<tr><td>${esc(t.label)}</td><td class="n">${recTxt(t)}</td><td class="n">${pct(t)}</td>
-        <td class="n mut">${esc(t.form && t.form.recent ? t.form.recent : '—')}</td><td class="n">${formTag(t.form) || '<span class="mut">—</span>'}</td></tr>`).join('')}
-    </tbody></table></div>`));
-    app.append($(`<div class="section">By week</div>`));
-  }
-  const rows = D.by_week.filter(w => w.all.w + w.all.l + w.all.p + w.teasers.w + w.teasers.l > 0).reverse();
-  if (!rows.length) { app.append($(`<div class="empty">No graded picks yet.</div>`)); return; }
-  app.append($(`<div class="card"><table><thead><tr><th>Week</th><th class="n">Top plays</th><th class="n">All picks</th><th class="n">Units</th><th class="n">Teaser legs</th></tr></thead><tbody>
-    ${rows.map(w => `<tr><td>Week ${w.week}</td><td class="n">${recTxt(w.top)}</td><td class="n">${recTxt(w.all)}</td>
-      <td class="n ${w.all.units > 0 ? 'pos' : w.all.units < 0 ? 'neg' : 'mut'}">${units(w.all.units)}</td><td class="n">${recTxt(w.teasers)}</td></tr>`).join('')}
+  const lw = lastGradedWeeks(1), lm = lastGradedWeeks(4);
+  if (!lw.length) { app.append($(`<div class="empty">No graded picks yet.</div>`)); return; }
+  app.append($(`<div class="section">Last week <small>Week ${lw[0]}</small></div>`));
+  app.append($(periodCards(lw)));
+  app.append($(`<div class="section">Last month <small>Weeks ${lm[0]} to ${lm[lm.length - 1]}</small></div>`));
+  app.append($(periodCards(lm)));
+  const streak = (t) => { const m = /(\d+)-(\d+)/.exec(t.form && t.form.recent || ''); return m ? +m[1] / (+m[1] + +m[2]) : 0; };
+  const hot = (D.by_type || []).filter(t => t.form && t.form.label === 'Hot').sort((a, b) => streak(b) - streak(a));
+  app.append($(`<div class="section">Hottest pick types <small>won 60% or more of their last 10</small></div>`));
+  if (!hot.length) app.append($(`<div class="empty">No pick types on a hot streak right now.</div>`));
+  else app.append($(`<div class="card"><table><thead><tr><th>Pick type</th><th class="n">Hot streak</th><th class="n">Season</th></tr></thead><tbody>
+    ${hot.map(t => `<tr><td>${esc(t.label)} ${formTag(t.form)}</td><td class="n">${esc(t.form.recent)}</td><td class="n mut">${recTxt(t)}</td></tr>`).join('')}
   </tbody></table></div>`));
+  app.append($(`<div class="meta" style="margin-top:12px">Units assume 1 unit on each pick at the listed price. A hot streak shows recent results, not a prediction.</div>`));
 }
 </script>
 </body>
