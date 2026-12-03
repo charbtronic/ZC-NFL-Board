@@ -1,7 +1,7 @@
 {
  "title": "Model Board",
  "disclaimer": "Picks come from many models voting on each game, built on decades of NFL results. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 3, 2026 2:38 PM EST",
+ "updated": "Dec 3, 2026 2:39 PM EST",
  "season": 2026,
  "current_week": 13,
  "weeks": [
@@ -172,6 +172,19 @@
   },
   {
    "week": 3,
+   "game": "TEN @ NYG",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "Under 37.5",
+   "result": "W",
+   "strength": "Pick",
+   "families": [
+    "Injuries",
+    "Line movement"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 3,
    "game": "ARI @ SF",
    "kickoff": "Sun 4:05 PM",
    "pick": "Under 48.5",
@@ -191,19 +204,6 @@
    "strength": "Pick",
    "families": [
     "Injuries"
-   ],
-   "units": 0.91
-  },
-  {
-   "week": 3,
-   "game": "TEN @ NYG",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "Under 37.5",
-   "result": "W",
-   "strength": "Pick",
-   "families": [
-    "Injuries",
-    "Line movement"
    ],
    "units": 0.91
   },
@@ -335,6 +335,18 @@
   },
   {
    "week": 5,
+   "game": "DEN @ LAC",
+   "kickoff": "Sun 4:05 PM",
+   "pick": "Over 42.5",
+   "result": "L",
+   "strength": "Pick",
+   "families": [
+    "Injuries"
+   ],
+   "units": -1.0
+  },
+  {
+   "week": 5,
    "game": "DET @ ARI",
    "kickoff": "Sun 4:25 PM",
    "pick": "Over 55.5",
@@ -371,18 +383,6 @@
     "Turnover luck"
    ],
    "units": 0.91
-  },
-  {
-   "week": 5,
-   "game": "DEN @ LAC",
-   "kickoff": "Sun 4:05 PM",
-   "pick": "Over 42.5",
-   "result": "L",
-   "strength": "Pick",
-   "families": [
-    "Injuries"
-   ],
-   "units": -1.0
   },
   {
    "week": 6,
@@ -474,19 +474,6 @@
   },
   {
    "week": 7,
-   "game": "KC @ SEA",
-   "kickoff": "Sun 8:20 PM",
-   "pick": "Over 43.5",
-   "result": "L",
-   "strength": "Pick",
-   "families": [
-    "Injuries",
-    "Long road trips"
-   ],
-   "units": -1.0
-  },
-  {
-   "week": 7,
    "game": "TB @ CAR",
    "kickoff": "Sun 1:00 PM",
    "pick": "Over 44.5",
@@ -509,6 +496,33 @@
     "Pass protection"
    ],
    "units": 0.91
+  },
+  {
+   "week": 7,
+   "game": "KC @ SEA",
+   "kickoff": "Sun 8:20 PM",
+   "pick": "Over 43.5",
+   "result": "L",
+   "strength": "Pick",
+   "families": [
+    "Injuries",
+    "Long road trips"
+   ],
+   "units": -1.0
+  },
+  {
+   "week": 8,
+   "game": "CAR @ GB",
+   "kickoff": "Thu 8:15 PM",
+   "pick": "Over 47.5",
+   "result": "L",
+   "strength": "Pick",
+   "families": [
+    "Injuries",
+    "Line movement",
+    "Pace"
+   ],
+   "units": -1.0
   },
   {
    "week": 8,
@@ -549,56 +563,6 @@
    "units": 0.91
   },
   {
-   "week": 8,
-   "game": "CAR @ GB",
-   "kickoff": "Thu 8:15 PM",
-   "pick": "Over 47.5",
-   "result": "L",
-   "strength": "Pick",
-   "families": [
-    "Injuries",
-    "Line movement",
-    "Pace"
-   ],
-   "units": -1.0
-  },
-  {
-   "week": 9,
-   "game": "LAR @ WSH",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "LAR -4.5",
-   "result": "W",
-   "strength": "Pick",
-   "families": [
-    "Schedule spots"
-   ],
-   "units": 0.91
-  },
-  {
-   "week": 9,
-   "game": "NYJ @ KC",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "KC -8.5",
-   "result": "W",
-   "strength": "Pick",
-   "families": [
-    "Team form"
-   ],
-   "units": 0.91
-  },
-  {
-   "week": 9,
-   "game": "BUF @ MIN",
-   "kickoff": "Mon 8:15 PM",
-   "pick": "BUF -3.5",
-   "result": "W",
-   "strength": "Pick",
-   "families": [
-    "Team form"
-   ],
-   "units": 0.91
-  },
-  {
    "week": 9,
    "game": "DEN @ CAR",
    "kickoff": "Sun 1:00 PM",
@@ -615,6 +579,18 @@
    "week": 9,
    "game": "LAR @ WSH",
    "kickoff": "Sun 1:00 PM",
+   "pick": "LAR -4.5",
+   "result": "W",
+   "strength": "Pick",
+   "families": [
+    "Schedule spots"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 9,
+   "game": "LAR @ WSH",
+   "kickoff": "Sun 1:00 PM",
    "pick": "Over 47.5",
    "result": "L",
    "strength": "Pick",
@@ -628,6 +604,18 @@
    "week": 9,
    "game": "NYJ @ KC",
    "kickoff": "Sun 1:00 PM",
+   "pick": "KC -8.5",
+   "result": "W",
+   "strength": "Pick",
+   "families": [
+    "Team form"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 9,
+   "game": "NYJ @ KC",
+   "kickoff": "Sun 1:00 PM",
    "pick": "Over 47.5",
    "result": "L",
    "strength": "Pick",
@@ -636,6 +624,18 @@
     "Line movement"
    ],
    "units": -1.0
+  },
+  {
+   "week": 9,
+   "game": "BUF @ MIN",
+   "kickoff": "Mon 8:15 PM",
+   "pick": "BUF -3.5",
+   "result": "W",
+   "strength": "Pick",
+   "families": [
+    "Team form"
+   ],
+   "units": 0.91
   },
   {
    "week": 10,
@@ -659,19 +659,6 @@
    "strength": "Pick",
    "families": [
     "Windy games"
-   ],
-   "units": -1.0
-  },
-  {
-   "week": 10,
-   "game": "PIT @ CIN",
-   "kickoff": "Sun 8:20 PM",
-   "pick": "Under 49.5",
-   "result": "L",
-   "strength": "Pick",
-   "families": [
-    "Division games",
-    "Totals far from average"
    ],
    "units": -1.0
   },
@@ -712,6 +699,19 @@
    "units": 0.91
   },
   {
+   "week": 10,
+   "game": "PIT @ CIN",
+   "kickoff": "Sun 8:20 PM",
+   "pick": "Under 49.5",
+   "result": "L",
+   "strength": "Pick",
+   "families": [
+    "Division games",
+    "Totals far from average"
+   ],
+   "units": -1.0
+  },
+  {
    "week": 11,
    "game": "ARI @ KC",
    "kickoff": "Sun 1:00 PM",
@@ -737,6 +737,20 @@
   },
   {
    "week": 11,
+   "game": "TEN @ DAL",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "Over 54.5",
+   "result": "W",
+   "strength": "Pick",
+   "families": [
+    "Injuries",
+    "Line movement",
+    "Pace"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 11,
    "game": "LV @ DEN",
    "kickoff": "Sun 4:25 PM",
    "pick": "Under 41.5",
@@ -758,20 +772,6 @@
    "families": [
     "Totals far from average",
     "Windy games"
-   ],
-   "units": 0.91
-  },
-  {
-   "week": 11,
-   "game": "TEN @ DAL",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "Over 54.5",
-   "result": "W",
-   "strength": "Pick",
-   "families": [
-    "Injuries",
-    "Line movement",
-    "Pace"
    ],
    "units": 0.91
   },
@@ -839,6 +839,31 @@
   },
   {
    "week": 12,
+   "game": "ATL @ MIN",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "Over 41.5",
+   "result": "W",
+   "strength": "Pick",
+   "families": [
+    "Injuries"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 12,
+   "game": "LV @ CLE",
+   "kickoff": "Sun 8:20 PM",
+   "pick": "Under 36.5",
+   "result": "W",
+   "strength": "Pick",
+   "families": [
+    "Injuries",
+    "Line movement"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 12,
    "game": "SEA @ SF",
    "kickoff": "Sun 4:25 PM",
    "pick": "Under 40.5",
@@ -875,31 +900,6 @@
     "Injuries"
    ],
    "units": -1.0
-  },
-  {
-   "week": 12,
-   "game": "ATL @ MIN",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "Over 41.5",
-   "result": "W",
-   "strength": "Pick",
-   "families": [
-    "Injuries"
-   ],
-   "units": 0.91
-  },
-  {
-   "week": 12,
-   "game": "LV @ CLE",
-   "kickoff": "Sun 8:20 PM",
-   "pick": "Under 36.5",
-   "result": "W",
-   "strength": "Pick",
-   "families": [
-    "Injuries",
-    "Line movement"
-   ],
-   "units": 0.91
   },
   {
    "week": 13,
