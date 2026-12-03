@@ -240,11 +240,13 @@ function viewRecord(app) {
   app.append($(`<div class="section">Last month <small>Weeks ${lm[0]} to ${lm[lm.length - 1]}</small></div>`));
   app.append($(periodCards(lm)));
   const streak = (t) => { const m = /(\d+)-(\d+)/.exec(t.form && t.form.recent || ''); return m ? +m[1] / (+m[1] + +m[2]) : 0; };
-  const hot = (D.by_type || []).filter(t => t.form && t.form.label === 'Hot').sort((a, b) => streak(b) - streak(a));
-  app.append($(`<div class="section">Hottest pick types <small>won 60% or more of their last 10</small></div>`));
+  const shown = (t) => { const r = (t.form && t.form.recent) || ''; return /last \d+/.test(r) && streak(t) >= 0.7 ? r.replace(/ last \d+$/, '') : ((t.form && t.form.run) >= 4 ? t.form.run + '-0' : ''); };
+  const pctOf = (s) => { const m = /(\d+)-(\d+)/.exec(s); return m ? +m[1] / (+m[1] + +m[2]) : 0; };
+  const hot = (D.by_type || []).filter(t => shown(t)).sort((a, b) => pctOf(shown(b)) - pctOf(shown(a)) || parseInt(shown(b)) - parseInt(shown(a)));
+  app.append($(`<div class="section">Hottest pick types</div>`));
   if (!hot.length) app.append($(`<div class="empty">No pick types on a hot streak right now.</div>`));
   else app.append($(`<div class="card"><table><thead><tr><th>Pick type</th><th class="n">Hot streak</th><th class="n">Season</th></tr></thead><tbody>
-    ${hot.map(t => `<tr><td>${esc(t.label)} ${formTag(t.form)}</td><td class="n">${esc(t.form.recent)}</td><td class="n mut">${recTxt(t)}</td></tr>`).join('')}
+    ${hot.map(t => `<tr><td>${esc(t.label)} ${formTag({ label: 'Hot', recent: t.form.recent })}</td><td class="n">${esc(shown(t))}</td><td class="n mut">${recTxt(t)}</td></tr>`).join('')}
   </tbody></table></div>`));
   app.append($(`<div class="meta" style="margin-top:12px">A hot streak shows recent results, not a prediction.</div>`));
   if (HIST && HIST.seasons && HIST.seasons.length) {
