@@ -114,19 +114,10 @@ function render() {
   ({ picks: viewThisWeek, season: viewSeason, teasers: viewTeasers, record: viewRecord })[state.tab](app);
 }
 
-function pickBlocks(app, ps, emptyTop, emptyLeans) {
-  const top = ps.filter(p => p.strength === 'Top play'), leans = ps.filter(p => p.strength !== 'Top play');
-  app.append($(`<div class="section">Top plays <small>our strongest signals</small></div>`));
-  if (!top.length) app.append($(`<div class="empty">${emptyTop}</div>`));
-  else {
-    const g = $(`<div class="grid"></div>`);
-    top.forEach(p => g.append($(`<div class="card top">${resCorner(p.result)}
-      <div class="pick">${esc(p.pick)}</div><div class="game">${esc(p.game)}${p.kickoff ? ' · ' + esc(p.kickoff) : ''}</div></div>`)));
-    app.append(g);
-  }
-  app.append($(`<div class="section">Leans <small>worth a look</small></div>`));
-  if (!leans.length) app.append($(`<div class="empty">${emptyLeans}</div>`));
-  else app.append($(`<div class="card list">${leans.map(p => `<div class="item"><div>
+function pickBlocks(app, ps, empty) {
+  app.append($(`<div class="section">Picks of the Week</div>`));
+  if (!ps.length) { app.append($(`<div class="empty">${empty}</div>`)); return; }
+  app.append($(`<div class="card list">${ps.map(p => `<div class="item"><div>
       <div class="p">${esc(p.pick)}</div>
       <div class="s">${esc(p.game)}${p.kickoff ? ' · ' + esc(p.kickoff) : ''}</div></div>${resTag(p.result)}</div>`).join('')}</div>`));
 }
@@ -135,18 +126,17 @@ function viewThisWeek(app) {
   const ps = D.plays.filter(p => p.week === D.current_week);
   const n = ps.length;
   app.append($(`<div class="tip"><b>${n ? n + (n === 1 ? ' pick' : ' picks') + ' this week.' : 'No picks yet this week.'}</b> Lines and weather update through the weekend, so check back before kickoff. Teaser legs are on the Teasers tab.</div>`));
-  pickBlocks(app, ps, 'No top plays this week.', 'No leans this week.');
+  pickBlocks(app, ps, 'No picks yet this week.');
 }
 
 function viewSeason(app) {
   const ps = D.plays.filter(p => p.week === state.week);
   const r = recOf(ps);
   if (r.w + r.l + r.p) app.append($(`<div class="stats">
-    <div class="stat"><div class="v">${recTxt(r)}</div><div class="l">Week ${state.week} · ${pct(r)} · <span class="${r.units >= 0 ? 'pos' : 'neg'}">${units(r.units)}</span></div></div>
-    <div class="stat"><div class="v" style="color:var(--accent)">${recTxt(recOf(ps.filter(p => p.strength === 'Top play')))}</div><div class="l">Top plays this week</div></div>
+    <div class="stat"><div class="v">${recTxt(r)}</div><div class="l">Week ${state.week} · ${pct(r)}</div></div>
   </div>`));
   else if (ps.length) app.append($(`<div class="tip">Week ${state.week} picks haven't been graded yet.</div>`));
-  pickBlocks(app, ps, 'No top plays this week.', 'No leans this week.');
+  pickBlocks(app, ps, 'No picks this week.');
 }
 
 const teaseTxt = (t) => t.from ? `Teased from ${t.from} to ${t.pick}` : (t.reason || '');
@@ -170,12 +160,10 @@ function viewTeasers(app) {
 }
 
 function periodCards(weeks) {
-  const ps = D.plays.filter(p => weeks.includes(p.week));
-  const top = recOf(ps.filter(p => p.strength === 'Top play')), all = recOf(ps);
+  const all = recOf(D.plays.filter(p => weeks.includes(p.week)));
   const tz = recOf(D.teaser_legs.filter(t => weeks.includes(t.week) && t.rate >= 0.76));
   return `<div class="stats">
-    <div class="stat"><div class="v" style="color:var(--accent)">${recTxt(top)}</div><div class="l">Top plays · ${pct(top)} · <span class="${top.units >= 0 ? 'pos' : 'neg'}">${units(top.units)}</span></div></div>
-    <div class="stat"><div class="v">${recTxt(all)}</div><div class="l">All picks · ${pct(all)} · <span class="${all.units >= 0 ? 'pos' : 'neg'}">${units(all.units)}</span></div></div>
+    <div class="stat"><div class="v" style="color:var(--accent)">${recTxt(all)}</div><div class="l">Picks of the Week · ${pct(all)}</div></div>
     <div class="stat"><div class="v">${recTxt(tz)}</div><div class="l">Best teaser legs · ${pct(tz)}</div></div>
   </div>`;
 }
@@ -194,7 +182,7 @@ function viewRecord(app) {
   else app.append($(`<div class="card"><table><thead><tr><th>Pick type</th><th class="n">Hot streak</th><th class="n">Season</th></tr></thead><tbody>
     ${hot.map(t => `<tr><td>${esc(t.label)} ${formTag(t.form)}</td><td class="n">${esc(t.form.recent)}</td><td class="n mut">${recTxt(t)}</td></tr>`).join('')}
   </tbody></table></div>`));
-  app.append($(`<div class="meta" style="margin-top:12px">Units assume 1 unit on each pick at the listed price. A hot streak shows recent results, not a prediction.</div>`));
+  app.append($(`<div class="meta" style="margin-top:12px">A hot streak shows recent results, not a prediction.</div>`));
 }
 </script>
 </body>
