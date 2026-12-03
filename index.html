@@ -233,7 +233,8 @@ function viewRecord(app) {
   const sp = D.plays.filter(p => !isTot(p)), tot = D.plays.filter(isTot);
   const card = (r, label, accent) => `<div class="stat"><div class="v"${accent ? ' style="color:var(--accent)"' : ''}>${recTxt(r)}</div><div class="l">${label} · ${pct(r)}</div></div>`;
   app.append($(`<div class="section">${D.season} season</div>`));
-  app.append($(`<div class="stats">${card(recOf(sp), 'Against the spread', true)}${card(recOf(tot), 'Over/Unders', true)}</div>`));
+  const tz = recOf(D.teaser_legs.filter(t => t.rate >= 0.76));
+  app.append($(`<div class="stats">${card(recOf(D.plays), 'All picks', true)}${card(recOf(sp), 'Against the spread', true)}${card(recOf(tot), 'Over/Unders', true)}${card(tz, 'Best teaser legs', true)}</div>`));
   app.append($(`<div class="section">Last week <small>Week ${lw[0]}</small></div>`));
   app.append($(periodCards(lw)));
   app.append($(`<div class="section">Last month <small>Weeks ${lm[0]} to ${lm[lm.length - 1]}</small></div>`));
