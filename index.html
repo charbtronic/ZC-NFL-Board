@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Model Board</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#0b1018;--surface:#121a25;--surface2:#182231;--line:#223044;--text:#e8eef5;--muted:#8a99ad;--accent:#3fd0f0;--win:#3ecf6e;--loss:#ff5d5d}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  .wrap{max-width:860px;margin:0 auto;padding:28px 18px 60px}
+  .kicker{color:var(--muted);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+  h1{font:800 48px/1 'Barlow Condensed',sans-serif;margin:6px 0 4px}
+  h1 .acc{color:var(--accent)}
+  .meta{color:var(--muted);font-size:13px}
+  .disclaimer{margin:14px 0 0;color:var(--muted);font-size:13px}
+  .tabs{display:flex;gap:22px;border-bottom:1px solid var(--line);margin:22px 0 14px;overflow-x:auto}
+  .tab{background:none;border:0;color:var(--muted);font:600 14px Inter,sans-serif;padding:10px 0;cursor:pointer;white-space:nowrap;border-bottom:2px solid transparent}
+  .tab.on{color:var(--text);border-bottom-color:var(--accent)}
+  .pills{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 18px}
+  .pill{background:var(--surface);border:1px solid var(--line);color:var(--muted);border-radius:7px;padding:5px 10px;font:600 12px Inter,sans-serif;cursor:pointer}
+  .pill.on{background:var(--accent);border-color:var(--accent);color:#04141a}
+  .section{font:700 22px 'Barlow Condensed',sans-serif;margin:22px 0 10px;display:flex;align-items:baseline;gap:10px}
+  .section small{font:500 13px Inter,sans-serif;color:var(--muted)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;position:relative}
+  .card.top{border-color:#2a5566}
+  .pick{font:700 26px/1.1 'Barlow Condensed',sans-serif;letter-spacing:.01em;padding-right:52px}
+  .game{color:var(--muted);font-size:13px;margin-top:2px}
+  .why{margin-top:10px;font-size:14px}
+  .why b{font-weight:600}
+  .res{position:absolute;top:14px;right:14px;font:700 12px Inter,sans-serif;border-radius:6px;padding:3px 8px}
+  .W{background:rgba(62,207,110,.15);color:var(--win)}
+  .L{background:rgba(255,93,93,.15);color:var(--loss)}
+  .P{background:rgba(138,153,173,.15);color:var(--muted)}
+  .list .item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 0;border-top:1px solid var(--line)}
+  .list .item:first-child{border-top:0}
+  .item .p{font-weight:600}
+  .item .s{color:var(--muted);font-size:13px}
+  .tag{font:700 11px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;border-radius:6px;padding:3px 7px;white-space:nowrap}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:8px}
+  .stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .stat .v{font:800 34px/1 'Barlow Condensed',sans-serif}
+  .stat .l{color:var(--muted);font-size:13px;margin-top:4px}
+  .pos{color:var(--win)} .neg{color:var(--loss)} .mut{color:var(--muted)}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th{color:var(--muted);font-weight:600;font-size:12px;text-align:left;padding:8px;border-bottom:1px solid var(--line)}
+  td{padding:10px 8px;border-bottom:1px solid var(--line)}
+  .n{text-align:right;font-variant-numeric:tabular-nums}
+  .tip{background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--muted);font-size:14px;margin-bottom:12px}
+  .tip b{color:var(--text)}
+  .empty{color:var(--muted);padding:26px 0;text-align:center}
+  .form{font:700 11px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:3px 9px;white-space:nowrap}
+  .form.Hot{background:rgba(255,140,66,.16);color:#ff9b5a}
+  .form.Cold{background:rgba(90,170,255,.16);color:#7fbfff}
+  .form.Steady{background:rgba(138,153,173,.15);color:var(--muted)}
+  @media (max-width:600px){h1{font-size:40px}}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"><div class="empty">Loading…</div></div>
+<script>
+const $ = (h) => { const t = document.createElement('template'); t.innerHTML = h.trim(); return t.content.firstChild; };
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const recTxt = (r) => r.w + r.l + r.p ? `${r.w}-${r.l}${r.p ? '-' + r.p : ''}` : '0-0';
+const pct = (r) => r.w + r.l ? Math.round(100 * r.w / (r.w + r.l)) + '%' : '—';
+const units = (u) => (u > 0 ? '+' : '') + Number(u).toFixed(1) + 'u';
+const WORD = { W: 'Win', L: 'Loss', P: 'Push' };
+const resTag = (r) => r ? `<span class="tag ${r}">${WORD[r]}</span>` : '';
+const resCorner = (r) => r ? `<span class="res ${r}">${WORD[r]}</span>` : '';
+const formTag = (f) => f && f.label ? `<span class="form ${f.label}" title="${esc(f.recent)}">${{Hot:'🔥 Hot',Cold:'❄ Cold',Steady:'Steady'}[f.label]}</span>` : '';
+
+let D, state = { tab: 'week', week: null };
+fetch('data.json?v=' + Date.now()).then(r => r.json()).then(d => { D = d; state.week = d.current_week; document.title = d.title; render(); })
+  .catch(() => { document.getElementById('app').innerHTML = '<div class="empty">Could not load this week\'s picks.</div>'; });
+
+function render() {
+  const app = document.getElementById('app'); app.innerHTML = '';
+  const head = state.tab === 'record' ? 'Track Record' : `Week ${state.week}`;
+  app.append($(`<div><div class="kicker">${esc(D.title)} · ${D.season} season</div>
+    <h1>${esc(head).replace(/(\d+)/, '<span class="acc">$1</span>')}</h1>
+    <div class="meta">Updated ${esc(D.updated)}</div><div class="disclaimer">${esc(D.disclaimer)}</div></div>`));
+  const tabs = $(`<div class="tabs"></div>`);
+  [['week', 'Picks'], ['teasers', 'Teasers'], ['record', 'Track record']].forEach(([k, label]) => {
+    const b = $(`<button class="tab ${state.tab === k ? 'on' : ''}">${label}</button>`);
+    b.onclick = () => { state.tab = k; render(); }; tabs.append(b);
+  });
+  app.append(tabs);
+  if (state.tab !== 'record') {
+    const pills = $(`<div class="pills"></div>`);
+    D.weeks.forEach(w => { const b = $(`<button class="pill ${w === state.week ? 'on' : ''}">W${w}</button>`); b.onclick = () => { state.week = w; render(); }; pills.append(b); });
+    app.append(pills);
+  }
+  ({ week: viewPicks, teasers: viewTeasers, record: viewRecord })[state.tab](app);
+}
+
+function viewPicks(app) {
+  const ps = D.plays.filter(p => p.week === state.week);
+  const top = ps.filter(p => p.strength === 'Top play'), leans = ps.filter(p => p.strength !== 'Top play');
+  app.append($(`<div class="section">Top plays <small>our strongest signals</small></div>`));
+  if (!top.length) app.append($(`<div class="empty">No top plays this week.</div>`));
+  else {
+    const g = $(`<div class="grid"></div>`);
+    top.forEach(p => g.append($(`<div class="card top">${resCorner(p.result)}
+      <div class="pick">${esc(p.pick)}</div><div class="game">${esc(p.game)}${p.kickoff ? ' · ' + esc(p.kickoff) : ''}</div>
+      <div class="why"><b>${esc(p.label)}.</b> ${p.reason && p.reason !== p.label ? esc(p.reason) + '.' : ''}</div></div>`)));
+    app.append(g);
+  }
+  app.append($(`<div class="section">Leans <small>worth a look</small></div>`));
+  if (!leans.length) app.append($(`<div class="empty">No other leans this week.</div>`));
+  else app.append($(`<div class="card list">${leans.map(p => `<div class="item"><div>
+      <div class="p">${esc(p.pick)} <span class="s">· ${esc(p.game)}</span></div>
+      <div class="s">${esc(p.label)}${p.reason && p.reason !== p.label ? ' · ' + esc(p.reason) : ''}</div></div>${resTag(p.result)}</div>`).join('')}</div>`));
+}
+
+function viewTeasers(app) {
+  const legs = D.teaser_legs.filter(t => t.week === state.week);
+  const best = legs.filter(t => t.rate >= 0.76), more = legs.filter(t => t.rate < 0.76);
+  app.append($(`<div class="tip"><b>How to use these:</b> a 6 point teaser moves each line 6 points in your favor, and every leg has to win. Pair 2 or 3 of these, never two from the same game.</div>`));
+  app.append($(`<div class="section">Best teaser legs</div>`));
+  if (!best.length) app.append($(`<div class="empty">None this week.</div>`));
+  else {
+    const g = $(`<div class="grid"></div>`);
+    best.forEach(t => g.append($(`<div class="card top">${resCorner(t.result)}<div class="pick">${esc(t.pick)}</div>
+      <div class="game">${esc(t.game)}${t.kickoff ? ' · ' + esc(t.kickoff) : ''}</div><div class="why">${esc(t.reason)}</div></div>`)));
+    app.append(g);
+  }
+  if (more.length) {
+    app.append($(`<div class="section">Also good in a teaser <small>best with 3 or more legs</small></div>`));
+    app.append($(`<div class="card list">${more.map(t => `<div class="item"><div><div class="p">${esc(t.pick)} <span class="s">· ${esc(t.game)}</span></div>
+      <div class="s">${esc(t.label)}</div></div>${resTag(t.result)}</div>`).join('')}</div>`));
+  }
+}
+
+function viewRecord(app) {
+  const r = D.record;
+  app.append($(`<div class="stats">
+    <div class="stat"><div class="v" style="color:var(--accent)">${recTxt(r.top)}</div><div class="l">Top plays · ${pct(r.top)} · <span class="${r.top.units >= 0 ? 'pos' : 'neg'}">${units(r.top.units)}</span></div><div style="margin-top:8px">${formTag(r.top.form)}</div></div>
+    <div class="stat"><div class="v">${recTxt(r.all)}</div><div class="l">All picks · ${pct(r.all)} · <span class="${r.all.units >= 0 ? 'pos' : 'neg'}">${units(r.all.units)}</span></div><div style="margin-top:8px">${formTag(r.all.form)}</div></div>
+    <div class="stat"><div class="v">${recTxt(r.teasers)}</div><div class="l">Best teaser legs · ${pct(r.teasers)}</div><div style="margin-top:8px">${formTag(r.teasers.form)}</div></div>
+  </div>`));
+  app.append($(`<div class="meta" style="margin-bottom:12px">Units assume 1 unit on each pick at the listed price. Hot or cold means 60%+ wins or losses over the last 10 results. It shows recent form, not a prediction.</div>`));
+  const types = (D.by_type || []).filter(t => t.w + t.l + t.p > 0);
+  if (types.length) {
+    app.append($(`<div class="section">By pick type <small>season record and recent form</small></div>`));
+    app.append($(`<div class="card"><table><thead><tr><th>Pick type</th><th class="n">Record</th><th class="n">Win %</th><th class="n">Recent</th><th class="n">Form</th></tr></thead><tbody>
+      ${types.map(t => `<tr><td>${esc(t.label)}</td><td class="n">${recTxt(t)}</td><td class="n">${pct(t)}</td>
+        <td class="n mut">${esc(t.form && t.form.recent ? t.form.recent : '—')}</td><td class="n">${formTag(t.form) || '<span class="mut">—</span>'}</td></tr>`).join('')}
+    </tbody></table></div>`));
+    app.append($(`<div class="section">By week</div>`));
+  }
+  const rows = D.by_week.filter(w => w.all.w + w.all.l + w.all.p + w.teasers.w + w.teasers.l > 0).reverse();
+  if (!rows.length) { app.append($(`<div class="empty">No graded picks yet.</div>`)); return; }
+  app.append($(`<div class="card"><table><thead><tr><th>Week</th><th class="n">Top plays</th><th class="n">All picks</th><th class="n">Units</th><th class="n">Teaser legs</th></tr></thead><tbody>
+    ${rows.map(w => `<tr><td>Week ${w.week}</td><td class="n">${recTxt(w.top)}</td><td class="n">${recTxt(w.all)}</td>
+      <td class="n ${w.all.units > 0 ? 'pos' : w.all.units < 0 ? 'neg' : 'mut'}">${units(w.all.units)}</td><td class="n">${recTxt(w.teasers)}</td></tr>`).join('')}
+  </tbody></table></div>`));
+}
+</script>
+</body>
+</html>
