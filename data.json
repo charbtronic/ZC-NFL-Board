@@ -1,7 +1,7 @@
 {
  "title": "Model Board",
  "disclaimer": "Picks come from many models voting on each game, built on decades of NFL results. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 3, 2026 2:39 PM EST",
+ "updated": "Dec 3, 2026 2:53 PM EST",
  "season": 2026,
  "current_week": 13,
  "weeks": [
@@ -27,6 +27,8 @@
    "pick": "Under 47.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Division games"
    ],
@@ -39,6 +41,8 @@
    "pick": "Under 47.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Division games"
    ],
@@ -51,6 +55,8 @@
    "pick": "Under 42.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Division games",
     "Windy games"
@@ -64,6 +70,8 @@
    "pick": "Under 40.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Injuries",
     "Line movement"
@@ -77,6 +85,8 @@
    "pick": "ARI +3.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "L",
    "families": [
     "QB changes"
    ],
@@ -89,6 +99,8 @@
    "pick": "Under 51.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Injuries",
     "Totals far from average"
@@ -102,6 +114,8 @@
    "pick": "Under 42.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Injuries",
     "Line movement",
@@ -116,6 +130,8 @@
    "pick": "MIA +10",
    "result": "L",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "L",
    "families": [
     "Big underdogs"
    ],
@@ -128,6 +144,8 @@
    "pick": "LAC +7",
    "result": "L",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "L",
    "families": [
     "Schedule spots"
    ],
@@ -140,6 +158,8 @@
    "pick": "Under 40.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Line movement",
     "Windy games"
@@ -153,6 +173,8 @@
    "pick": "SEA -8.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "L",
    "families": [
     "Schedule spots"
    ],
@@ -165,6 +187,8 @@
    "pick": "TEN +2.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "L",
    "families": [
     "QB changes"
    ],
@@ -177,6 +201,8 @@
    "pick": "Under 37.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Injuries",
     "Line movement"
@@ -190,6 +216,8 @@
    "pick": "Under 48.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Windy games"
    ],
@@ -202,6 +230,8 @@
    "pick": "MIN +1.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
    "families": [
     "Injuries"
    ],
@@ -214,6 +244,8 @@
    "pick": "Over 42.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Injuries"
    ],
@@ -226,6 +258,8 @@
    "pick": "Under 38.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Division games",
     "Windy games"
@@ -239,6 +273,8 @@
    "pick": "Under 51.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Injuries",
     "Totals far from average"
@@ -252,6 +288,8 @@
    "pick": "LAR -4.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
    "families": [
     "Schedule spots"
    ],
@@ -264,6 +302,8 @@
    "pick": "Under 49.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Totals far from average",
     "Windy games"
@@ -277,6 +317,8 @@
    "pick": "Over 47.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Line movement",
     "Long road trips"
@@ -290,6 +332,8 @@
    "pick": "ATL +1.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
    "families": [
     "Division underdogs",
     "Injuries"
@@ -303,6 +347,8 @@
    "pick": "NYJ -2.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
    "families": [
     "Team form"
    ],
@@ -315,6 +361,8 @@
    "pick": "LV +3.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "L",
    "families": [
     "Schedule spots"
    ],
@@ -327,6 +375,8 @@
    "pick": "NYG +3.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "P",
    "families": [
     "Division underdogs",
     "Pass protection"
@@ -340,6 +390,8 @@
    "pick": "Over 42.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Injuries"
    ],
@@ -352,6 +404,8 @@
    "pick": "Over 55.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Line movement",
     "Pace",
@@ -366,6 +420,8 @@
    "pick": "DET -4.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
    "families": [
     "Team form"
    ],
@@ -378,6 +434,8 @@
    "pick": "SF +3",
    "result": "W",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
    "families": [
     "Division underdogs",
     "Turnover luck"
@@ -391,6 +449,8 @@
    "pick": "DEN +3",
    "result": "W",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
    "families": [
     "Rest and travel",
     "Turnover luck"
@@ -404,6 +464,8 @@
    "pick": "Under 37.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Line movement",
     "Windy games"
@@ -417,6 +479,8 @@
    "pick": "ARI +13.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
    "families": [
     "Division underdogs",
     "Rest and travel"
@@ -430,6 +494,8 @@
    "pick": "LV +5.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "L",
    "families": [
     "Rest and travel"
    ],
@@ -442,6 +508,8 @@
    "pick": "WSH +7.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "L",
    "families": [
     "Pass protection"
    ],
@@ -454,6 +522,8 @@
    "pick": "Under 43.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Division games",
     "Line movement"
@@ -467,6 +537,8 @@
    "pick": "PHI +4.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "L",
    "families": [
     "Pass protection"
    ],
@@ -479,6 +551,8 @@
    "pick": "Over 44.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Injuries",
     "Pace"
@@ -492,6 +566,8 @@
    "pick": "LAR -3.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
    "families": [
     "Pass protection"
    ],
@@ -504,6 +580,8 @@
    "pick": "Over 43.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Injuries",
     "Long road trips"
@@ -517,6 +595,8 @@
    "pick": "Over 47.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Injuries",
     "Line movement",
@@ -531,6 +611,8 @@
    "pick": "Under 45.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Line movement",
     "Windy games"
@@ -544,6 +626,8 @@
    "pick": "IND +10.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "L",
    "families": [
     "Division underdogs",
     "Turnover luck"
@@ -557,6 +641,8 @@
    "pick": "LV +1.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
    "families": [
     "Schedule spots"
    ],
@@ -569,6 +655,8 @@
    "pick": "Over 44.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Injuries",
     "Pace"
@@ -582,6 +670,8 @@
    "pick": "LAR -4.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
    "families": [
     "Schedule spots"
    ],
@@ -594,6 +684,8 @@
    "pick": "Over 47.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Injuries",
     "Pace"
@@ -607,6 +699,8 @@
    "pick": "KC -8.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
    "families": [
     "Team form"
    ],
@@ -619,6 +713,8 @@
    "pick": "Over 47.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Injuries",
     "Line movement"
@@ -632,6 +728,8 @@
    "pick": "BUF -3.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
    "families": [
     "Team form"
    ],
@@ -644,6 +742,8 @@
    "pick": "Under 40.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Division games",
     "Line movement"
@@ -657,6 +757,8 @@
    "pick": "Under 40.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Windy games"
    ],
@@ -669,6 +771,8 @@
    "pick": "Over 45.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Injuries"
    ],
@@ -681,6 +785,8 @@
    "pick": "Over 42.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Injuries"
    ],
@@ -693,6 +799,8 @@
    "pick": "SF -3.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
    "families": [
     "Pass protection"
    ],
@@ -705,6 +813,8 @@
    "pick": "Under 49.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Division games",
     "Totals far from average"
@@ -718,6 +828,8 @@
    "pick": "Under 40.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Windy games"
    ],
@@ -730,6 +842,8 @@
    "pick": "CHI -12.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
    "families": [
     "Team form"
    ],
@@ -742,6 +856,8 @@
    "pick": "Over 54.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Injuries",
     "Line movement",
@@ -756,6 +872,8 @@
    "pick": "Under 41.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Injuries",
     "Windy games"
@@ -769,6 +887,8 @@
    "pick": "Under 54.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Totals far from average",
     "Windy games"
@@ -782,6 +902,8 @@
    "pick": "Over 43.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Pace",
     "Long road trips"
@@ -795,6 +917,8 @@
    "pick": "CHI -1.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
    "families": [
     "Schedule spots"
    ],
@@ -807,6 +931,8 @@
    "pick": "Under 46.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Line movement",
     "Windy games"
@@ -820,6 +946,8 @@
    "pick": "BUF -3",
    "result": "P",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
    "families": [
     "Schedule spots"
    ],
@@ -832,6 +960,8 @@
    "pick": "MIN -6.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
    "families": [
     "Team form"
    ],
@@ -844,6 +974,8 @@
    "pick": "Over 41.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Injuries"
    ],
@@ -856,6 +988,8 @@
    "pick": "Under 36.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Injuries",
     "Line movement"
@@ -869,6 +1003,8 @@
    "pick": "Under 40.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Line movement",
     "Windy games"
@@ -882,6 +1018,8 @@
    "pick": "Over 42.5",
    "result": "W",
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Injuries",
     "Long road trips"
@@ -895,6 +1033,8 @@
    "pick": "TB -3.5",
    "result": "L",
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": "L",
    "families": [
     "Team form",
     "Injuries"
@@ -908,6 +1048,8 @@
    "pick": "Under 44.5",
    "result": null,
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Windy games"
    ],
@@ -920,6 +1062,8 @@
    "pick": "Under 43.5",
    "result": null,
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Windy games"
    ],
@@ -932,6 +1076,8 @@
    "pick": "LAC +6",
    "result": null,
    "strength": "Pick",
+   "bet": "Spread",
+   "ml": null,
    "families": [
     "Rest and travel",
     "Schedule spots",
@@ -946,6 +1092,8 @@
    "pick": "Under 37.5",
    "result": null,
    "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
    "families": [
     "Windy games"
    ],
