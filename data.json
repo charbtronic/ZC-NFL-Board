@@ -1,7 +1,7 @@
 {
  "title": "Model Board",
  "disclaimer": "Picks come from patterns in 45 years of NFL results. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "2026-12-03 16:14 UTC",
+ "updated": "Dec 3, 2026 11:26 AM EST",
  "season": 2026,
  "current_week": 13,
  "weeks": [
@@ -209,6 +209,17 @@
   },
   {
    "week": 4,
+   "game": "NE @ BUF",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "BUF -7",
+   "reason": "Playing well vs a struggling team",
+   "result": "L",
+   "strength": "Lean",
+   "label": "Playing well vs a struggling team",
+   "units": -1.0
+  },
+  {
+   "week": 4,
    "game": "NYJ @ CHI",
    "kickoff": "Sun 1:00 PM",
    "pick": "Under 43.5",
@@ -230,15 +241,15 @@
    "units": -1.0
   },
   {
-   "week": 4,
-   "game": "NE @ BUF",
+   "week": 5,
+   "game": "CLE @ NYJ",
    "kickoff": "Sun 1:00 PM",
-   "pick": "BUF -7",
+   "pick": "NYJ -2.5",
    "reason": "Playing well vs a struggling team",
-   "result": "L",
+   "result": "W",
    "strength": "Lean",
    "label": "Playing well vs a struggling team",
-   "units": -1.0
+   "units": 0.91
   },
   {
    "week": 5,
@@ -250,17 +261,6 @@
    "strength": "Lean",
    "label": "West Coast team in an early game",
    "units": -1.0
-  },
-  {
-   "week": 5,
-   "game": "CLE @ NYJ",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "NYJ -2.5",
-   "reason": "Playing well vs a struggling team",
-   "result": "W",
-   "strength": "Lean",
-   "label": "Playing well vs a struggling team",
-   "units": 0.91
   },
   {
    "week": 5,
@@ -341,17 +341,6 @@
   },
   {
    "week": 8,
-   "game": "PHI @ WSH",
-   "kickoff": "Sun 8:20 PM",
-   "pick": "Under 40.5",
-   "reason": "Division rivals under the lights",
-   "result": "W",
-   "strength": "Lean",
-   "label": "Division rivals under the lights",
-   "units": 0.91
-  },
-  {
-   "week": 8,
    "game": "MIN @ DET",
    "kickoff": "Sun 1:00 PM",
    "pick": "DET -3.5",
@@ -370,6 +359,17 @@
    "result": "W",
    "strength": "Lean",
    "label": "Playing well vs a struggling team",
+   "units": 0.91
+  },
+  {
+   "week": 8,
+   "game": "PHI @ WSH",
+   "kickoff": "Sun 8:20 PM",
+   "pick": "Under 40.5",
+   "reason": "Division rivals under the lights",
+   "result": "W",
+   "strength": "Lean",
+   "label": "Division rivals under the lights",
    "units": 0.91
   },
   {
@@ -484,17 +484,6 @@
   },
   {
    "week": 11,
-   "game": "LV @ DEN",
-   "kickoff": "Sun 4:25 PM",
-   "pick": "Under 41.5",
-   "reason": "Winds around 14 mph expected",
-   "result": "L",
-   "strength": "Lean",
-   "label": "Breezy game",
-   "units": -1.0
-  },
-  {
-   "week": 11,
    "game": "NO @ CHI",
    "kickoff": "Sun 1:00 PM",
    "pick": "CHI -12.5",
@@ -502,6 +491,17 @@
    "result": "L",
    "strength": "Lean",
    "label": "Playing well vs a struggling team",
+   "units": -1.0
+  },
+  {
+   "week": 11,
+   "game": "LV @ DEN",
+   "kickoff": "Sun 4:25 PM",
+   "pick": "Under 41.5",
+   "reason": "Winds around 14 mph expected",
+   "result": "L",
+   "strength": "Lean",
+   "label": "Breezy game",
    "units": -1.0
   },
   {
@@ -539,6 +539,17 @@
   },
   {
    "week": 12,
+   "game": "ATL @ MIN",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "MIN -6.5",
+   "reason": "Playing well vs a struggling team",
+   "result": "W",
+   "strength": "Lean",
+   "label": "Playing well vs a struggling team",
+   "units": 0.91
+  },
+  {
+   "week": 12,
    "game": "SEA @ SF",
    "kickoff": "Sun 4:25 PM",
    "pick": "Under 40.5",
@@ -558,17 +569,6 @@
    "strength": "Lean",
    "label": "Division rivals under the lights",
    "units": -1.0
-  },
-  {
-   "week": 12,
-   "game": "ATL @ MIN",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "MIN -6.5",
-   "reason": "Playing well vs a struggling team",
-   "result": "W",
-   "strength": "Lean",
-   "label": "Playing well vs a struggling team",
-   "units": 0.91
   },
   {
    "week": 12,
