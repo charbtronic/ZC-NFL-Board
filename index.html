@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Model Board</title>
+<title>ZC's The Board</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -12,6 +12,20 @@
   *{box-sizing:border-box}
   html,body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
   .wrap{max-width:860px;margin:0 auto;padding:28px 18px 60px}
+  .brandbar{position:sticky;top:0;z-index:5;background:rgba(11,16,24,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .brandbar .in{max-width:860px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .brand{font:800 26px/1 'Barlow Condensed',sans-serif;letter-spacing:.02em;color:var(--text);cursor:pointer;background:none;border:0;padding:0;white-space:nowrap}
+  .brand .acc{color:var(--accent)}
+  .sports{display:flex;gap:6px}
+  .sport{background:var(--surface);border:1px solid var(--line);color:var(--muted);border-radius:8px;padding:7px 14px;font:700 13px Inter,sans-serif;letter-spacing:.06em;cursor:pointer}
+  .sport.on{background:var(--accent);border-color:var(--accent);color:#04141a}
+  .hub{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:22px}
+  .hubcard{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;cursor:pointer;text-align:left;color:var(--text);font:inherit}
+  .hubcard:hover,.hubcard:focus-visible{border-color:var(--accent);outline:none}
+  .hubcard .nm{font:800 40px/1 'Barlow Condensed',sans-serif}
+  .hubcard .sub{color:var(--muted);font-size:13px;margin-top:6px}
+  .hubcard .rows{margin-top:14px;display:grid;gap:4px;font-size:14px}
+  .hubcard.soon{cursor:default;opacity:.7}
   .kicker{color:var(--muted);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
   h1{font:800 48px/1 'Barlow Condensed',sans-serif;margin:6px 0 4px}
   h1 .acc{color:var(--accent)}
@@ -61,6 +75,10 @@
 </style>
 </head>
 <body>
+<header class="brandbar"><div class="in">
+  <button class="brand" id="brand" aria-label="ZC's The Board home">ZC's <span class="acc">The Board</span></button>
+  <nav class="sports" aria-label="Sports"><button class="sport" data-sport="nfl">NFL</button><button class="sport" data-sport="nba">NBA</button></nav>
+</div></header>
 <div class="wrap" id="app"><div class="empty">Loading…</div></div>
 <script>
 const $ = (h) => { const t = document.createElement('template'); t.innerHTML = h.trim(); return t.content.firstChild; };
@@ -79,11 +97,21 @@ const recOf = (ps) => { const r = { w: 0, l: 0, p: 0, units: 0 };
 const graded = (ps) => ps.filter(p => p.result);
 const TABS = [['picks', "This Week's Picks"], ['season', 'This Season'], ['teasers', 'Teasers'], ['record', 'Track Record']];
 
-let D, state = { tab: 'picks', week: null };
-const fromHash = () => { const h = location.hash.slice(1); if (TABS.some(t => t[0] === h)) state.tab = h; };
+let D, state = { view: 'home', tab: 'picks', week: null };
+const fromHash = () => {
+  const h = location.hash.slice(1);
+  if (TABS.some(t => t[0] === h)) { state.view = 'nfl'; state.tab = h; }
+  else if (h === 'nfl') { state.view = 'nfl'; state.tab = 'picks'; }
+  else if (h === 'nba') state.view = 'nba';
+  else state.view = 'home';
+};
+const go = (view, tab) => { state.view = view; if (tab) state.tab = tab;
+  history.replaceState(null, '', view === 'home' ? location.pathname : '#' + (view === 'nfl' ? state.tab : view)); render(); window.scrollTo(0, 0); };
+document.getElementById('brand').onclick = () => go('home');
+document.querySelectorAll('.sport').forEach(b => b.onclick = () => go(b.dataset.sport, b.dataset.sport === 'nfl' ? 'picks' : null));
 window.addEventListener('hashchange', () => { fromHash(); if (D) render(); });
 fetch('data.json?v=' + Date.now()).then(r => r.json()).then(d => {
-  D = d; document.title = d.title;
+  D = d;
   const done = D.by_week.filter(w => w.all.w + w.all.l + w.all.p > 0).map(w => w.week);
   state.week = done.length ? done[done.length - 1] : d.current_week;
   fromHash(); render();
@@ -96,14 +124,42 @@ function lastGradedWeeks(n) {
 
 function render() {
   const app = document.getElementById('app'); app.innerHTML = '';
+  document.querySelectorAll('.sport').forEach(b => b.classList.toggle('on', b.dataset.sport === state.view));
+  if (state.view === 'home') return viewHome(app);
+  if (state.view === 'nba') return viewNBA(app);
+  renderNFL(app);
+}
+
+function viewHome(app) {
+  const isTot = (p) => p.bet ? p.bet === 'Total' : /^(Over|Under)/.test(p.pick);
+  const wk = D.plays.filter(p => p.week === D.current_week).length;
+  const sp = recOf(D.plays.filter(p => !isTot(p))), tot = recOf(D.plays.filter(isTot));
+  app.append($(`<div><h1>Pick a <span class="acc">sport</span></h1><div class="disclaimer">Model driven picks, every one tracked, wins and losses. For fun, not guaranteed.</div></div>`));
+  const hub = $(`<div class="hub"></div>`);
+  const nfl = $(`<button class="hubcard"><div class="nm">NFL</div><div class="sub">${D.season} season · Week ${D.current_week}</div>
+    <div class="rows"><div><b>${wk}</b> ${wk === 1 ? 'pick' : 'picks'} this week</div>
+    <div class="mut">Against the spread ${recTxt(sp)} · Over/Unders ${recTxt(tot)}</div></div></button>`);
+  nfl.onclick = () => go('nfl', 'picks');
+  const nba = $(`<button class="hubcard soon" aria-disabled="true"><div class="nm">NBA</div><div class="sub">Coming soon</div>
+    <div class="rows"><div class="mut">Models in the works</div></div></button>`);
+  nba.onclick = () => go('nba');
+  hub.append(nfl, nba); app.append(hub);
+}
+
+function viewNBA(app) {
+  app.append($(`<div><div class="kicker">NBA</div><h1>Coming <span class="acc">soon</span></h1>
+    <div class="disclaimer">NBA models are in the works. Picks will show up here once they're ready.</div></div>`));
+}
+
+function renderNFL(app) {
   const head = { picks: `Week ${D.current_week}`, season: `${D.season} Season`, teasers: `Week ${state.week} Teasers`, record: 'Track Record' }[state.tab];
-  app.append($(`<div><div class="kicker">${esc(D.title)} · ${D.season} season</div>
+  app.append($(`<div><div class="kicker">NFL · ${D.season} season</div>
     <h1>${esc(head).replace(/(\d+)/, '<span class="acc">$1</span>')}</h1>
     <div class="meta">Updated ${esc(D.updated)}</div><div class="disclaimer">${esc(D.disclaimer)}</div></div>`));
   const tabs = $(`<div class="tabs"></div>`);
   TABS.forEach(([k, label]) => {
     const b = $(`<button class="tab ${state.tab === k ? 'on' : ''}">${label}</button>`);
-    b.onclick = () => { state.tab = k; history.replaceState(null, '', '#' + k); render(); }; tabs.append(b);
+    b.onclick = () => go('nfl', k); tabs.append(b);
   });
   app.append(tabs);
   if (state.tab === 'season' || state.tab === 'teasers') {
