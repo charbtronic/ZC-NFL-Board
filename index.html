@@ -121,15 +121,14 @@ function pickBlocks(app, ps, emptyTop, emptyLeans) {
   else {
     const g = $(`<div class="grid"></div>`);
     top.forEach(p => g.append($(`<div class="card top">${resCorner(p.result)}
-      <div class="pick">${esc(p.pick)}</div><div class="game">${esc(p.game)}${p.kickoff ? ' · ' + esc(p.kickoff) : ''}</div>
-      <div class="why"><b>${esc(p.label)}.</b> ${p.reason && p.reason !== p.label ? esc(p.reason) + '.' : ''}</div></div>`)));
+      <div class="pick">${esc(p.pick)}</div><div class="game">${esc(p.game)}${p.kickoff ? ' · ' + esc(p.kickoff) : ''}</div></div>`)));
     app.append(g);
   }
   app.append($(`<div class="section">Leans <small>worth a look</small></div>`));
   if (!leans.length) app.append($(`<div class="empty">${emptyLeans}</div>`));
   else app.append($(`<div class="card list">${leans.map(p => `<div class="item"><div>
-      <div class="p">${esc(p.pick)} <span class="s">· ${esc(p.game)}${p.kickoff ? ' · ' + esc(p.kickoff) : ''}</span></div>
-      <div class="s">${esc(p.label)}${p.reason && p.reason !== p.label ? ' · ' + esc(p.reason) : ''}</div></div>${resTag(p.result)}</div>`).join('')}</div>`));
+      <div class="p">${esc(p.pick)}</div>
+      <div class="s">${esc(p.game)}${p.kickoff ? ' · ' + esc(p.kickoff) : ''}</div></div>${resTag(p.result)}</div>`).join('')}</div>`));
 }
 
 function viewThisWeek(app) {
@@ -150,6 +149,7 @@ function viewSeason(app) {
   pickBlocks(app, ps, 'No top plays this week.', 'No leans this week.');
 }
 
+const teaseTxt = (t) => t.from ? `Teased from ${t.from} to ${t.pick}` : (t.reason || '');
 function viewTeasers(app) {
   const legs = D.teaser_legs.filter(t => t.week === state.week);
   const best = legs.filter(t => t.rate >= 0.76), more = legs.filter(t => t.rate < 0.76);
@@ -159,13 +159,13 @@ function viewTeasers(app) {
   else {
     const g = $(`<div class="grid"></div>`);
     best.forEach(t => g.append($(`<div class="card top">${resCorner(t.result)}<div class="pick">${esc(t.pick)}</div>
-      <div class="game">${esc(t.game)}${t.kickoff ? ' · ' + esc(t.kickoff) : ''}</div><div class="why">${esc(t.reason)}</div></div>`)));
+      <div class="game">${esc(t.game)}${t.kickoff ? ' · ' + esc(t.kickoff) : ''}</div><div class="why">${esc(teaseTxt(t))}</div></div>`)));
     app.append(g);
   }
   if (more.length) {
     app.append($(`<div class="section">Also good in a teaser <small>best with 3 or more legs</small></div>`));
     app.append($(`<div class="card list">${more.map(t => `<div class="item"><div><div class="p">${esc(t.pick)} <span class="s">· ${esc(t.game)}</span></div>
-      <div class="s">${esc(t.label)}</div></div>${resTag(t.result)}</div>`).join('')}</div>`));
+      <div class="s">${esc(teaseTxt(t))}</div></div>${resTag(t.result)}</div>`).join('')}</div>`));
   }
 }
 
