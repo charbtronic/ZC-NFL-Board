@@ -247,7 +247,7 @@ function viewRecord(app) {
   </tbody></table></div>`));
   app.append($(`<div class="meta" style="margin-top:12px">A hot streak shows recent results, not a prediction.</div>`));
   if (HIST && HIST.seasons && HIST.seasons.length) {
-    app.append($(`<div class="section">Past seasons <small>model replay, not live picks</small></div>`));
+    app.append($(`<div class="section">Past seasons (backtested)</div>`));
     HIST.seasons.forEach(s => {
       app.append($(`<div class="meta" style="margin:6px 0 8px;font-weight:600;color:var(--text)">${s.season} regular season</div>`));
       app.append($(`<div class="stats">
@@ -257,7 +257,6 @@ function viewRecord(app) {
         <div class="stat"><div class="v">${recTxt(s.teasers)}</div><div class="l">Best teaser legs · ${pct(s.teasers)}</div></div>
       </div>`));
     });
-    app.append($(`<div class="meta" style="margin-top:8px">${esc(HIST.note)}</div>`));
   }
 }
 </script>
