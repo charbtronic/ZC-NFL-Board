@@ -1,7 +1,7 @@
 {
  "title": "Model Board",
  "disclaimer": "Picks come from patterns in 45 years of NFL results. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "2026-12-03 05:23 UTC",
+ "updated": "2026-12-03 14:57 UTC",
  "season": 2026,
  "current_week": 13,
  "weeks": [
@@ -99,10 +99,10 @@
   },
   {
    "week": 13,
-   "game": "WSH @ TEN",
+   "game": "JAX @ CHI",
    "kickoff": "Sun 1:00 PM",
-   "pick": "Under 44.5",
-   "reason": "Winds around 15 mph expected",
+   "pick": "Under 45.5",
+   "reason": "Winds around 18 mph expected",
    "result": null,
    "strength": "Top play",
    "label": "Windy game",
@@ -110,13 +110,13 @@
   },
   {
    "week": 13,
-   "game": "MIA @ DEN",
-   "kickoff": "Sun 4:05 PM",
-   "pick": "DEN -16.5",
-   "reason": "About 32\u00b0F at kickoff",
+   "game": "WSH @ TEN",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "Under 44.5",
+   "reason": "Winds around 18 mph expected",
    "result": null,
    "strength": "Top play",
-   "label": "Cold weather home team",
+   "label": "Windy game",
    "units": null
   },
   {
@@ -480,6 +480,17 @@
    "result": null,
    "strength": "Lean",
    "label": "West Coast team in an early game",
+   "units": null
+  },
+  {
+   "week": 13,
+   "game": "HOU @ PIT",
+   "kickoff": "Sun 8:20 PM",
+   "pick": "Under 38.5",
+   "reason": "Winds around 14 mph expected",
+   "result": null,
+   "strength": "Lean",
+   "label": "Breezy game",
    "units": null
   }
  ],
@@ -1095,12 +1106,12 @@
    "rate": 0.732
   },
   {
-   "week": 13,
-   "game": "CIN @ CLE",
+   "week": 12,
+   "game": "NO @ CIN",
    "kickoff": "Sun 1:00 PM",
-   "pick": "CIN -1",
-   "reason": "Teased from -7 to -1",
-   "result": null,
+   "pick": "CIN -2.5",
+   "reason": "Teased from -8.5 to -2.5",
+   "result": "W",
    "label": "Favorite teased through 7 and 3",
    "rate": 0.732
   },
@@ -1115,12 +1126,12 @@
    "rate": 0.732
   },
   {
-   "week": 12,
-   "game": "NO @ CIN",
+   "week": 8,
+   "game": "ARI @ DAL",
    "kickoff": "Sun 1:00 PM",
-   "pick": "CIN -2.5",
-   "reason": "Teased from -8.5 to -2.5",
-   "result": "W",
+   "pick": "DAL -1",
+   "reason": "Teased from -7 to -1",
+   "result": "L",
    "label": "Favorite teased through 7 and 3",
    "rate": 0.732
   },
@@ -1155,16 +1166,6 @@
    "rate": 0.732
   },
   {
-   "week": 8,
-   "game": "ARI @ DAL",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "DAL -1",
-   "reason": "Teased from -7 to -1",
-   "result": "L",
-   "label": "Favorite teased through 7 and 3",
-   "rate": 0.732
-  },
-  {
    "week": 3,
    "game": "CIN @ PIT",
    "kickoff": "Sun 1:00 PM",
@@ -1176,20 +1177,20 @@
   },
   {
    "week": 11,
-   "game": "CIN @ WSH",
-   "kickoff": "Mon 8:15 PM",
-   "pick": "Under 60.5",
-   "reason": "Winds around 17 mph expected",
+   "game": "ARI @ KC",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "Under 46.5",
+   "reason": "Winds around 16 mph expected",
    "result": "W",
    "label": "Windy game total teased up",
    "rate": 0.73
   },
   {
    "week": 11,
-   "game": "ARI @ KC",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "Under 46.5",
-   "reason": "Winds around 16 mph expected",
+   "game": "CIN @ WSH",
+   "kickoff": "Mon 8:15 PM",
+   "pick": "Under 60.5",
+   "reason": "Winds around 17 mph expected",
    "result": "W",
    "label": "Windy game total teased up",
    "rate": 0.73
@@ -1209,7 +1210,17 @@
    "game": "WSH @ TEN",
    "kickoff": "Sun 1:00 PM",
    "pick": "Under 50.5",
-   "reason": "Winds around 15 mph expected",
+   "reason": "Winds around 18 mph expected",
+   "result": null,
+   "label": "Windy game total teased up",
+   "rate": 0.73
+  },
+  {
+   "week": 13,
+   "game": "JAX @ CHI",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "Under 51.5",
+   "reason": "Winds around 18 mph expected",
    "result": null,
    "label": "Windy game total teased up",
    "rate": 0.73
@@ -1258,18 +1269,6 @@
    "form": {
     "label": "Cold",
     "recent": "2-5 last 7"
-   }
-  },
-  {
-   "label": "Cold weather home team",
-   "strength": "Top play",
-   "w": 0,
-   "l": 0,
-   "p": 0,
-   "units": 0,
-   "form": {
-    "label": null,
-    "recent": null
    }
   },
   {
@@ -1357,7 +1356,7 @@
    }
   },
   {
-   "label": "Fading a big road favorite",
+   "label": "Big home underdog",
    "strength": "Lean",
    "w": 0,
    "l": 1,
@@ -1369,7 +1368,7 @@
    }
   },
   {
-   "label": "Big home underdog",
+   "label": "Fading a big road favorite",
    "strength": "Lean",
    "w": 0,
    "l": 1,
