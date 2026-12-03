@@ -110,6 +110,8 @@ const go = (view, tab) => { state.view = view; if (tab) state.tab = tab;
 document.getElementById('brand').onclick = () => go('home');
 document.querySelectorAll('.sport').forEach(b => b.onclick = () => go(b.dataset.sport, b.dataset.sport === 'nfl' ? 'picks' : null));
 window.addEventListener('hashchange', () => { fromHash(); if (D) render(); });
+let HIST = null;
+fetch('history.json?v=' + Date.now()).then(r => r.ok ? r.json() : null).then(x => { HIST = x; if (D && state.view === 'nfl' && state.tab === 'record') render(); }).catch(() => {});
 fetch('data.json?v=' + Date.now()).then(r => r.json()).then(d => {
   D = d;
   const done = D.by_week.filter(w => w.all.w + w.all.l + w.all.p > 0).map(w => w.week);
@@ -244,6 +246,19 @@ function viewRecord(app) {
     ${hot.map(t => `<tr><td>${esc(t.label)} ${formTag(t.form)}</td><td class="n">${esc(t.form.recent)}</td><td class="n mut">${recTxt(t)}</td></tr>`).join('')}
   </tbody></table></div>`));
   app.append($(`<div class="meta" style="margin-top:12px">A hot streak shows recent results, not a prediction.</div>`));
+  if (HIST && HIST.seasons && HIST.seasons.length) {
+    app.append($(`<div class="section">Past seasons <small>model replay, not live picks</small></div>`));
+    HIST.seasons.forEach(s => {
+      app.append($(`<div class="meta" style="margin:6px 0 8px;font-weight:600;color:var(--text)">${s.season} regular season</div>`));
+      app.append($(`<div class="stats">
+        <div class="stat"><div class="v">${recTxt(s.all)}</div><div class="l">All picks · ${pct(s.all)}</div></div>
+        <div class="stat"><div class="v">${recTxt(s.ats)}</div><div class="l">Against the spread · ${pct(s.ats)}</div></div>
+        <div class="stat"><div class="v">${recTxt(s.ou)}</div><div class="l">Over/Unders · ${pct(s.ou)}</div></div>
+        <div class="stat"><div class="v">${recTxt(s.teasers)}</div><div class="l">Best teaser legs · ${pct(s.teasers)}</div></div>
+      </div>`));
+    });
+    app.append($(`<div class="meta" style="margin-top:8px">${esc(HIST.note)}</div>`));
+  }
 }
 </script>
 </body>
