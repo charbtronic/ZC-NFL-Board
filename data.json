@@ -1,7 +1,7 @@
 {
  "title": "Model Board",
  "disclaimer": "Picks come from many models voting on each game, built on decades of NFL results. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 3, 2026 2:37 PM EST",
+ "updated": "Dec 3, 2026 2:38 PM EST",
  "season": 2026,
  "current_week": 13,
  "weeks": [
@@ -58,6 +58,44 @@
    "units": 0.91
   },
   {
+   "week": 2,
+   "game": "SEA @ ARI",
+   "kickoff": "Sun 4:25 PM",
+   "pick": "Under 40.5",
+   "result": "W",
+   "strength": "Pick",
+   "families": [
+    "Injuries",
+    "Line movement"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 2,
+   "game": "SEA @ ARI",
+   "kickoff": "Sun 4:25 PM",
+   "pick": "ARI +3.5",
+   "result": "L",
+   "strength": "Pick",
+   "families": [
+    "QB changes"
+   ],
+   "units": -1.0
+  },
+  {
+   "week": 2,
+   "game": "WSH @ DAL",
+   "kickoff": "Sun 4:25 PM",
+   "pick": "Under 51.5",
+   "result": "L",
+   "strength": "Pick",
+   "families": [
+    "Injuries",
+    "Totals far from average"
+   ],
+   "units": -1.0
+  },
+  {
    "week": 3,
    "game": "CIN @ PIT",
    "kickoff": "Sun 1:00 PM",
@@ -65,6 +103,8 @@
    "result": "L",
    "strength": "Pick",
    "families": [
+    "Injuries",
+    "Line movement",
     "Windy games"
    ],
    "units": -1.0
@@ -101,6 +141,7 @@
    "result": "L",
    "strength": "Pick",
    "families": [
+    "Line movement",
     "Windy games"
    ],
    "units": -1.0
@@ -119,6 +160,18 @@
   },
   {
    "week": 3,
+   "game": "TEN @ NYG",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "TEN +2.5",
+   "result": "L",
+   "strength": "Pick",
+   "families": [
+    "QB changes"
+   ],
+   "units": -1.0
+  },
+  {
+   "week": 3,
    "game": "ARI @ SF",
    "kickoff": "Sun 4:05 PM",
    "pick": "Under 48.5",
@@ -126,6 +179,43 @@
    "strength": "Pick",
    "families": [
     "Windy games"
+   ],
+   "units": -1.0
+  },
+  {
+   "week": 3,
+   "game": "MIN @ TB",
+   "kickoff": "Sun 4:05 PM",
+   "pick": "MIN +1.5",
+   "result": "W",
+   "strength": "Pick",
+   "families": [
+    "Injuries"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 3,
+   "game": "TEN @ NYG",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "Under 37.5",
+   "result": "W",
+   "strength": "Pick",
+   "families": [
+    "Injuries",
+    "Line movement"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 3,
+   "game": "MIN @ TB",
+   "kickoff": "Sun 4:05 PM",
+   "pick": "Over 42.5",
+   "result": "L",
+   "strength": "Pick",
+   "families": [
+    "Injuries"
    ],
    "units": -1.0
   },
@@ -141,6 +231,19 @@
     "Windy games"
    ],
    "units": -1.0
+  },
+  {
+   "week": 4,
+   "game": "JAX @ CIN",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "Under 51.5",
+   "result": "W",
+   "strength": "Pick",
+   "families": [
+    "Injuries",
+    "Totals far from average"
+   ],
+   "units": 0.91
   },
   {
    "week": 4,
@@ -169,13 +272,14 @@
   },
   {
    "week": 4,
-   "game": "NYJ @ CHI",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "Under 43.5",
+   "game": "KC @ LV",
+   "kickoff": "Sun 4:25 PM",
+   "pick": "Over 47.5",
    "result": "W",
    "strength": "Pick",
    "families": [
-    "Windy games"
+    "Line movement",
+    "Long road trips"
    ],
    "units": 0.91
   },
@@ -183,13 +287,14 @@
    "week": 4,
    "game": "ATL @ NO",
    "kickoff": "Mon 8:15 PM",
-   "pick": "Under 48.5",
-   "result": "L",
+   "pick": "ATL +1.5",
+   "result": "W",
    "strength": "Pick",
    "families": [
-    "Division games"
+    "Division underdogs",
+    "Injuries"
    ],
-   "units": -1.0
+   "units": 0.91
   },
   {
    "week": 5,
@@ -217,6 +322,33 @@
   },
   {
    "week": 5,
+   "game": "NYG @ WSH",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "NYG +3.5",
+   "result": "W",
+   "strength": "Pick",
+   "families": [
+    "Division underdogs",
+    "Pass protection"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 5,
+   "game": "DET @ ARI",
+   "kickoff": "Sun 4:25 PM",
+   "pick": "Over 55.5",
+   "result": "W",
+   "strength": "Pick",
+   "families": [
+    "Line movement",
+    "Pace",
+    "Long road trips"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 5,
    "game": "DET @ ARI",
    "kickoff": "Sun 4:25 PM",
    "pick": "DET -4.5",
@@ -228,6 +360,44 @@
    "units": 0.91
   },
   {
+   "week": 5,
+   "game": "SF @ SEA",
+   "kickoff": "Sun 4:25 PM",
+   "pick": "SF +3",
+   "result": "W",
+   "strength": "Pick",
+   "families": [
+    "Division underdogs",
+    "Turnover luck"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 5,
+   "game": "DEN @ LAC",
+   "kickoff": "Sun 4:05 PM",
+   "pick": "Over 42.5",
+   "result": "L",
+   "strength": "Pick",
+   "families": [
+    "Injuries"
+   ],
+   "units": -1.0
+  },
+  {
+   "week": 6,
+   "game": "SEA @ DEN",
+   "kickoff": "Thu 8:15 PM",
+   "pick": "DEN +3",
+   "result": "W",
+   "strength": "Pick",
+   "families": [
+    "Rest and travel",
+    "Turnover luck"
+   ],
+   "units": 0.91
+  },
+  {
    "week": 6,
    "game": "PIT @ TB",
    "kickoff": "Sun 1:00 PM",
@@ -235,9 +405,47 @@
    "result": "L",
    "strength": "Pick",
    "families": [
+    "Line movement",
     "Windy games"
    ],
    "units": -1.0
+  },
+  {
+   "week": 6,
+   "game": "ARI @ LAR",
+   "kickoff": "Sun 4:05 PM",
+   "pick": "ARI +13.5",
+   "result": "W",
+   "strength": "Pick",
+   "families": [
+    "Division underdogs",
+    "Rest and travel"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 6,
+   "game": "BUF @ LV",
+   "kickoff": "Sun 4:25 PM",
+   "pick": "LV +5.5",
+   "result": "W",
+   "strength": "Pick",
+   "families": [
+    "Rest and travel"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 6,
+   "game": "WSH @ SF",
+   "kickoff": "Mon 8:15 PM",
+   "pick": "WSH +7.5",
+   "result": "W",
+   "strength": "Pick",
+   "families": [
+    "Pass protection"
+   ],
+   "units": 0.91
   },
   {
    "week": 7,
@@ -247,21 +455,60 @@
    "result": "L",
    "strength": "Pick",
    "families": [
-    "Division games"
+    "Division games",
+    "Line movement"
    ],
    "units": -1.0
   },
   {
    "week": 7,
-   "game": "SF @ ATL",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "SF -2.5",
+   "game": "DAL @ PHI",
+   "kickoff": "Mon 8:15 PM",
+   "pick": "PHI +4.5",
    "result": "L",
    "strength": "Pick",
    "families": [
-    "Schedule spots"
+    "Pass protection"
    ],
    "units": -1.0
+  },
+  {
+   "week": 7,
+   "game": "KC @ SEA",
+   "kickoff": "Sun 8:20 PM",
+   "pick": "Over 43.5",
+   "result": "L",
+   "strength": "Pick",
+   "families": [
+    "Injuries",
+    "Long road trips"
+   ],
+   "units": -1.0
+  },
+  {
+   "week": 7,
+   "game": "TB @ CAR",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "Over 44.5",
+   "result": "W",
+   "strength": "Pick",
+   "families": [
+    "Injuries",
+    "Pace"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 7,
+   "game": "LAR @ LV",
+   "kickoff": "Sun 4:25 PM",
+   "pick": "LAR -3.5",
+   "result": "W",
+   "strength": "Pick",
+   "families": [
+    "Pass protection"
+   ],
+   "units": 0.91
   },
   {
    "week": 8,
@@ -271,7 +518,21 @@
    "result": "L",
    "strength": "Pick",
    "families": [
+    "Line movement",
     "Windy games"
+   ],
+   "units": -1.0
+  },
+  {
+   "week": 8,
+   "game": "IND @ JAX",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "IND +10.5",
+   "result": "L",
+   "strength": "Pick",
+   "families": [
+    "Division underdogs",
+    "Turnover luck"
    ],
    "units": -1.0
   },
@@ -289,15 +550,17 @@
   },
   {
    "week": 8,
-   "game": "PHI @ WSH",
-   "kickoff": "Sun 8:20 PM",
-   "pick": "Under 40.5",
-   "result": "W",
+   "game": "CAR @ GB",
+   "kickoff": "Thu 8:15 PM",
+   "pick": "Over 47.5",
+   "result": "L",
    "strength": "Pick",
    "families": [
-    "Division games"
+    "Injuries",
+    "Line movement",
+    "Pace"
    ],
-   "units": 0.91
+   "units": -1.0
   },
   {
    "week": 9,
@@ -308,18 +571,6 @@
    "strength": "Pick",
    "families": [
     "Schedule spots"
-   ],
-   "units": 0.91
-  },
-  {
-   "week": 9,
-   "game": "NYG @ PHI",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "Under 38.5",
-   "result": "W",
-   "strength": "Pick",
-   "families": [
-    "Windy games"
    ],
    "units": 0.91
   },
@@ -348,6 +599,45 @@
    "units": 0.91
   },
   {
+   "week": 9,
+   "game": "DEN @ CAR",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "Over 44.5",
+   "result": "W",
+   "strength": "Pick",
+   "families": [
+    "Injuries",
+    "Pace"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 9,
+   "game": "LAR @ WSH",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "Over 47.5",
+   "result": "L",
+   "strength": "Pick",
+   "families": [
+    "Injuries",
+    "Pace"
+   ],
+   "units": -1.0
+  },
+  {
+   "week": 9,
+   "game": "NYJ @ KC",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "Over 47.5",
+   "result": "L",
+   "strength": "Pick",
+   "families": [
+    "Injuries",
+    "Line movement"
+   ],
+   "units": -1.0
+  },
+  {
    "week": 10,
    "game": "WSH @ NYG",
    "kickoff": "Thu 8:15 PM",
@@ -355,7 +645,8 @@
    "result": "L",
    "strength": "Pick",
    "families": [
-    "Division games"
+    "Division games",
+    "Line movement"
    ],
    "units": -1.0
   },
@@ -373,18 +664,6 @@
   },
   {
    "week": 10,
-   "game": "JAX @ TEN",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "TEN +10.5",
-   "result": "L",
-   "strength": "Pick",
-   "families": [
-    "Big underdogs"
-   ],
-   "units": -1.0
-  },
-  {
-   "week": 10,
    "game": "PIT @ CIN",
    "kickoff": "Sun 8:20 PM",
    "pick": "Under 49.5",
@@ -397,14 +676,38 @@
    "units": -1.0
   },
   {
-   "week": 11,
-   "game": "IND @ HOU",
-   "kickoff": "Thu 8:15 PM",
-   "pick": "Under 44.5",
+   "week": 10,
+   "game": "JAX @ TEN",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "Over 45.5",
    "result": "W",
    "strength": "Pick",
    "families": [
-    "Division games"
+    "Injuries"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 10,
+   "game": "MIN @ GB",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "Over 42.5",
+   "result": "L",
+   "strength": "Pick",
+   "families": [
+    "Injuries"
+   ],
+   "units": -1.0
+  },
+  {
+   "week": 10,
+   "game": "SF @ DAL",
+   "kickoff": "Sun 4:25 PM",
+   "pick": "SF -3.5",
+   "result": "W",
+   "strength": "Pick",
+   "families": [
+    "Pass protection"
    ],
    "units": 0.91
   },
@@ -419,18 +722,6 @@
     "Windy games"
    ],
    "units": -1.0
-  },
-  {
-   "week": 11,
-   "game": "NO @ CHI",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "Under 48.5",
-   "result": "W",
-   "strength": "Pick",
-   "families": [
-    "Windy games"
-   ],
-   "units": 0.91
   },
   {
    "week": 11,
@@ -452,6 +743,7 @@
    "result": "L",
    "strength": "Pick",
    "families": [
+    "Injuries",
     "Windy games"
    ],
    "units": -1.0
@@ -468,6 +760,33 @@
     "Windy games"
    ],
    "units": 0.91
+  },
+  {
+   "week": 11,
+   "game": "TEN @ DAL",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "Over 54.5",
+   "result": "W",
+   "strength": "Pick",
+   "families": [
+    "Injuries",
+    "Line movement",
+    "Pace"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 12,
+   "game": "GB @ LAR",
+   "kickoff": "Wed 8:00 PM",
+   "pick": "Over 43.5",
+   "result": "L",
+   "strength": "Pick",
+   "families": [
+    "Pace",
+    "Long road trips"
+   ],
+   "units": -1.0
   },
   {
    "week": 12,
@@ -489,6 +808,7 @@
    "result": "W",
    "strength": "Pick",
    "families": [
+    "Line movement",
     "Windy games"
    ],
    "units": 0.91
@@ -525,7 +845,21 @@
    "result": "W",
    "strength": "Pick",
    "families": [
+    "Line movement",
     "Windy games"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 12,
+   "game": "WSH @ ARI",
+   "kickoff": "Sun 4:25 PM",
+   "pick": "Over 42.5",
+   "result": "W",
+   "strength": "Pick",
+   "families": [
+    "Injuries",
+    "Long road trips"
    ],
    "units": 0.91
   },
@@ -533,13 +867,39 @@
    "week": 12,
    "game": "CAR @ TB",
    "kickoff": "Mon 8:15 PM",
-   "pick": "Under 43.5",
+   "pick": "TB -3.5",
    "result": "L",
    "strength": "Pick",
    "families": [
-    "Division games"
+    "Team form",
+    "Injuries"
    ],
    "units": -1.0
+  },
+  {
+   "week": 12,
+   "game": "ATL @ MIN",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "Over 41.5",
+   "result": "W",
+   "strength": "Pick",
+   "families": [
+    "Injuries"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 12,
+   "game": "LV @ CLE",
+   "kickoff": "Sun 8:20 PM",
+   "pick": "Under 36.5",
+   "result": "W",
+   "strength": "Pick",
+   "families": [
+    "Injuries",
+    "Line movement"
+   ],
+   "units": 0.91
   },
   {
    "week": 13,
@@ -1421,13 +1781,13 @@
  ],
  "record": {
   "all": {
-   "w": 18,
-   "l": 24,
+   "w": 35,
+   "l": 34,
    "p": 1,
-   "units": -7.6,
+   "units": -2.1,
    "form": {
     "label": "Hot",
-    "recent": "7-3 last 10"
+    "recent": "8-2 last 10"
    }
   },
   "teasers": {
@@ -1443,67 +1803,163 @@
  },
  "by_type": [
   {
-   "label": "Windy games",
+   "label": "Injuries",
    "strength": "Pick",
-   "w": 7,
-   "l": 10,
+   "w": 12,
+   "l": 11,
    "p": 0,
-   "units": -3.6,
+   "units": -0.1,
    "form": {
     "label": "Steady",
     "recent": "5-5 last 10"
    }
   },
   {
-   "label": "Division games",
+   "label": "Line movement",
    "strength": "Pick",
-   "w": 4,
-   "l": 7,
+   "w": 8,
+   "l": 8,
    "p": 0,
-   "units": -3.4,
+   "units": -0.7,
    "form": {
     "label": "Cold",
     "recent": "4-6 last 10"
    }
   },
   {
+   "label": "Windy games",
+   "strength": "Pick",
+   "w": 4,
+   "l": 10,
+   "p": 0,
+   "units": -6.4,
+   "form": {
+    "label": "Cold",
+    "recent": "3-7 last 10"
+   }
+  },
+  {
    "label": "Schedule spots",
    "strength": "Pick",
    "w": 3,
-   "l": 5,
+   "l": 4,
    "p": 1,
-   "units": -2.3,
+   "units": -1.3,
+   "form": {
+    "label": "Steady",
+    "recent": "3-4 last 7"
+   }
+  },
+  {
+   "label": "Division games",
+   "strength": "Pick",
+   "w": 2,
+   "l": 5,
+   "p": 0,
+   "units": -3.2,
    "form": {
     "label": "Cold",
-    "recent": "3-5 last 8"
+    "recent": "2-5 last 7"
+   }
+  },
+  {
+   "label": "Pace",
+   "strength": "Pick",
+   "w": 4,
+   "l": 3,
+   "p": 0,
+   "units": 0.6,
+   "form": {
+    "label": "Steady",
+    "recent": "4-3 last 7"
    }
   },
   {
    "label": "Team form",
    "strength": "Pick",
    "w": 5,
-   "l": 1,
+   "l": 2,
    "p": 0,
-   "units": 3.6,
+   "units": 2.6,
    "form": {
     "label": "Hot",
-    "recent": "5-1 last 6"
+    "recent": "5-2 last 7"
+   }
+  },
+  {
+   "label": "Pass protection",
+   "strength": "Pick",
+   "w": 4,
+   "l": 1,
+   "p": 0,
+   "units": 2.6,
+   "form": {
+    "label": "Hot",
+    "recent": "4-1 last 5"
+   }
+  },
+  {
+   "label": "Division underdogs",
+   "strength": "Pick",
+   "w": 4,
+   "l": 1,
+   "p": 0,
+   "units": 2.6,
+   "form": {
+    "label": "Hot",
+    "recent": "4-1 last 5"
    }
   },
   {
    "label": "Totals far from average",
    "strength": "Pick",
-   "w": 1,
+   "w": 2,
+   "l": 3,
+   "p": 0,
+   "units": -1.2,
+   "form": {
+    "label": "Cold",
+    "recent": "2-3 last 5"
+   }
+  },
+  {
+   "label": "Long road trips",
+   "strength": "Pick",
+   "w": 3,
    "l": 2,
    "p": 0,
-   "units": -1.1,
+   "units": 0.7,
+   "form": {
+    "label": "Hot",
+    "recent": "3-2 last 5"
+   }
+  },
+  {
+   "label": "Rest and travel",
+   "strength": "Pick",
+   "w": 3,
+   "l": 0,
+   "p": 0,
+   "units": 2.7,
    "form": {
     "label": null,
     "recent": null
    }
   },
   {
-   "label": "Big underdogs",
+   "label": "Turnover luck",
+   "strength": "Pick",
+   "w": 2,
+   "l": 1,
+   "p": 0,
+   "units": 0.8,
+   "form": {
+    "label": null,
+    "recent": null
+   }
+  },
+  {
+   "label": "QB changes",
    "strength": "Pick",
    "w": 0,
    "l": 2,
@@ -1515,24 +1971,12 @@
    }
   },
   {
-   "label": "Rest and travel",
+   "label": "Big underdogs",
    "strength": "Pick",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "p": 0,
-   "units": 0,
-   "form": {
-    "label": null,
-    "recent": null
-   }
-  },
-  {
-   "label": "Turnover luck",
-   "strength": "Pick",
-   "w": 0,
-   "l": 0,
-   "p": 0,
-   "units": 0,
+   "units": -1.0,
    "form": {
     "label": null,
     "recent": null
@@ -1594,10 +2038,10 @@
   {
    "week": 2,
    "all": {
-    "w": 0,
-    "l": 0,
+    "w": 1,
+    "l": 2,
     "p": 0,
-    "units": 0
+    "units": -1.1
    },
    "teasers": {
     "w": 1,
@@ -1609,10 +2053,10 @@
   {
    "week": 3,
    "all": {
-    "w": 0,
-    "l": 6,
+    "w": 2,
+    "l": 8,
     "p": 0,
-    "units": -6.0
+    "units": -6.2
    },
    "teasers": {
     "w": 5,
@@ -1624,10 +2068,10 @@
   {
    "week": 4,
    "all": {
-    "w": 1,
-    "l": 4,
+    "w": 3,
+    "l": 3,
     "p": 0,
-    "units": -3.1
+    "units": -0.3
    },
    "teasers": {
     "w": 5,
@@ -1639,10 +2083,10 @@
   {
    "week": 5,
    "all": {
-    "w": 2,
-    "l": 1,
+    "w": 5,
+    "l": 2,
     "p": 0,
-    "units": 0.8
+    "units": 2.6
    },
    "teasers": {
     "w": 2,
@@ -1654,10 +2098,10 @@
   {
    "week": 6,
    "all": {
-    "w": 0,
+    "w": 4,
     "l": 1,
     "p": 0,
-    "units": -1.0
+    "units": 2.6
    },
    "teasers": {
     "w": 4,
@@ -1669,10 +2113,10 @@
   {
    "week": 7,
    "all": {
-    "w": 0,
-    "l": 2,
+    "w": 2,
+    "l": 3,
     "p": 0,
-    "units": -2.0
+    "units": -1.2
    },
    "teasers": {
     "w": 2,
@@ -1684,10 +2128,10 @@
   {
    "week": 8,
    "all": {
-    "w": 2,
-    "l": 1,
+    "w": 1,
+    "l": 3,
     "p": 0,
-    "units": 0.8
+    "units": -2.1
    },
    "teasers": {
     "w": 2,
@@ -1700,9 +2144,9 @@
    "week": 9,
    "all": {
     "w": 4,
-    "l": 0,
+    "l": 2,
     "p": 0,
-    "units": 3.6
+    "units": 1.6
    },
    "teasers": {
     "w": 0,
@@ -1714,10 +2158,10 @@
   {
    "week": 10,
    "all": {
-    "w": 0,
+    "w": 2,
     "l": 4,
     "p": 0,
-    "units": -4.0
+    "units": -2.2
    },
    "teasers": {
     "w": 3,
@@ -1729,10 +2173,10 @@
   {
    "week": 11,
    "all": {
-    "w": 3,
+    "w": 2,
     "l": 3,
     "p": 0,
-    "units": -0.3
+    "units": -1.2
    },
    "teasers": {
     "w": 1,
@@ -1744,10 +2188,10 @@
   {
    "week": 12,
    "all": {
-    "w": 4,
-    "l": 1,
+    "w": 7,
+    "l": 2,
     "p": 1,
-    "units": 2.6
+    "units": 4.4
    },
    "teasers": {
     "w": 2,
