@@ -1,7 +1,7 @@
 {
  "title": "ZC's The Board",
  "disclaimer": "Picks come from many models voting on each game, built on decades of NFL results. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 3, 2026 3:17 PM EST",
+ "updated": "Dec 4, 2026 12:14 AM EST",
  "season": 2026,
  "current_week": 13,
  "weeks": [
@@ -1305,7 +1305,7 @@
    "kickoff": "Thu 8:15 PM",
    "pick": "LAR +7.5",
    "reason": "Teased from +1.5 to +7.5",
-   "result": null,
+   "result": "W",
    "label": "Small underdog teased through 3 and 7",
    "rate": 0.77,
    "from": "LAR +1.5"
@@ -1920,7 +1920,7 @@
    "game": "WSH @ TEN",
    "kickoff": "Sun 1:00 PM",
    "pick": "Under 49.5",
-   "reason": "Winds around 15 mph expected",
+   "reason": "Winds around 18 mph expected",
    "result": null,
    "label": "Windy game total teased up",
    "rate": 0.73,
@@ -1935,17 +1935,19 @@
    "units": -2.1,
    "form": {
     "label": "Hot",
-    "recent": "8-2 last 10"
+    "recent": "8-2 last 10",
+    "run": 4
    }
   },
   "teasers": {
-   "w": 29,
+   "w": 30,
    "l": 8,
    "p": 0,
    "units": 0,
    "form": {
     "label": "Hot",
-    "recent": "8-2 last 10"
+    "recent": "8-2 last 10",
+    "run": 2
    }
   }
  },
@@ -1959,7 +1961,8 @@
    "units": -0.1,
    "form": {
     "label": "Steady",
-    "recent": "5-5 last 10"
+    "recent": "5-5 last 10",
+    "run": 2
    }
   },
   {
@@ -1970,8 +1973,9 @@
    "p": 0,
    "units": -0.7,
    "form": {
-    "label": "Cold",
-    "recent": "4-6 last 10"
+    "label": "Hot",
+    "recent": "4-6 last 10",
+    "run": 4
    }
   },
   {
@@ -1983,43 +1987,8 @@
    "units": -6.4,
    "form": {
     "label": "Cold",
-    "recent": "3-7 last 10"
-   }
-  },
-  {
-   "label": "Schedule spots",
-   "strength": "Pick",
-   "w": 3,
-   "l": 4,
-   "p": 1,
-   "units": -1.3,
-   "form": {
-    "label": "Steady",
-    "recent": "3-4 last 7"
-   }
-  },
-  {
-   "label": "Division games",
-   "strength": "Pick",
-   "w": 2,
-   "l": 5,
-   "p": 0,
-   "units": -3.2,
-   "form": {
-    "label": "Cold",
-    "recent": "2-5 last 7"
-   }
-  },
-  {
-   "label": "Pace",
-   "strength": "Pick",
-   "w": 4,
-   "l": 3,
-   "p": 0,
-   "units": 0.6,
-   "form": {
-    "label": "Steady",
-    "recent": "4-3 last 7"
+    "recent": "3-7 last 10",
+    "run": 2
    }
   },
   {
@@ -2031,7 +2000,47 @@
    "units": 2.6,
    "form": {
     "label": "Hot",
-    "recent": "5-2 last 7"
+    "recent": "5-2 last 7",
+    "run": 0
+   }
+  },
+  {
+   "label": "Pace",
+   "strength": "Pick",
+   "w": 4,
+   "l": 3,
+   "p": 0,
+   "units": 0.6,
+   "form": {
+    "label": "Steady",
+    "recent": "4-3 last 7",
+    "run": 0
+   }
+  },
+  {
+   "label": "Division games",
+   "strength": "Pick",
+   "w": 2,
+   "l": 5,
+   "p": 0,
+   "units": -3.2,
+   "form": {
+    "label": "Cold",
+    "recent": "2-5 last 7",
+    "run": 0
+   }
+  },
+  {
+   "label": "Schedule spots",
+   "strength": "Pick",
+   "w": 3,
+   "l": 4,
+   "p": 1,
+   "units": -1.3,
+   "form": {
+    "label": "Steady",
+    "recent": "3-4 last 7",
+    "run": 3
    }
   },
   {
@@ -2043,19 +2052,8 @@
    "units": 2.6,
    "form": {
     "label": "Hot",
-    "recent": "4-1 last 5"
-   }
-  },
-  {
-   "label": "Division underdogs",
-   "strength": "Pick",
-   "w": 4,
-   "l": 1,
-   "p": 0,
-   "units": 2.6,
-   "form": {
-    "label": "Hot",
-    "recent": "4-1 last 5"
+    "recent": "4-1 last 5",
+    "run": 2
    }
   },
   {
@@ -2067,7 +2065,21 @@
    "units": -1.2,
    "form": {
     "label": "Cold",
-    "recent": "2-3 last 5"
+    "recent": "2-3 last 5",
+    "run": 1
+   }
+  },
+  {
+   "label": "Division underdogs",
+   "strength": "Pick",
+   "w": 4,
+   "l": 1,
+   "p": 0,
+   "units": 2.6,
+   "form": {
+    "label": "Hot",
+    "recent": "4-1 last 5",
+    "run": 0
    }
   },
   {
@@ -2079,7 +2091,8 @@
    "units": 0.7,
    "form": {
     "label": "Hot",
-    "recent": "3-2 last 5"
+    "recent": "3-2 last 5",
+    "run": 1
    }
   },
   {
@@ -2091,7 +2104,8 @@
    "units": 2.7,
    "form": {
     "label": null,
-    "recent": null
+    "recent": null,
+    "run": 3
    }
   },
   {
@@ -2103,7 +2117,8 @@
    "units": 0.8,
    "form": {
     "label": null,
-    "recent": null
+    "recent": null,
+    "run": 0
    }
   },
   {
@@ -2115,7 +2130,8 @@
    "units": -2.0,
    "form": {
     "label": null,
-    "recent": null
+    "recent": null,
+    "run": 0
    }
   },
   {
@@ -2127,19 +2143,21 @@
    "units": -1.0,
    "form": {
     "label": null,
-    "recent": null
+    "recent": null,
+    "run": 0
    }
   },
   {
    "label": "Teaser: small underdog teased through 3 and 7",
    "strength": "Teaser",
-   "w": 29,
+   "w": 30,
    "l": 8,
    "p": 0,
    "units": 0,
    "form": {
     "label": "Hot",
-    "recent": "8-2 last 10"
+    "recent": "8-2 last 10",
+    "run": 2
    }
   },
   {
@@ -2151,7 +2169,8 @@
    "units": 0,
    "form": {
     "label": "Hot",
-    "recent": "9-1 last 10"
+    "recent": "9-1 last 10",
+    "run": 7
    }
   },
   {
@@ -2163,7 +2182,8 @@
    "units": 0,
    "form": {
     "label": null,
-    "recent": null
+    "recent": null,
+    "run": 3
    }
   }
  ],
@@ -2357,7 +2377,7 @@
     "units": 0
    },
    "teasers": {
-    "w": 0,
+    "w": 1,
     "l": 0,
     "p": 0,
     "units": 0
