@@ -1,7 +1,7 @@
 {
  "title": "ZC's The Board",
  "disclaimer": "Picks come from many models voting on each game, built on decades of NFL results. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 5, 2026 5:35 PM EST",
+ "updated": "Dec 5, 2026 9:24 PM EST",
  "season": 2026,
  "current_week": 13,
  "weeks": [
@@ -1660,12 +1660,12 @@
    "week": 13,
    "game": "SF @ NYG",
    "kickoff": "Sun 1:00 PM",
-   "pick": "SF -1",
-   "reason": "Teased from -7 to -1",
+   "pick": "SF -1.5",
+   "reason": "Teased from -7.5 to -1.5",
    "result": null,
    "label": "Favorite teased through 7 and 3",
    "rate": 0.732,
-   "from": "SF -7"
+   "from": "SF -7.5"
   },
   {
    "week": 11,
