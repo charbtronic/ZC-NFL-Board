@@ -97,21 +97,25 @@ const recOf = (ps) => { const r = { w: 0, l: 0, p: 0, units: 0 };
 const graded = (ps) => ps.filter(p => p.result);
 const TABS = [['picks', "This Week's Picks"], ['season', 'This Season'], ['teasers', 'Teasers'], ['record', 'Track Record']];
 
-let D, state = { view: 'home', tab: 'picks', week: null };
+const NBA_TABS = [['nba', "Today's Picks"], ['nba-season', 'This Season'], ['nba-record', 'Track Record']];
+let D, N = null, state = { view: 'home', tab: 'picks', week: null, nbaTab: 'nba', nbaWeek: null };
 const fromHash = () => {
   const h = location.hash.slice(1);
   if (TABS.some(t => t[0] === h)) { state.view = 'nfl'; state.tab = h; }
   else if (h === 'nfl') { state.view = 'nfl'; state.tab = 'picks'; }
-  else if (h === 'nba') state.view = 'nba';
+  else if (NBA_TABS.some(t => t[0] === h)) { state.view = 'nba'; state.nbaTab = h; }
   else state.view = 'home';
 };
-const go = (view, tab) => { state.view = view; if (tab) state.tab = tab;
-  history.replaceState(null, '', view === 'home' ? location.pathname : '#' + (view === 'nfl' ? state.tab : view)); render(); window.scrollTo(0, 0); };
+const go = (view, tab) => { state.view = view;
+  if (tab && view === 'nba') state.nbaTab = tab; else if (tab) state.tab = tab;
+  const hash = view === 'home' ? '' : '#' + (view === 'nfl' ? state.tab : state.nbaTab);
+  history.replaceState(null, '', hash || location.pathname); render(); window.scrollTo(0, 0); };
 document.getElementById('brand').onclick = () => go('home');
-document.querySelectorAll('.sport').forEach(b => b.onclick = () => go(b.dataset.sport, b.dataset.sport === 'nfl' ? 'picks' : null));
+document.querySelectorAll('.sport').forEach(b => b.onclick = () => go(b.dataset.sport, b.dataset.sport === 'nfl' ? 'picks' : 'nba'));
 window.addEventListener('hashchange', () => { fromHash(); if (D) render(); });
 let HIST = null;
 fetch('history.json?v=' + Date.now()).then(r => r.ok ? r.json() : null).then(x => { HIST = x; if (D && state.view === 'nfl' && state.tab === 'record') render(); }).catch(() => {});
+fetch('nba.json?v=' + Date.now()).then(r => r.ok ? r.json() : null).then(x => { N = x; if (D && state.view !== 'nfl') render(); }).catch(() => {});
 fetch('data.json?v=' + Date.now()).then(r => r.json()).then(d => {
   D = d;
   const done = D.by_week.filter(w => w.all.w + w.all.l + w.all.p > 0).map(w => w.week);
@@ -142,15 +146,120 @@ function viewHome(app) {
     <div class="rows"><div><b>${wk}</b> ${wk === 1 ? 'pick' : 'picks'} this week</div>
     <div class="mut">Against the spread ${recTxt(sp)} · Over/Unders ${recTxt(tot)}</div></div></button>`);
   nfl.onclick = () => go('nfl', 'picks');
-  const nba = $(`<button class="hubcard soon" aria-disabled="true"><div class="nm">NBA</div><div class="sub">Coming soon</div>
-    <div class="rows"><div class="mut">Models in the works</div></div></button>`);
-  nba.onclick = () => go('nba');
+  let nba;
+  if (N) {
+    const today = N.plays.filter(p => p.date === N.today).length;
+    const ns = recOf(N.plays.filter(p => p.bet === 'Spread')), nt = recOf(N.plays.filter(p => p.bet === 'Total'));
+    nba = $(`<button class="hubcard"><div class="nm">NBA</div><div class="sub">${nbaSeason()} season · ${fmtDay(N.today)}</div>
+      <div class="rows"><div><b>${today}</b> ${today === 1 ? 'pick' : 'picks'} today</div>
+      <div class="mut">Against the spread ${recTxt(ns)} · Over/Unders ${recTxt(nt)}</div></div></button>`);
+  } else nba = $(`<button class="hubcard"><div class="nm">NBA</div><div class="sub">Loading…</div></button>`);
+  nba.onclick = () => go('nba', 'nba');
   hub.append(nfl, nba); app.append(hub);
 }
 
+// ---------- NBA ----------
+const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const toDate = (s) => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const monday = (s) => { const d = toDate(s); d.setDate(d.getDate() - ((d.getDay() + 6) % 7)); return iso(d); };
+const weekLabel = (mon) => { const d = toDate(mon); return `Week of ${d.getMonth() + 1}/${d.getDate()}`; };
+const fmtDay = (s) => { const d = toDate(s); return d.toLocaleDateString('en-US', { weekday: 'short', month: 'numeric', day: 'numeric' }); };
+const nbaSeason = () => { const y = Number(N.season); return `${y - 1}-${String(y).slice(2)}`; };
+
 function viewNBA(app) {
-  app.append($(`<div><div class="kicker">NBA</div><h1>Coming <span class="acc">soon</span></h1>
-    <div class="disclaimer">NBA models are in the works. Picks will show up here once they're ready.</div></div>`));
+  if (!N) { app.append($(`<div class="empty">Loading NBA picks…</div>`)); return; }
+  const weeks = [...new Set(N.plays.map(p => monday(p.date)))].sort();
+  if (!state.nbaWeek || !weeks.includes(state.nbaWeek)) state.nbaWeek = weeks.length ? weeks[weeks.length - 1] : monday(N.today);
+  const head = { 'nba': fmtDay(N.today), 'nba-season': `${nbaSeason()} Season`, 'nba-record': 'Track Record' }[state.nbaTab];
+  app.append($(`<div><div class="kicker">NBA · ${nbaSeason()} season</div>
+    <h1>${state.nbaTab === 'nba' ? 'Today · <span class="acc">' + esc(head) + '</span>' : esc(head).replace(/(\d[\d-]*)/, '<span class="acc">$1</span>')}</h1>
+    <div class="meta">Updated ${esc(N.updated)}</div><div class="disclaimer">${esc(N.disclaimer)}</div></div>`));
+  const tabs = $(`<div class="tabs"></div>`);
+  NBA_TABS.forEach(([k, label]) => {
+    const b = $(`<button class="tab ${state.nbaTab === k ? 'on' : ''}">${label}</button>`);
+    b.onclick = () => go('nba', k); tabs.append(b);
+  });
+  app.append(tabs);
+  if (state.nbaTab === 'nba-season') {
+    const pills = $(`<div class="pills"></div>`);
+    weeks.forEach(w => { const b = $(`<button class="pill ${w === state.nbaWeek ? 'on' : ''}">${weekLabel(w)}</button>`);
+      b.onclick = () => { state.nbaWeek = w; render(); }; pills.append(b); });
+    if (weeks.length) app.append(pills);
+  }
+  ({ 'nba': nbaToday, 'nba-season': nbaSeasonView, 'nba-record': nbaRecord })[state.nbaTab](app);
+}
+
+function nbaList(app, ps, empty) {
+  if (!ps.length) { app.append($(`<div class="empty">${empty}</div>`)); return; }
+  app.append($(`<div class="card list">${ps.map(p => `<div class="item"><div>
+      <div class="p">${esc(p.pick)}</div>
+      <div class="s">${esc(p.game)}${p.tip ? ' · ' + esc(String(p.tip).replace(/^[A-Za-z]{3} /, '')) : ''}</div></div>${resTag(p.result)}</div>`).join('')}</div>`));
+}
+
+function nbaToday(app) {
+  const ps = N.plays.filter(p => p.date === N.today);
+  const n = ps.length;
+  app.append($(`<div class="tip"><b>${n ? n + (n === 1 ? ' pick' : ' picks') + ' today.' : 'No picks yet today.'}</b> Lines and injury news change through the day, so check back before tip off.</div>`));
+  app.append($(`<div class="section">Picks of the Day</div>`));
+  nbaList(app, ps, 'No picks yet today.');
+}
+
+function nbaSeasonView(app) {
+  const ps = N.plays.filter(p => monday(p.date) === state.nbaWeek);
+  const r = recOf(ps);
+  if (r.w + r.l + r.p) app.append($(`<div class="stats">
+    <div class="stat"><div class="v" style="color:var(--accent)">${recTxt(r)}</div><div class="l">${weekLabel(state.nbaWeek)} · ${pct(r)}</div></div>
+    <div class="stat"><div class="v">${recTxt(recOf(ps.filter(p => p.bet === 'Spread')))}</div><div class="l">Against the spread</div></div>
+    <div class="stat"><div class="v">${recTxt(recOf(ps.filter(p => p.bet === 'Total')))}</div><div class="l">Over/Unders</div></div>
+  </div>`));
+  else if (ps.length) app.append($(`<div class="tip">This week's picks haven't been graded yet.</div>`));
+  const days = [...new Set(ps.map(p => p.date))].sort().reverse();
+  if (!days.length) app.append($(`<div class="empty">No picks this week.</div>`));
+  days.forEach(d => {
+    const dp = ps.filter(p => p.date === d), dr = recOf(dp);
+    app.append($(`<div class="section">${fmtDay(d)} <small>${dr.w + dr.l + dr.p ? recTxt(dr) : ''}</small></div>`));
+    nbaList(app, dp, '');
+  });
+  // monthly records, once a month is over
+  const thisMonth = N.today.slice(0, 7);
+  const months = [...new Set(N.plays.map(p => p.date.slice(0, 7)))].filter(m => m < thisMonth).sort();
+  if (months.length) {
+    app.append($(`<div class="section">Monthly records</div>`));
+    app.append($(`<div class="stats">${months.map(m => { const mr = recOf(N.plays.filter(p => p.date.startsWith(m)));
+      return `<div class="stat"><div class="v">${recTxt(mr)}</div><div class="l">${MONTHS[Number(m.slice(5)) - 1]} · ${pct(mr)}</div></div>`; }).join('')}</div>`));
+  }
+}
+
+function nbaRecord(app) {
+  const g = graded(N.plays);
+  if (!g.length) { app.append($(`<div class="empty">No graded picks yet.</div>`)); return; }
+  const card = (r, label, accent) => `<div class="stat"><div class="v"${accent ? ' style="color:var(--accent)"' : ''}>${recTxt(r)}</div><div class="l">${label} · ${pct(r)}</div></div>`;
+  const since = (days) => { const d = toDate(N.today); d.setDate(d.getDate() - days); return iso(d); };
+  const range = (from) => N.plays.filter(p => p.date >= from && p.date < N.today);
+  const trio = (ps) => `<div class="stats">${card(recOf(ps), 'All picks', true)}${card(recOf(ps.filter(p => p.bet === 'Spread')), 'Against the spread')}${card(recOf(ps.filter(p => p.bet === 'Total')), 'Over/Unders')}</div>`;
+  app.append($(`<div class="section">${nbaSeason()} season</div>`));
+  app.append($(trio(N.plays)));
+  app.append($(`<div class="section">Last 7 days</div>`));
+  app.append($(trio(range(since(7)))));
+  app.append($(`<div class="section">Last 30 days</div>`));
+  app.append($(trio(range(since(30)))));
+  // hottest pick types: last 10 graded picks per type, 70%+ (5 minimum) or a 4+ win streak
+  const types = [...new Set(N.plays.flatMap(p => p.families || []))];
+  const hot = types.map(t => {
+    const ps = graded(N.plays.filter(p => (p.families || []).includes(t))).sort((a, b) => a.date < b.date ? -1 : 1);
+    const last = ps.filter(p => p.result !== 'P').slice(-10);
+    const w = last.filter(p => p.result === 'W').length, n = last.length;
+    let run = 0; for (let i = last.length - 1; i >= 0 && last[i].result === 'W'; i--) run++;
+    const show = n >= 5 && w / n >= 0.7 ? `${w}-${n - w}` : (run >= 4 ? `${run}-0` : '');
+    return { label: t, show, rate: n ? w / n : 0, season: recOf(ps) };
+  }).filter(t => t.show).sort((a, b) => b.rate - a.rate);
+  app.append($(`<div class="section">Hottest pick types</div>`));
+  if (!hot.length) app.append($(`<div class="empty">No pick types on a hot streak right now.</div>`));
+  else app.append($(`<div class="card"><table><thead><tr><th>Pick type</th><th class="n">Hot streak</th><th class="n">Season</th></tr></thead><tbody>
+    ${hot.map(t => `<tr><td>${esc(t.label)} ${formTag({ label: 'Hot', recent: t.show })}</td><td class="n">${esc(t.show)}</td><td class="n mut">${recTxt(t.season)}</td></tr>`).join('')}
+  </tbody></table></div>`));
+  app.append($(`<div class="meta" style="margin-top:12px">A hot streak shows recent results, not a prediction.</div>`));
 }
 
 function renderNFL(app) {
