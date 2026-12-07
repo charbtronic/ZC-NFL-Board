@@ -1,7 +1,7 @@
 {
  "title": "ZC's The Board",
  "disclaimer": "Picks come from many models voting on each game, built on decades of NFL results. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 7, 2026 5:18 PM EST",
+ "updated": "Dec 7, 2026 5:24 PM EST",
  "season": 2026,
  "current_week": 13,
  "weeks": [
@@ -30,7 +30,7 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Division games"
+    "Rivalry"
    ],
    "units": 0.91
   },
@@ -44,7 +44,7 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": -1.0
   },
@@ -58,7 +58,7 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": -1.0
   },
@@ -72,7 +72,7 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": -1.0
   },
@@ -86,7 +86,7 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Division games"
+    "Rivalry"
    ],
    "units": -1.0
   },
@@ -100,8 +100,8 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Division games",
-    "Windy games"
+    "Rivalry",
+    "Weather"
    ],
    "units": 0.91
   },
@@ -115,7 +115,7 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": -1.0
   },
@@ -129,7 +129,7 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "QB changes"
+    "New coach or QB"
    ],
    "units": -1.0
   },
@@ -143,7 +143,7 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": -1.0
   },
@@ -157,8 +157,8 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Line movement",
-    "Windy games"
+    "Line move",
+    "Weather"
    ],
    "units": -1.0
   },
@@ -172,7 +172,7 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "Big underdogs"
+    "Big underdog"
    ],
    "units": -1.0
   },
@@ -186,7 +186,7 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "Schedule spots"
+    "Schedule"
    ],
    "units": -1.0
   },
@@ -200,7 +200,7 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": 0.0
   },
@@ -214,8 +214,8 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Line movement",
-    "Windy games"
+    "Line move",
+    "Weather"
    ],
    "units": -1.0
   },
@@ -229,7 +229,7 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "Schedule spots"
+    "Schedule"
    ],
    "units": -1.0
   },
@@ -243,7 +243,7 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "QB changes"
+    "New coach or QB"
    ],
    "units": -1.0
   },
@@ -257,7 +257,7 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Windy games"
+    "Weather"
    ],
    "units": -1.0
   },
@@ -299,8 +299,8 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Division games",
-    "Windy games"
+    "Rivalry",
+    "Weather"
    ],
    "units": -1.0
   },
@@ -314,7 +314,7 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": 0.91
   },
@@ -328,7 +328,7 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": -1.0
   },
@@ -342,7 +342,7 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": 0.91
   },
@@ -356,7 +356,7 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": 0.91
   },
@@ -370,8 +370,8 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Totals far from average",
-    "Windy games"
+    "Total value",
+    "Weather"
    ],
    "units": -1.0
   },
@@ -385,7 +385,7 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": 0.91
   },
@@ -399,7 +399,7 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": -1.0
   },
@@ -413,8 +413,8 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Line movement",
-    "Long road trips"
+    "Line move",
+    "Travel & rest"
    ],
    "units": 0.91
   },
@@ -442,7 +442,7 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": -1.0
   },
@@ -456,7 +456,7 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "Schedule spots"
+    "Schedule"
    ],
    "units": -1.0
   },
@@ -470,7 +470,7 @@
    "bet": "Spread",
    "ml": "P",
    "families": [
-    "Pass protection"
+    "Stats edge"
    ],
    "units": 0.91
   },
@@ -512,8 +512,8 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Margin",
-    "Turnover luck"
+    "Power rating",
+    "Stats edge"
    ],
    "units": 0.91
   },
@@ -527,8 +527,8 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Rest and travel",
-    "Turnover luck"
+    "Travel & rest",
+    "Stats edge"
    ],
    "units": 0.91
   },
@@ -542,7 +542,7 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": -1.0
   },
@@ -556,8 +556,8 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Line movement",
-    "Windy games"
+    "Line move",
+    "Weather"
    ],
    "units": -1.0
   },
@@ -571,8 +571,8 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Margin",
-    "Rest and travel"
+    "Power rating",
+    "Travel & rest"
    ],
    "units": 0.91
   },
@@ -586,7 +586,7 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "Rest and travel"
+    "Travel & rest"
    ],
    "units": 0.91
   },
@@ -614,7 +614,7 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "Pass protection"
+    "Stats edge"
    ],
    "units": 0.91
   },
@@ -628,8 +628,8 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Division games",
-    "Line movement"
+    "Rivalry",
+    "Line move"
    ],
    "units": -1.0
   },
@@ -643,7 +643,7 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "Pass protection"
+    "Stats edge"
    ],
    "units": -1.0
   },
@@ -657,8 +657,8 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "Margin",
-    "Rest and travel"
+    "Power rating",
+    "Travel & rest"
    ],
    "units": -1.0
   },
@@ -672,7 +672,7 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": -1.0
   },
@@ -686,8 +686,8 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Margin",
-    "Pass protection"
+    "Power rating",
+    "Stats edge"
    ],
    "units": 0.91
   },
@@ -701,7 +701,7 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": 0.91
   },
@@ -715,8 +715,8 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Line movement",
-    "Windy games"
+    "Line move",
+    "Weather"
    ],
    "units": -1.0
   },
@@ -730,7 +730,7 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Schedule spots"
+    "Schedule"
    ],
    "units": 0.91
   },
@@ -744,7 +744,7 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": -1.0
   },
@@ -758,7 +758,7 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Division games"
+    "Rivalry"
    ],
    "units": 0.91
   },
@@ -772,7 +772,7 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": -1.0
   },
@@ -786,7 +786,7 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": 0.91
   },
@@ -814,8 +814,8 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Margin",
-    "Schedule spots"
+    "Power rating",
+    "Schedule"
    ],
    "units": 0.91
   },
@@ -829,7 +829,7 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Windy games"
+    "Weather"
    ],
    "units": 0.91
   },
@@ -857,7 +857,7 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": 0.91
   },
@@ -871,7 +871,7 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": -1.0
   },
@@ -899,8 +899,8 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Division games",
-    "Line movement"
+    "Rivalry",
+    "Line move"
    ],
    "units": -1.0
   },
@@ -914,7 +914,7 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": -1.0
   },
@@ -928,7 +928,7 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Windy games"
+    "Weather"
    ],
    "units": -1.0
   },
@@ -942,7 +942,7 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": 0.91
   },
@@ -970,7 +970,7 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": 0.91
   },
@@ -998,7 +998,7 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Pass protection"
+    "Stats edge"
    ],
    "units": 0.91
   },
@@ -1012,8 +1012,8 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Division games",
-    "Totals far from average"
+    "Rivalry",
+    "Total value"
    ],
    "units": -1.0
   },
@@ -1027,7 +1027,7 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": -1.0
   },
@@ -1041,7 +1041,7 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Division games"
+    "Rivalry"
    ],
    "units": 0.91
   },
@@ -1055,7 +1055,7 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Windy games"
+    "Weather"
    ],
    "units": -1.0
   },
@@ -1069,7 +1069,7 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Windy games"
+    "Weather"
    ],
    "units": 0.91
   },
@@ -1083,7 +1083,7 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": 0.91
   },
@@ -1097,8 +1097,8 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Margin",
-    "Turnover luck"
+    "Power rating",
+    "Stats edge"
    ],
    "units": 0.91
   },
@@ -1112,8 +1112,8 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Margin",
-    "Rest and travel"
+    "Power rating",
+    "Travel & rest"
    ],
    "units": 0.91
   },
@@ -1127,7 +1127,7 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Windy games"
+    "Weather"
    ],
    "units": -1.0
   },
@@ -1141,7 +1141,7 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": 0.91
   },
@@ -1155,8 +1155,8 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Totals far from average",
-    "Windy games"
+    "Total value",
+    "Weather"
    ],
    "units": 0.91
   },
@@ -1170,7 +1170,7 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": 0.91
   },
@@ -1184,7 +1184,7 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Schedule spots"
+    "Schedule"
    ],
    "units": 0.91
   },
@@ -1198,8 +1198,8 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Line movement",
-    "Windy games"
+    "Line move",
+    "Weather"
    ],
    "units": 0.91
   },
@@ -1213,7 +1213,7 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Schedule spots"
+    "Schedule"
    ],
    "units": 0.0
   },
@@ -1241,7 +1241,7 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": -1.0
   },
@@ -1255,7 +1255,7 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": 0.91
   },
@@ -1269,8 +1269,8 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Line movement",
-    "Windy games"
+    "Line move",
+    "Weather"
    ],
    "units": 0.91
   },
@@ -1299,8 +1299,8 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Line movement",
-    "Windy games"
+    "Line move",
+    "Weather"
    ],
    "units": 0.91
   },
@@ -1314,7 +1314,7 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": 0.91
   },
@@ -1328,7 +1328,7 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Windy games"
+    "Weather"
    ],
    "units": 0.91
   },
@@ -1342,8 +1342,8 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Line movement",
-    "Windy games"
+    "Line move",
+    "Weather"
    ],
    "units": -1.0
   },
@@ -1357,7 +1357,7 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": 0.91
   },
@@ -1371,7 +1371,7 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": -1.0
   },
@@ -1385,7 +1385,7 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Windy games"
+    "Weather"
    ],
    "units": 0.91
   },
@@ -1399,8 +1399,8 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Totals far from average",
-    "Windy games"
+    "Total value",
+    "Weather"
    ],
    "units": null
   },
@@ -1414,7 +1414,7 @@
    "bet": "Spread",
    "ml": null,
    "families": [
-    "Margin"
+    "Power rating"
    ],
    "units": null
   }
@@ -1427,7 +1427,7 @@
    "pick": "HOU +7.5",
    "reason": "Teased from +1.5 to +7.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "HOU +1.5"
   },
@@ -1438,7 +1438,7 @@
    "pick": "NYJ +7.5",
    "reason": "Teased from +1.5 to +7.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "NYJ +1.5"
   },
@@ -1449,7 +1449,7 @@
    "pick": "DEN +8.5",
    "reason": "Teased from +2.5 to +8.5",
    "result": "L",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "DEN +2.5"
   },
@@ -1460,7 +1460,7 @@
    "pick": "GB +8.5",
    "reason": "Teased from +2.5 to +8.5",
    "result": "L",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "GB +2.5"
   },
@@ -1471,7 +1471,7 @@
    "pick": "ATL +8.5",
    "reason": "Teased from +2.5 to +8.5",
    "result": "L",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "ATL +2.5"
   },
@@ -1482,7 +1482,7 @@
    "pick": "IND +7.5",
    "reason": "Teased from +1.5 to +7.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "IND +1.5"
   },
@@ -1493,7 +1493,7 @@
    "pick": "CLE +8.5",
    "reason": "Teased from +2.5 to +8.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "CLE +2.5"
   },
@@ -1504,7 +1504,7 @@
    "pick": "JAX +8.5",
    "reason": "Teased from +2.5 to +8.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "JAX +2.5"
   },
@@ -1515,7 +1515,7 @@
    "pick": "TEN +8.5",
    "reason": "Teased from +2.5 to +8.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "TEN +2.5"
   },
@@ -1526,7 +1526,7 @@
    "pick": "LAR +7.5",
    "reason": "Teased from +1.5 to +7.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "LAR +1.5"
   },
@@ -1537,7 +1537,7 @@
    "pick": "NYG +8.5",
    "reason": "Teased from +2.5 to +8.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "NYG +2.5"
   },
@@ -1548,7 +1548,7 @@
    "pick": "TB +8.5",
    "reason": "Teased from +2.5 to +8.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "TB +2.5"
   },
@@ -1559,7 +1559,7 @@
    "pick": "JAX +8.5",
    "reason": "Teased from +2.5 to +8.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "JAX +2.5"
   },
@@ -1570,7 +1570,7 @@
    "pick": "CLE +8.5",
    "reason": "Teased from +2.5 to +8.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "CLE +2.5"
   },
@@ -1581,7 +1581,7 @@
    "pick": "TEN +8.5",
    "reason": "Teased from +2.5 to +8.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "TEN +2.5"
   },
@@ -1592,7 +1592,7 @@
    "pick": "MIN +7.5",
    "reason": "Teased from +1.5 to +7.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "MIN +1.5"
   },
@@ -1603,7 +1603,7 @@
    "pick": "GB +7.5",
    "reason": "Teased from +1.5 to +7.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "GB +1.5"
   },
@@ -1614,7 +1614,7 @@
    "pick": "NE +8.5",
    "reason": "Teased from +2.5 to +8.5",
    "result": "L",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "NE +2.5"
   },
@@ -1625,7 +1625,7 @@
    "pick": "DET +7.5",
    "reason": "Teased from +1.5 to +7.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "DET +1.5"
   },
@@ -1636,7 +1636,7 @@
    "pick": "LAR +7.5",
    "reason": "Teased from +1.5 to +7.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "LAR +1.5"
   },
@@ -1647,7 +1647,7 @@
    "pick": "PIT +8.5",
    "reason": "Teased from +2.5 to +8.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "PIT +2.5"
   },
@@ -1658,7 +1658,7 @@
    "pick": "GB +8.5",
    "reason": "Teased from +2.5 to +8.5",
    "result": "L",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "GB +2.5"
   },
@@ -1669,7 +1669,7 @@
    "pick": "SF +7.5",
    "reason": "Teased from +1.5 to +7.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "SF +1.5"
   },
@@ -1680,7 +1680,7 @@
    "pick": "BAL +8.5",
    "reason": "Teased from +2.5 to +8.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "BAL +2.5"
   },
@@ -1691,7 +1691,7 @@
    "pick": "ATL +7.5",
    "reason": "Teased from +1.5 to +7.5",
    "result": "L",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "ATL +1.5"
   },
@@ -1702,7 +1702,7 @@
    "pick": "NYG +7.5",
    "reason": "Teased from +1.5 to +7.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "NYG +1.5"
   },
@@ -1713,7 +1713,7 @@
    "pick": "TB +8.5",
    "reason": "Teased from +2.5 to +8.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "TB +2.5"
   },
@@ -1724,7 +1724,7 @@
    "pick": "HOU +8.5",
    "reason": "Teased from +2.5 to +8.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "HOU +2.5"
   },
@@ -1735,7 +1735,7 @@
    "pick": "CLE +8.5",
    "reason": "Teased from +2.5 to +8.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "CLE +2.5"
   },
@@ -1746,7 +1746,7 @@
    "pick": "NO +8.5",
    "reason": "Teased from +2.5 to +8.5",
    "result": "L",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "NO +2.5"
   },
@@ -1757,7 +1757,7 @@
    "pick": "GB +7.5",
    "reason": "Teased from +1.5 to +7.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "GB +1.5"
   },
@@ -1768,7 +1768,7 @@
    "pick": "ATL +7.5",
    "reason": "Teased from +1.5 to +7.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "ATL +1.5"
   },
@@ -1779,7 +1779,7 @@
    "pick": "WSH +7.5",
    "reason": "Teased from +1.5 to +7.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "WSH +1.5"
   },
@@ -1790,7 +1790,7 @@
    "pick": "LV +7.5",
    "reason": "Teased from +1.5 to +7.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "LV +1.5"
   },
@@ -1801,7 +1801,7 @@
    "pick": "NO +7.5",
    "reason": "Teased from +1.5 to +7.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "NO +1.5"
   },
@@ -1812,7 +1812,7 @@
    "pick": "MIN +8.5",
    "reason": "Teased from +2.5 to +8.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "MIN +2.5"
   },
@@ -1823,7 +1823,7 @@
    "pick": "KC +7.5",
    "reason": "Teased from +1.5 to +7.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "KC +1.5"
   },
@@ -1834,7 +1834,7 @@
    "pick": "ATL +8.5",
    "reason": "Teased from +2.5 to +8.5",
    "result": "W",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "ATL +2.5"
   },
@@ -1845,7 +1845,7 @@
    "pick": "ATL +8.5",
    "reason": "Teased from +2.5 to +8.5",
    "result": "L",
-   "label": "Small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "ATL +2.5"
   },
@@ -1856,7 +1856,7 @@
    "pick": "LAC -2.5",
    "reason": "Teased from -8.5 to -2.5",
    "result": "L",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "LAC -8.5"
   },
@@ -1867,7 +1867,7 @@
    "pick": "BUF -2.5",
    "reason": "Teased from -8.5 to -2.5",
    "result": "L",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "BUF -8.5"
   },
@@ -1878,7 +1878,7 @@
    "pick": "LAR -1",
    "reason": "Teased from -7 to -1",
    "result": "W",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "LAR -7"
   },
@@ -1889,7 +1889,7 @@
    "pick": "BAL -2.5",
    "reason": "Teased from -8.5 to -2.5",
    "result": "L",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "BAL -8.5"
   },
@@ -1900,7 +1900,7 @@
    "pick": "PHI -1",
    "reason": "Teased from -7 to -1",
    "result": "W",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "PHI -7"
   },
@@ -1911,7 +1911,7 @@
    "pick": "TB -2.5",
    "reason": "Teased from -8.5 to -2.5",
    "result": "L",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "TB -8.5"
   },
@@ -1922,7 +1922,7 @@
    "pick": "JAX -2.5",
    "reason": "Teased from -8.5 to -2.5",
    "result": "W",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "JAX -8.5"
   },
@@ -1933,7 +1933,7 @@
    "pick": "DET -1",
    "reason": "Teased from -7 to -1",
    "result": "P",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "DET -7"
   },
@@ -1944,7 +1944,7 @@
    "pick": "BUF -1",
    "reason": "Teased from -7 to -1",
    "result": "W",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "BUF -7"
   },
@@ -1955,7 +1955,7 @@
    "pick": "CIN -1",
    "reason": "Teased from -7 to -1",
    "result": "L",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "CIN -7"
   },
@@ -1966,7 +1966,7 @@
    "pick": "LAR -2.5",
    "reason": "Teased from -8.5 to -2.5",
    "result": "W",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "LAR -8.5"
   },
@@ -1977,7 +1977,7 @@
    "pick": "BUF -2.5",
    "reason": "Teased from -8.5 to -2.5",
    "result": "W",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "BUF -8.5"
   },
@@ -1988,7 +1988,7 @@
    "pick": "SF -1.5",
    "reason": "Teased from -7.5 to -1.5",
    "result": "W",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "SF -7.5"
   },
@@ -1999,7 +1999,7 @@
    "pick": "DAL -2.5",
    "reason": "Teased from -8.5 to -2.5",
    "result": "L",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "DAL -8.5"
   },
@@ -2010,7 +2010,7 @@
    "pick": "KC -1.5",
    "reason": "Teased from -7.5 to -1.5",
    "result": "W",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "KC -7.5"
   },
@@ -2021,7 +2021,7 @@
    "pick": "NE -1.5",
    "reason": "Teased from -7.5 to -1.5",
    "result": "W",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "NE -7.5"
   },
@@ -2032,7 +2032,7 @@
    "pick": "JAX -1.5",
    "reason": "Teased from -7.5 to -1.5",
    "result": "W",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "JAX -7.5"
   },
@@ -2043,7 +2043,7 @@
    "pick": "DET -1",
    "reason": "Teased from -7 to -1",
    "result": "W",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "DET -7"
   },
@@ -2054,7 +2054,7 @@
    "pick": "BUF -1",
    "reason": "Teased from -7 to -1",
    "result": "L",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "BUF -7"
   },
@@ -2065,7 +2065,7 @@
    "pick": "SEA -2.5",
    "reason": "Teased from -8.5 to -2.5",
    "result": "L",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "SEA -8.5"
   },
@@ -2076,7 +2076,7 @@
    "pick": "SF -1.5",
    "reason": "Teased from -7.5 to -1.5",
    "result": "W",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "SF -7.5"
   },
@@ -2087,7 +2087,7 @@
    "pick": "SEA -1",
    "reason": "Teased from -7 to -1",
    "result": "W",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "SEA -7"
   },
@@ -2098,7 +2098,7 @@
    "pick": "CIN -1.5",
    "reason": "Teased from -7.5 to -1.5",
    "result": "W",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "CIN -7.5"
   },
@@ -2109,7 +2109,7 @@
    "pick": "NE -1",
    "reason": "Teased from -7 to -1",
    "result": "W",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "NE -7"
   },
@@ -2120,7 +2120,7 @@
    "pick": "KC -2.5",
    "reason": "Teased from -8.5 to -2.5",
    "result": "W",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "KC -8.5"
   },
@@ -2131,7 +2131,7 @@
    "pick": "DAL -1",
    "reason": "Teased from -7 to -1",
    "result": "L",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "DAL -7"
   },
@@ -2142,7 +2142,7 @@
    "pick": "CIN -2.5",
    "reason": "Teased from -8.5 to -2.5",
    "result": "W",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "CIN -8.5"
   },
@@ -2153,7 +2153,7 @@
    "pick": "SF -1",
    "reason": "Teased from -7 to -1",
    "result": "W",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "SF -7"
   },
@@ -2164,7 +2164,7 @@
    "pick": "SF -2.5",
    "reason": "Teased from -8.5 to -2.5",
    "result": "W",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "SF -8.5"
   },
@@ -2175,7 +2175,7 @@
    "pick": "DAL -1.5",
    "reason": "Teased from -7.5 to -1.5",
    "result": "W",
-   "label": "Favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "DAL -7.5"
   },
@@ -2186,7 +2186,7 @@
    "pick": "Under 48.5",
    "reason": "Winds around 17 mph expected",
    "result": "L",
-   "label": "Windy game total teased up",
+   "label": "Teaser: windy under",
    "rate": 0.73,
    "from": "Under 42.5"
   },
@@ -2197,7 +2197,7 @@
    "pick": "Under 46.5",
    "reason": "Winds around 16 mph expected",
    "result": "W",
-   "label": "Windy game total teased up",
+   "label": "Teaser: windy under",
    "rate": 0.73,
    "from": "Under 40.5"
   },
@@ -2208,7 +2208,7 @@
    "pick": "Under 52.5",
    "reason": "Winds around 19 mph expected",
    "result": "W",
-   "label": "Windy game total teased up",
+   "label": "Teaser: windy under",
    "rate": 0.73,
    "from": "Under 46.5"
   },
@@ -2219,7 +2219,7 @@
    "pick": "Under 60.5",
    "reason": "Winds around 17 mph expected",
    "result": "W",
-   "label": "Windy game total teased up",
+   "label": "Teaser: windy under",
    "rate": 0.73,
    "from": "Under 54.5"
   },
@@ -2230,7 +2230,7 @@
    "pick": "Under 48.5",
    "reason": "Winds around 15 mph expected",
    "result": "W",
-   "label": "Windy game total teased up",
+   "label": "Teaser: windy under",
    "rate": 0.73,
    "from": "Under 42.5"
   },
@@ -2241,7 +2241,7 @@
    "pick": "Under 47.5",
    "reason": "Winds around 15 mph expected",
    "result": "W",
-   "label": "Windy game total teased up",
+   "label": "Teaser: windy under",
    "rate": 0.73,
    "from": "Under 41.5"
   }
@@ -2272,7 +2272,7 @@
  },
  "by_type": [
   {
-   "label": "Margin",
+   "label": "Power rating",
    "strength": "Pick",
    "w": 21,
    "l": 18,
@@ -2285,7 +2285,7 @@
    }
   },
   {
-   "label": "Windy games",
+   "label": "Weather",
    "strength": "Pick",
    "w": 9,
    "l": 11,
@@ -2298,7 +2298,7 @@
    }
   },
   {
-   "label": "Line movement",
+   "label": "Line move",
    "strength": "Pick",
    "w": 4,
    "l": 7,
@@ -2308,6 +2308,19 @@
     "label": null,
     "recent": null,
     "run": 0
+   }
+  },
+  {
+   "label": "Rivalry",
+   "strength": "Pick",
+   "w": 4,
+   "l": 5,
+   "p": 0,
+   "units": -1.4,
+   "form": {
+    "label": null,
+    "recent": null,
+    "run": 1
    }
   },
   {
@@ -2324,20 +2337,20 @@
    }
   },
   {
-   "label": "Division games",
+   "label": "Stats edge",
    "strength": "Pick",
-   "w": 4,
-   "l": 5,
+   "w": 7,
+   "l": 1,
    "p": 0,
-   "units": -1.4,
+   "units": 5.4,
    "form": {
     "label": null,
     "recent": null,
-    "run": 1
+    "run": 3
    }
   },
   {
-   "label": "Schedule spots",
+   "label": "Schedule",
    "strength": "Pick",
    "w": 3,
    "l": 3,
@@ -2347,6 +2360,19 @@
     "label": null,
     "recent": null,
     "run": 3
+   }
+  },
+  {
+   "label": "Travel & rest",
+   "strength": "Pick",
+   "w": 5,
+   "l": 1,
+   "p": 0,
+   "units": 3.6,
+   "form": {
+    "label": null,
+    "recent": null,
+    "run": 1
    }
   },
   {
@@ -2363,33 +2389,7 @@
    }
   },
   {
-   "label": "Rest and travel",
-   "strength": "Pick",
-   "w": 4,
-   "l": 1,
-   "p": 0,
-   "units": 2.6,
-   "form": {
-    "label": null,
-    "recent": null,
-    "run": 1
-   }
-  },
-  {
-   "label": "Pass protection",
-   "strength": "Pick",
-   "w": 4,
-   "l": 1,
-   "p": 0,
-   "units": 2.6,
-   "form": {
-    "label": null,
-    "recent": null,
-    "run": 2
-   }
-  },
-  {
-   "label": "Totals far from average",
+   "label": "Total value",
    "strength": "Pick",
    "w": 1,
    "l": 2,
@@ -2402,20 +2402,7 @@
    }
   },
   {
-   "label": "Turnover luck",
-   "strength": "Pick",
-   "w": 3,
-   "l": 0,
-   "p": 0,
-   "units": 2.7,
-   "form": {
-    "label": null,
-    "recent": null,
-    "run": 3
-   }
-  },
-  {
-   "label": "QB changes",
+   "label": "New coach or QB",
    "strength": "Pick",
    "w": 0,
    "l": 2,
@@ -2428,7 +2415,7 @@
    }
   },
   {
-   "label": "Big underdogs",
+   "label": "Big underdog",
    "strength": "Pick",
    "w": 0,
    "l": 1,
@@ -2441,20 +2428,7 @@
    }
   },
   {
-   "label": "Long road trips",
-   "strength": "Pick",
-   "w": 1,
-   "l": 0,
-   "p": 0,
-   "units": 0.9,
-   "form": {
-    "label": null,
-    "recent": null,
-    "run": 1
-   }
-  },
-  {
-   "label": "Teaser: small underdog teased through 3 and 7",
+   "label": "Teaser: small underdog",
    "strength": "Teaser",
    "w": 31,
    "l": 8,
@@ -2467,7 +2441,7 @@
    }
   },
   {
-   "label": "Teaser: favorite teased through 7 and 3 (2-team teasers at -110 or better only)",
+   "label": "Teaser: favorite (2-team at -110 or better)",
    "strength": "Teaser",
    "w": 20,
    "l": 9,
@@ -2480,7 +2454,7 @@
    }
   },
   {
-   "label": "Teaser: windy game total teased up",
+   "label": "Teaser: windy under",
    "strength": "Teaser",
    "w": 5,
    "l": 1,
