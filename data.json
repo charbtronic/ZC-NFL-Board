@@ -1,7 +1,7 @@
 {
  "title": "ZC's The Board",
  "disclaimer": "Picks come from many models voting on each game, built on decades of NFL results. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 7, 2026 4:55 PM EST",
+ "updated": "Dec 7, 2026 5:18 PM EST",
  "season": 2026,
  "current_week": 13,
  "weeks": [
@@ -2350,19 +2350,6 @@
    }
   },
   {
-   "label": "Pass protection",
-   "strength": "Pick",
-   "w": 4,
-   "l": 1,
-   "p": 0,
-   "units": 2.6,
-   "form": {
-    "label": null,
-    "recent": null,
-    "run": 2
-   }
-  },
-  {
    "label": "Team form",
    "strength": "Pick",
    "w": 4,
@@ -2389,16 +2376,16 @@
    }
   },
   {
-   "label": "Turnover luck",
+   "label": "Pass protection",
    "strength": "Pick",
-   "w": 3,
-   "l": 0,
+   "w": 4,
+   "l": 1,
    "p": 0,
-   "units": 2.7,
+   "units": 2.6,
    "form": {
     "label": null,
     "recent": null,
-    "run": 3
+    "run": 2
    }
   },
   {
@@ -2415,12 +2402,38 @@
    }
   },
   {
+   "label": "Turnover luck",
+   "strength": "Pick",
+   "w": 3,
+   "l": 0,
+   "p": 0,
+   "units": 2.7,
+   "form": {
+    "label": null,
+    "recent": null,
+    "run": 3
+   }
+  },
+  {
    "label": "QB changes",
    "strength": "Pick",
    "w": 0,
    "l": 2,
    "p": 0,
    "units": -2.0,
+   "form": {
+    "label": null,
+    "recent": null,
+    "run": 0
+   }
+  },
+  {
+   "label": "Big underdogs",
+   "strength": "Pick",
+   "w": 0,
+   "l": 1,
+   "p": 0,
+   "units": -1.0,
    "form": {
     "label": null,
     "recent": null,
@@ -2438,19 +2451,6 @@
     "label": null,
     "recent": null,
     "run": 1
-   }
-  },
-  {
-   "label": "Big underdogs",
-   "strength": "Pick",
-   "w": 0,
-   "l": 1,
-   "p": 0,
-   "units": -1.0,
-   "form": {
-    "label": null,
-    "recent": null,
-    "run": 0
    }
   },
   {
