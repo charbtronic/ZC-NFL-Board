@@ -115,7 +115,9 @@ document.querySelectorAll('.sport').forEach(b => b.onclick = () => go(b.dataset.
 window.addEventListener('hashchange', () => { fromHash(); if (D) render(); });
 let HIST = null;
 fetch('history.json?v=' + Date.now()).then(r => r.ok ? r.json() : null).then(x => { HIST = x; if (D && state.view === 'nfl' && state.tab === 'record') render(); }).catch(() => {});
-fetch('nba.json?v=' + Date.now()).then(r => r.ok ? r.json() : null).then(x => { N = x; if (D && state.view !== 'nfl') render(); }).catch(() => {});
+fetch('nba.json?v=' + Date.now()).then(r => r.ok ? r.json() : null).then(x => { N = x || false; if (D && state.view !== 'nfl') render(); }).catch(() => { N = false; if (D && state.view !== 'nfl') render(); });
+// NBA stays "Coming soon" until nba.json has at least one live pick
+const nbaSoon = () => N === false || (N && !(N.plays || []).length);
 fetch('data.json?v=' + Date.now()).then(r => r.json()).then(d => {
   D = d;
   const done = D.by_week.filter(w => w.all.w + w.all.l + w.all.p > 0).map(w => w.week);
@@ -147,14 +149,17 @@ function viewHome(app) {
     <div class="mut">Against the spread ${recTxt(sp)} · Over/Unders ${recTxt(tot)}</div></div></button>`);
   nfl.onclick = () => go('nfl', 'picks');
   let nba;
-  if (N) {
+  if (nbaSoon()) {
+    nba = $(`<button class="hubcard soon" aria-disabled="true"><div class="nm">NBA</div><div class="sub">Coming soon</div>
+      <div class="rows"><div class="mut">Models are being tracked behind the scenes. Picks will show here once they go live.</div></div></button>`);
+  } else if (N) {
     const today = N.plays.filter(p => p.date === N.today).length;
     const ns = recOf(N.plays.filter(p => p.bet === 'Spread')), nt = recOf(N.plays.filter(p => p.bet === 'Total'));
     nba = $(`<button class="hubcard"><div class="nm">NBA</div><div class="sub">${nbaSeason()} season · ${fmtDay(N.today)}</div>
       <div class="rows"><div><b>${today}</b> ${today === 1 ? 'pick' : 'picks'} today</div>
       <div class="mut">Against the spread ${recTxt(ns)} · Over/Unders ${recTxt(nt)}</div></div></button>`);
   } else nba = $(`<button class="hubcard"><div class="nm">NBA</div><div class="sub">Loading…</div></button>`);
-  nba.onclick = () => go('nba', 'nba');
+  if (!nbaSoon()) nba.onclick = () => go('nba', 'nba');
   hub.append(nfl, nba); app.append(hub);
 }
 
@@ -168,6 +173,8 @@ const fmtDay = (s) => { const d = toDate(s); return d.toLocaleDateString('en-US'
 const nbaSeason = () => { const y = Number(N.season); return `${y - 1}-${String(y).slice(2)}`; };
 
 function viewNBA(app) {
+  if (nbaSoon()) { app.append($(`<div><div class="kicker">NBA</div><h1>Coming <span class="acc">soon</span></h1>
+    <div class="disclaimer">Models are being tracked behind the scenes. Picks will show here once they go live.</div></div>`)); return; }
   if (!N) { app.append($(`<div class="empty">Loading NBA picks…</div>`)); return; }
   const weeks = [...new Set(N.plays.map(p => monday(p.date)))].sort();
   if (!state.nbaWeek || !weeks.includes(state.nbaWeek)) state.nbaWeek = weeks.length ? weeks[weeks.length - 1] : monday(N.today);
