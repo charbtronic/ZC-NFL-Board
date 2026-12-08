@@ -101,7 +101,7 @@ const NBA_TABS = [['nba', "Today's Picks"], ['nba-season', 'This Season'], ['nba
 let D, N = null, state = { view: 'home', tab: 'picks', week: null, nbaTab: 'nba', nbaWeek: null };
 const fromHash = () => {
   const h = location.hash.slice(1);
-  if (TABS.some(t => t[0] === h)) { state.view = 'nfl'; state.tab = h; }
+  if (TABS.some(t => t[0] === h) || h === 'props') { state.view = 'nfl'; state.tab = h; }
   else if (h === 'nfl') { state.view = 'nfl'; state.tab = 'picks'; }
   else if (NBA_TABS.some(t => t[0] === h)) { state.view = 'nba'; state.nbaTab = h; }
   else state.view = 'home';
@@ -270,30 +270,41 @@ function nbaRecord(app) {
 }
 
 function renderNFL(app) {
-  const head = { picks: `Week ${D.current_week}`, season: `${D.season} Season`, teasers: `Week ${state.week} Teasers`, record: 'Track Record' }[state.tab];
+  const head = { picks: `Week ${D.current_week}`, season: `${D.season} Season`, teasers: `Week ${state.week} Teasers`, props: `Week ${state.week} Player Props`, record: 'Track Record' }[state.tab];
   app.append($(`<div><div class="kicker">NFL · ${D.season} season</div>
     <h1>${esc(head).replace(/(\d+)/, '<span class="acc">$1</span>')}</h1>
     <div class="meta">Updated ${esc(D.updated)}</div><div class="disclaimer">${esc(D.disclaimer)}</div></div>`));
   const tabs = $(`<div class="tabs"></div>`);
-  TABS.forEach(([k, label]) => {
+  const tabsNow = (D.prop_picks && D.prop_picks.length) ? [...TABS.slice(0, 3), ['props', 'Player Props'], TABS[3]] : TABS;
+  tabsNow.forEach(([k, label]) => {
     const b = $(`<button class="tab ${state.tab === k ? 'on' : ''}">${label}</button>`);
     b.onclick = () => go('nfl', k); tabs.append(b);
   });
   app.append(tabs);
-  if (state.tab === 'season' || state.tab === 'teasers') {
+  if (state.tab === 'season' || state.tab === 'teasers' || state.tab === 'props') {
     const pills = $(`<div class="pills"></div>`);
     D.weeks.forEach(w => { const b = $(`<button class="pill ${w === state.week ? 'on' : ''}">W${w}</button>`); b.onclick = () => { state.week = w; render(); }; pills.append(b); });
     app.append(pills);
   }
-  ({ picks: viewThisWeek, season: viewSeason, teasers: viewTeasers, record: viewRecord })[state.tab](app);
+  ({ picks: viewThisWeek, season: viewSeason, teasers: viewTeasers, props: viewProps, record: viewRecord })[state.tab](app);
 }
 
-function pickBlocks(app, ps, empty) {
-  app.append($(`<div class="section">Picks of the Week</div>`));
-  if (!ps.length) { app.append($(`<div class="empty">${empty}</div>`)); return; }
-  app.append($(`<div class="card list">${ps.map(p => `<div class="item"><div>
+function pickList(ps) {
+  return `<div class="card list">${ps.map(p => `<div class="item"><div>
       <div class="p">${esc(p.pick)}</div>
-      <div class="s">${esc(p.game)}${p.kickoff ? ' · ' + esc(p.kickoff) : ''}</div></div>${resTag(p.result)}</div>`).join('')}</div>`));
+      <div class="s">${esc(p.game)}${p.kickoff ? ' · ' + esc(p.kickoff) : ''}</div></div>${resTag(p.result)}</div>`).join('')}</div>`;
+}
+// picks split by type: against the spread, then over/unders
+function pickBlocks(app, ps, empty) {
+  if (!ps.length) { app.append($(`<div class="section">Picks of the Week</div>`)); app.append($(`<div class="empty">${empty}</div>`)); return; }
+  const groups = [['Spread', 'Against the spread'], ['Total', 'Over/Unders']];
+  groups.forEach(([bet, label]) => {
+    const g = ps.filter(p => p.bet === bet);
+    const r = recOf(g), graded = r.w + r.l + r.p;
+    app.append($(`<div class="section">${label} <small>${g.length} ${g.length === 1 ? 'pick' : 'picks'}${graded ? ' · ' + recTxt(r) : ''}</small></div>`));
+    if (!g.length) app.append($(`<div class="empty">None this week.</div>`));
+    else app.append($(pickList(g)));
+  });
 }
 
 function viewThisWeek(app) {
@@ -306,11 +317,26 @@ function viewThisWeek(app) {
 function viewSeason(app) {
   const ps = D.plays.filter(p => p.week === state.week);
   const r = recOf(ps);
-  if (r.w + r.l + r.p) app.append($(`<div class="stats">
+  if (r.w + r.l + r.p) {
+    const sp = recOf(ps.filter(p => p.bet === 'Spread')), ou = recOf(ps.filter(p => p.bet === 'Total'));
+    app.append($(`<div class="stats">
     <div class="stat"><div class="v">${recTxt(r)}</div><div class="l">Week ${state.week} · ${pct(r)}</div></div>
-  </div>`));
+    <div class="stat"><div class="v">${recTxt(sp)}</div><div class="l">Against the spread · ${pct(sp)}</div></div>
+    <div class="stat"><div class="v">${recTxt(ou)}</div><div class="l">Over/Unders · ${pct(ou)}</div></div>
+  </div>`)); }
   else if (ps.length) app.append($(`<div class="tip">Week ${state.week} picks haven't been graded yet.</div>`));
   pickBlocks(app, ps, 'No picks this week.');
+}
+
+// Player props: own tab, appears once publish adds prop_picks to data.json ({week, game, pick, kickoff, reason, result})
+function viewProps(app) {
+  const ps = (D.prop_picks || []).filter(p => p.week === state.week);
+  const r = recOf(ps);
+  if (r.w + r.l + r.p) app.append($(`<div class="stats"><div class="stat"><div class="v">${recTxt(r)}</div><div class="l">Week ${state.week} props · ${pct(r)}</div></div></div>`));
+  app.append($(`<div class="section">Player props</div>`));
+  if (!ps.length) { app.append($(`<div class="empty">No prop picks this week.</div>`)); return; }
+  app.append($(`<div class="card list">${ps.map(p => `<div class="item"><div><div class="p">${esc(p.pick)}</div>
+      <div class="s">${esc(p.game)}${p.kickoff ? ' · ' + esc(p.kickoff) : ''}${p.reason ? ' · ' + esc(p.reason) : ''}</div></div>${resTag(p.result)}</div>`).join('')}</div>`));
 }
 
 const teaseTxt = (t) => t.from ? `Teased from ${t.from} to ${t.pick}` : (t.reason || '');
