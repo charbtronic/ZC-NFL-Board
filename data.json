@@ -1,7 +1,7 @@
 {
  "title": "ZC's The Board",
  "disclaimer": "Picks come from many models voting on each game, built on decades of NFL results. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 7, 2026 9:13 PM EST",
+ "updated": "Dec 7, 2026 9:30 PM EST",
  "season": 2026,
  "current_week": 13,
  "weeks": [
@@ -3768,12 +3768,12 @@
    }
   },
   {
-   "label": "Big underdog",
+   "label": "Rematch",
    "strength": "Pick",
-   "w": 0,
-   "l": 2,
+   "w": 1,
+   "l": 1,
    "p": 0,
-   "units": -2.0,
+   "units": -0.1,
    "form": {
     "label": null,
     "recent": null,
@@ -3781,12 +3781,12 @@
    }
   },
   {
-   "label": "Rematch",
+   "label": "Big underdog",
    "strength": "Pick",
-   "w": 1,
-   "l": 1,
+   "w": 0,
+   "l": 2,
    "p": 0,
-   "units": -0.1,
+   "units": -2.0,
    "form": {
     "label": null,
     "recent": null,
