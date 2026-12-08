@@ -1,7 +1,7 @@
 {
  "title": "ZC's The Board",
  "disclaimer": "Picks come from many models voting on each game, built on decades of NFL results. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 7, 2026 8:22 PM EST",
+ "updated": "Dec 7, 2026 8:39 PM EST",
  "season": 2026,
  "current_week": 13,
  "weeks": [
@@ -22,6 +22,20 @@
  "plays": [
   {
    "week": 1,
+   "game": "NE @ SEA",
+   "kickoff": "Wed 8:20 PM",
+   "pick": "SEA -3",
+   "result": "P",
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
+   "families": [
+    "Last season"
+   ],
+   "units": 0.0
+  },
+  {
+   "week": 1,
    "game": "SF @ LAR",
    "kickoff": "Thu 8:35 PM",
    "pick": "Under 47.5",
@@ -30,7 +44,8 @@
    "bet": "Total",
    "ml": null,
    "families": [
-    "Rivalry"
+    "Rivalry",
+    "Week 1"
    ],
    "units": 0.91
   },
@@ -121,6 +136,20 @@
   },
   {
    "week": 2,
+   "game": "JAX @ DEN",
+   "kickoff": "Sun 4:05 PM",
+   "pick": "DEN -2.5",
+   "result": "W",
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
+   "families": [
+    "Last season"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 2,
    "game": "SEA @ ARI",
    "kickoff": "Sun 4:25 PM",
    "pick": "ARI +3.5",
@@ -129,6 +158,7 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
+    "Last season",
     "New coach or QB"
    ],
    "units": -1.0
@@ -221,20 +251,6 @@
   },
   {
    "week": 3,
-   "game": "SEA @ WSH",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "SEA -8.5",
-   "result": "L",
-   "strength": "Pick",
-   "bet": "Spread",
-   "ml": "L",
-   "families": [
-    "Schedule"
-   ],
-   "units": -1.0
-  },
-  {
-   "week": 3,
    "game": "TEN @ NYG",
    "kickoff": "Sun 1:00 PM",
    "pick": "TEN +2.5",
@@ -246,6 +262,20 @@
     "New coach or QB"
    ],
    "units": -1.0
+  },
+  {
+   "week": 3,
+   "game": "NE @ JAX",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "JAX -3",
+   "result": "W",
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
+   "families": [
+    "Last season"
+   ],
+   "units": 0.91
   },
   {
    "week": 3,
@@ -288,6 +318,20 @@
     "Injuries"
    ],
    "units": -1.0
+  },
+  {
+   "week": 3,
+   "game": "LAR @ DEN",
+   "kickoff": "Sun 8:20 PM",
+   "pick": "DEN -1.5",
+   "result": "W",
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
+   "families": [
+    "Last season"
+   ],
+   "units": 0.91
   },
   {
    "week": 4,
@@ -348,6 +392,20 @@
   },
   {
    "week": 4,
+   "game": "JAX @ CIN",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "CIN -2.5",
+   "result": "L",
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": "L",
+   "families": [
+    "Last season"
+   ],
+   "units": -1.0
+  },
+  {
+   "week": 4,
    "game": "LAR @ PHI",
    "kickoff": "Sun 1:00 PM",
    "pick": "PHI +4.5",
@@ -356,6 +414,7 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
+    "Last season",
     "Power rating"
    ],
    "units": 0.91
@@ -374,20 +433,6 @@
     "Weather"
    ],
    "units": -1.0
-  },
-  {
-   "week": 4,
-   "game": "NE @ BUF",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "NE +7",
-   "result": "W",
-   "strength": "Pick",
-   "bet": "Spread",
-   "ml": "W",
-   "families": [
-    "Power rating"
-   ],
-   "units": 0.91
   },
   {
    "week": 4,
@@ -1176,20 +1221,6 @@
   },
   {
    "week": 12,
-   "game": "CHI @ DET",
-   "kickoff": "Thu 1:00 PM",
-   "pick": "CHI -1.5",
-   "result": "W",
-   "strength": "Pick",
-   "bet": "Spread",
-   "ml": "W",
-   "families": [
-    "Schedule"
-   ],
-   "units": 0.91
-  },
-  {
-   "week": 12,
    "game": "KC @ BUF",
    "kickoff": "Thu 8:20 PM",
    "pick": "Under 46.5",
@@ -1202,20 +1233,6 @@
     "Weather"
    ],
    "units": 0.91
-  },
-  {
-   "week": 12,
-   "game": "KC @ BUF",
-   "kickoff": "Thu 8:20 PM",
-   "pick": "BUF -3",
-   "result": "P",
-   "strength": "Pick",
-   "bet": "Spread",
-   "ml": "W",
-   "families": [
-    "Schedule"
-   ],
-   "units": 0.0
   },
   {
    "week": 12,
@@ -2248,13 +2265,13 @@
  ],
  "record": {
   "all": {
-   "w": 50,
+   "w": 51,
    "l": 44,
    "p": 2,
-   "units": 1.5,
+   "units": 2.4,
    "form": {
     "label": "Hot",
-    "recent": "16-4 last 20",
+    "recent": "15-5 last 20",
     "run": 1
    }
   },
@@ -2274,10 +2291,10 @@
   {
    "label": "Power rating",
    "strength": "Pick",
-   "w": 21,
+   "w": 20,
    "l": 18,
    "p": 1,
-   "units": 1.1,
+   "units": 0.2,
    "form": {
     "label": "Hot",
     "recent": "14-6 last 20",
@@ -2311,19 +2328,6 @@
    }
   },
   {
-   "label": "Rivalry",
-   "strength": "Pick",
-   "w": 4,
-   "l": 5,
-   "p": 0,
-   "units": -1.4,
-   "form": {
-    "label": null,
-    "recent": null,
-    "run": 1
-   }
-  },
-  {
    "label": "Injuries",
    "strength": "Pick",
    "w": 5,
@@ -2334,6 +2338,19 @@
     "label": null,
     "recent": null,
     "run": 0
+   }
+  },
+  {
+   "label": "Rivalry",
+   "strength": "Pick",
+   "w": 4,
+   "l": 5,
+   "p": 0,
+   "units": -1.4,
+   "form": {
+    "label": null,
+    "recent": null,
+    "run": 1
    }
   },
   {
@@ -2363,16 +2380,16 @@
    }
   },
   {
-   "label": "Schedule",
+   "label": "Last season",
    "strength": "Pick",
-   "w": 3,
-   "l": 3,
+   "w": 4,
+   "l": 2,
    "p": 1,
-   "units": -0.3,
+   "units": 1.6,
    "form": {
     "label": null,
     "recent": null,
-    "run": 3
+    "run": 1
    }
   },
   {
@@ -2386,6 +2403,19 @@
     "label": null,
     "recent": null,
     "run": 0
+   }
+  },
+  {
+   "label": "Schedule",
+   "strength": "Pick",
+   "w": 2,
+   "l": 2,
+   "p": 0,
+   "units": -0.2,
+   "form": {
+    "label": null,
+    "recent": null,
+    "run": 2
    }
   },
   {
@@ -2412,6 +2442,19 @@
     "label": null,
     "recent": null,
     "run": 0
+   }
+  },
+  {
+   "label": "Week 1",
+   "strength": "Pick",
+   "w": 1,
+   "l": 0,
+   "p": 0,
+   "units": 0.9,
+   "form": {
+    "label": null,
+    "recent": null,
+    "run": 1
    }
   },
   {
@@ -2473,7 +2516,7 @@
    "all": {
     "w": 2,
     "l": 5,
-    "p": 0,
+    "p": 1,
     "units": -3.2
    },
    "teasers": {
@@ -2486,10 +2529,10 @@
   {
    "week": 2,
    "all": {
-    "w": 0,
+    "w": 1,
     "l": 2,
     "p": 0,
-    "units": -2.0
+    "units": -1.1
    },
    "teasers": {
     "w": 1,
@@ -2501,10 +2544,10 @@
   {
    "week": 3,
    "all": {
-    "w": 1,
-    "l": 8,
+    "w": 3,
+    "l": 7,
     "p": 1,
-    "units": -7.1
+    "units": -4.3
    },
    "teasers": {
     "w": 5,
@@ -2516,10 +2559,10 @@
   {
    "week": 4,
    "all": {
-    "w": 6,
-    "l": 4,
+    "w": 5,
+    "l": 5,
     "p": 0,
-    "units": 1.5
+    "units": -0.4
    },
    "teasers": {
     "w": 5,
@@ -2636,10 +2679,10 @@
   {
    "week": 12,
    "all": {
-    "w": 6,
+    "w": 5,
     "l": 2,
-    "p": 1,
-    "units": 3.5
+    "p": 0,
+    "units": 2.6
    },
    "teasers": {
     "w": 2,
