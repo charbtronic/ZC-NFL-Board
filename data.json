@@ -1,7 +1,7 @@
 {
  "title": "ZC's The Board",
  "disclaimer": "Picks come from many models voting on each game, built on decades of NFL results. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 7, 2026 8:03 PM EST",
+ "updated": "Dec 7, 2026 8:22 PM EST",
  "season": 2026,
  "current_week": 13,
  "weeks": [
@@ -2350,19 +2350,6 @@
    }
   },
   {
-   "label": "Schedule",
-   "strength": "Pick",
-   "w": 3,
-   "l": 3,
-   "p": 1,
-   "units": -0.3,
-   "form": {
-    "label": null,
-    "recent": null,
-    "run": 3
-   }
-  },
-  {
    "label": "Travel & rest",
    "strength": "Pick",
    "w": 5,
@@ -2373,6 +2360,19 @@
     "label": null,
     "recent": null,
     "run": 1
+   }
+  },
+  {
+   "label": "Schedule",
+   "strength": "Pick",
+   "w": 3,
+   "l": 3,
+   "p": 1,
+   "units": -0.3,
+   "form": {
+    "label": null,
+    "recent": null,
+    "run": 3
    }
   },
   {
