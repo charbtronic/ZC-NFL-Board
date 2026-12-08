@@ -1,7 +1,7 @@
 {
  "title": "ZC's The Board",
  "disclaimer": "Picks come from many models voting on each game, built on decades of NFL results. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 7, 2026 9:30 PM EST",
+ "updated": "Dec 8, 2026 9:55 AM EST",
  "season": 2026,
  "current_week": 13,
  "weeks": [
@@ -2787,28 +2787,28 @@
    "game": "DAL @ SEA",
    "kickoff": "Mon 8:15 PM",
    "pick": "Under 50.5",
-   "result": null,
+   "result": "W",
    "strength": "Pick",
    "bet": "Total",
    "ml": null,
    "families": [
     "Weather"
    ],
-   "units": null
+   "units": 0.91
   },
   {
    "week": 13,
    "game": "DAL @ SEA",
    "kickoff": "Mon 8:15 PM",
    "pick": "DAL +6",
-   "result": null,
+   "result": "L",
    "strength": "Pick",
    "bet": "Spread",
-   "ml": null,
+   "ml": "L",
    "families": [
     "Power rating"
    ],
-   "units": null
+   "units": -1.0
   }
  ],
  "teaser_legs": [
@@ -3640,13 +3640,13 @@
  ],
  "record": {
   "all": {
-   "w": 104,
-   "l": 87,
+   "w": 105,
+   "l": 88,
    "p": 4,
    "units": 7.6,
    "form": {
     "label": "Hot",
-    "recent": "16-4 last 20",
+    "recent": "15-5 last 20",
     "run": 1
    }
   },
@@ -3693,13 +3693,26 @@
    "label": "Power rating",
    "strength": "Pick",
    "w": 21,
-   "l": 17,
+   "l": 18,
    "p": 1,
-   "units": 2.1,
+   "units": 1.1,
    "form": {
     "label": "Hot",
     "recent": "14-6 last 20",
-    "run": 3
+    "run": 2
+   }
+  },
+  {
+   "label": "Weather",
+   "strength": "Pick",
+   "w": 10,
+   "l": 10,
+   "p": 0,
+   "units": -0.9,
+   "form": {
+    "label": "Steady",
+    "recent": "10-10 last 20",
+    "run": 0
    }
   },
   {
@@ -3713,19 +3726,6 @@
     "label": "Hot",
     "recent": "13-6 last 19",
     "run": 2
-   }
-  },
-  {
-   "label": "Weather",
-   "strength": "Pick",
-   "w": 9,
-   "l": 10,
-   "p": 0,
-   "units": -1.8,
-   "form": {
-    "label": "Steady",
-    "recent": "9-10 last 19",
-    "run": 0
    }
   },
   {
@@ -3768,12 +3768,12 @@
    }
   },
   {
-   "label": "Rematch",
+   "label": "Big underdog",
    "strength": "Pick",
-   "w": 1,
-   "l": 1,
+   "w": 0,
+   "l": 2,
    "p": 0,
-   "units": -0.1,
+   "units": -2.0,
    "form": {
     "label": null,
     "recent": null,
@@ -3781,12 +3781,12 @@
    }
   },
   {
-   "label": "Big underdog",
+   "label": "Rematch",
    "strength": "Pick",
-   "w": 0,
-   "l": 2,
+   "w": 1,
+   "l": 1,
    "p": 0,
-   "units": -2.0,
+   "units": -0.1,
    "form": {
     "label": null,
     "recent": null,
@@ -4030,10 +4030,10 @@
   {
    "week": 13,
    "all": {
-    "w": 8,
-    "l": 3,
+    "w": 9,
+    "l": 4,
     "p": 0,
-    "units": 4.3
+    "units": 4.2
    },
    "teasers": {
     "w": 2,
