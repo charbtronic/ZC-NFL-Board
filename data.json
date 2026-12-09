@@ -1,7 +1,7 @@
 {
  "title": "ZC's The Board",
  "disclaimer": "Picks come from many models voting on each game, built on decades of NFL results. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 8, 2026 7:09 PM EST",
+ "updated": "Dec 9, 2026 9:31 AM EST",
  "season": 2026,
  "current_week": 14,
  "weeks": [
@@ -2815,7 +2815,7 @@
    "week": 14,
    "game": "KC @ CIN",
    "kickoff": "Sun 1:00 PM",
-   "pick": "Under 47.5",
+   "pick": "Under 46.5",
    "result": null,
    "strength": "Pick",
    "bet": "Total",
@@ -2857,7 +2857,7 @@
    "week": 14,
    "game": "CHI @ MIA",
    "kickoff": "Sun 1:00 PM",
-   "pick": "Under 43.5",
+   "pick": "Under 42.5",
    "result": null,
    "strength": "Pick",
    "bet": "Total",
@@ -2911,6 +2911,20 @@
   },
   {
    "week": 14,
+   "game": "IND @ PHI",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "IND +2.5",
+   "result": null,
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": null,
+   "families": [
+    "Power rating"
+   ],
+   "units": null
+  },
+  {
+   "week": 14,
    "game": "HOU @ WSH",
    "kickoff": "Sun 1:00 PM",
    "pick": "Under 44.5",
@@ -2927,7 +2941,7 @@
    "week": 14,
    "game": "HOU @ WSH",
    "kickoff": "Sun 1:00 PM",
-   "pick": "WSH +2.5",
+   "pick": "WSH +3",
    "result": null,
    "strength": "Pick",
    "bet": "Spread",
@@ -3366,14 +3380,14 @@
   },
   {
    "week": 14,
-   "game": "HOU @ WSH",
+   "game": "IND @ PHI",
    "kickoff": "Sun 1:00 PM",
-   "pick": "WSH +8.5",
+   "pick": "IND +8.5",
    "reason": "Teased from +2.5 to +8.5",
    "result": null,
    "label": "Teaser: small underdog",
    "rate": 0.77,
-   "from": "WSH +2.5"
+   "from": "IND +2.5"
   },
   {
    "week": 13,
@@ -3962,12 +3976,12 @@
    "week": 14,
    "game": "CHI @ MIA",
    "kickoff": "Sun 1:00 PM",
-   "pick": "Under 49.5",
+   "pick": "Under 48.5",
    "reason": "Winds around 16 mph expected",
    "result": null,
    "label": "Teaser: windy under",
    "rate": 0.73,
-   "from": "Under 43.5"
+   "from": "Under 42.5"
   }
  ],
  "record": {
