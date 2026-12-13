@@ -1,7 +1,7 @@
 {
  "title": "ZC's The Board",
  "disclaimer": "Picks come from many models voting on each game, built on decades of NFL results. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 12, 2026 1:29 PM EST",
+ "updated": "Dec 13, 2026 1:07 PM EST",
  "season": 2026,
  "current_week": 14,
  "weeks": [
@@ -1171,6 +1171,20 @@
   },
   {
    "week": 6,
+   "game": "HOU @ JAX",
+   "kickoff": "Sun 9:30 AM",
+   "pick": "JAX -2.5",
+   "result": "L",
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": "L",
+   "families": [
+    "Power rating"
+   ],
+   "units": -1.0
+  },
+  {
+   "week": 6,
    "game": "BAL @ CLE",
    "kickoff": "Sun 1:00 PM",
    "pick": "Under 40.5",
@@ -1365,20 +1379,6 @@
    "ml": null,
    "families": [
     "Travel & rest"
-   ],
-   "units": -1.0
-  },
-  {
-   "week": 6,
-   "game": "HOU @ JAX",
-   "kickoff": "Sun 9:30 AM",
-   "pick": "JAX -2.5",
-   "result": "L",
-   "strength": "Pick",
-   "bet": "Spread",
-   "ml": "L",
-   "families": [
-    "Power rating"
    ],
    "units": -1.0
   },
@@ -2612,9 +2612,9 @@
   },
   {
    "week": 14,
-   "game": "KC @ CIN",
+   "game": "ATL @ CLE",
    "kickoff": "Sun 1:00 PM",
-   "pick": "Under 48.5",
+   "pick": "Under 35.5",
    "result": null,
    "strength": "Pick",
    "bet": "Total",
@@ -2628,13 +2628,13 @@
    "week": 14,
    "game": "ATL @ CLE",
    "kickoff": "Sun 1:00 PM",
-   "pick": "Under 35.5",
+   "pick": "CLE -3",
    "result": null,
    "strength": "Pick",
-   "bet": "Total",
+   "bet": "Spread",
    "ml": null,
    "families": [
-    "Weather"
+    "Power rating"
    ],
    "units": null
   },
@@ -2657,7 +2657,7 @@
    "week": 14,
    "game": "CHI @ MIA",
    "kickoff": "Sun 1:00 PM",
-   "pick": "MIA +15.5",
+   "pick": "MIA +16.5",
    "result": null,
    "strength": "Pick",
    "bet": "Spread",
@@ -2683,9 +2683,9 @@
   },
   {
    "week": 14,
-   "game": "IND @ PHI",
+   "game": "HOU @ WSH",
    "kickoff": "Sun 1:00 PM",
-   "pick": "Under 42.5",
+   "pick": "Under 45.5",
    "result": null,
    "strength": "Pick",
    "bet": "Total",
@@ -2699,7 +2699,21 @@
    "week": 14,
    "game": "HOU @ WSH",
    "kickoff": "Sun 1:00 PM",
-   "pick": "Under 45.5",
+   "pick": "WSH +3",
+   "result": null,
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": null,
+   "families": [
+    "Power rating"
+   ],
+   "units": null
+  },
+  {
+   "week": 14,
+   "game": "IND @ PHI",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "Under 42.5",
    "result": null,
    "strength": "Pick",
    "bet": "Total",
@@ -2754,6 +2768,34 @@
   },
   {
    "week": 14,
+   "game": "KC @ CIN",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "Under 48.5",
+   "result": null,
+   "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
+   "families": [
+    "Weather"
+   ],
+   "units": null
+  },
+  {
+   "week": 14,
+   "game": "KC @ CIN",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "CIN +2.5",
+   "result": null,
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": null,
+   "families": [
+    "Power rating"
+   ],
+   "units": null
+  },
+  {
+   "week": 14,
    "game": "LAC @ LV",
    "kickoff": "Sun 4:05 PM",
    "pick": "Under 43.5",
@@ -2785,7 +2827,7 @@
    "week": 14,
    "game": "LAR @ SF",
    "kickoff": "Sun 4:25 PM",
-   "pick": "LAR +5.5",
+   "pick": "LAR +4.5",
    "result": null,
    "strength": "Pick",
    "bet": "Spread",
@@ -2822,48 +2864,6 @@
    "families": [
     "Line move",
     "Weather"
-   ],
-   "units": null
-  },
-  {
-   "week": 14,
-   "game": "KC @ CIN",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "CIN +2.5",
-   "result": null,
-   "strength": "Pick",
-   "bet": "Spread",
-   "ml": null,
-   "families": [
-    "Power rating"
-   ],
-   "units": null
-  },
-  {
-   "week": 14,
-   "game": "ATL @ CLE",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "CLE -3",
-   "result": null,
-   "strength": "Pick",
-   "bet": "Spread",
-   "ml": null,
-   "families": [
-    "Power rating"
-   ],
-   "units": null
-  },
-  {
-   "week": 14,
-   "game": "HOU @ WSH",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "WSH +3",
-   "result": null,
-   "strength": "Pick",
-   "bet": "Spread",
-   "ml": null,
-   "families": [
-    "Power rating"
    ],
    "units": null
   },
@@ -3149,17 +3149,6 @@
   },
   {
    "week": 14,
-   "game": "KC @ CIN",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "CIN +8.5",
-   "reason": "Teased from +2.5 to +8.5",
-   "result": null,
-   "label": "Teaser: small underdog",
-   "rate": 0.77,
-   "from": "CIN +2.5"
-  },
-  {
-   "week": 14,
    "game": "TB @ BAL",
    "kickoff": "Sun 1:00 PM",
    "pick": "TB +8.5",
@@ -3168,6 +3157,17 @@
    "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "TB +2.5"
+  },
+  {
+   "week": 14,
+   "game": "KC @ CIN",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "CIN +8.5",
+   "reason": "Teased from +2.5 to +8.5",
+   "result": null,
+   "label": "Teaser: small underdog",
+   "rate": 0.77,
+   "from": "CIN +2.5"
   },
   {
    "week": 14,
