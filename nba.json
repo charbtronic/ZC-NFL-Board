@@ -2,9 +2,9 @@
  "title": "ZC's The Board",
  "sport": "NBA",
  "disclaimer": "Picks come from many models voting on each game, built on NBA results since 2007. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 12, 2026 5:50 PM ET",
+ "updated": "Dec 13, 2026 1:09 PM ET",
  "season": 2027,
- "today": "2026-12-12",
+ "today": "2026-12-13",
  "plays": [
   {
    "date": "2026-12-10",
@@ -17,6 +17,30 @@
     "Hot shooting cools off"
    ],
    "units": 0.91
+  },
+  {
+   "date": "2026-12-13",
+   "game": "HOU @ CHI",
+   "tip": "Sun 6:00 PM",
+   "pick": "Under 227.5",
+   "bet": "Total",
+   "result": null,
+   "families": [
+    "Hot shooting cools off"
+   ],
+   "units": null
+  },
+  {
+   "date": "2026-12-13",
+   "game": "TOR @ OKC",
+   "tip": "Sun 3:30 PM",
+   "pick": "Under 222.5",
+   "bet": "Total",
+   "result": null,
+   "families": [
+    "Hot shooting cools off"
+   ],
+   "units": null
   }
  ]
 }
