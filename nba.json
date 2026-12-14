@@ -2,9 +2,9 @@
  "title": "ZC's The Board",
  "sport": "NBA",
  "disclaimer": "Picks come from many models voting on each game, built on NBA results since 2007. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 13, 2026 8:56 PM ET",
+ "updated": "Dec 14, 2026 2:31 PM ET",
  "season": 2027,
- "today": "2026-12-13",
+ "today": "2026-12-14",
  "plays": [
   {
    "date": "2026-12-10",
@@ -24,11 +24,11 @@
    "tip": "Sun 6:00 PM",
    "pick": "Under 227.5",
    "bet": "Total",
-   "result": null,
+   "result": "W",
    "families": [
     "Hot shooting cools off"
    ],
-   "units": null
+   "units": 0.91
   },
   {
    "date": "2026-12-13",
@@ -36,9 +36,45 @@
    "tip": "Sun 3:30 PM",
    "pick": "Under 222.5",
    "bet": "Total",
+   "result": "L",
+   "families": [
+    "Hot shooting cools off"
+   ],
+   "units": -1.0
+  },
+  {
+   "date": "2026-12-14",
+   "game": "NOP @ LAL",
+   "tip": "Mon 10:00 PM",
+   "pick": "LAL -6.5",
+   "bet": "Spread",
+   "result": null,
+   "families": [
+    "Rested team vs back to back"
+   ],
+   "units": null
+  },
+  {
+   "date": "2026-12-14",
+   "game": "MIA @ CHI",
+   "tip": "Mon 8:00 PM",
+   "pick": "Under 234.5",
+   "bet": "Total",
    "result": null,
    "families": [
     "Hot shooting cools off"
+   ],
+   "units": null
+  },
+  {
+   "date": "2026-12-14",
+   "game": "PHI @ ORL",
+   "tip": "Mon 7:00 PM",
+   "pick": "Over 210.5",
+   "bet": "Total",
+   "result": null,
+   "families": [
+    "Short handed games over"
    ],
    "units": null
   }
