@@ -1,7 +1,7 @@
 {
  "title": "ZC's The Board",
  "disclaimer": "Picks come from many models voting on each game, built on decades of NFL results. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 13, 2026 8:28 PM EST",
+ "updated": "Dec 14, 2026 2:29 PM EST",
  "season": 2026,
  "current_week": 14,
  "weeks": [
@@ -75,6 +75,20 @@
    "ml": null,
    "families": [
     "Week 1"
+   ],
+   "units": -1.0
+  },
+  {
+   "week": 1,
+   "game": "BUF @ HOU",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "HOU +1.5",
+   "result": "L",
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": "L",
+   "families": [
+    "Power rating"
    ],
    "units": -1.0
   },
@@ -273,7 +287,8 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "Rivalry"
+    "Rivalry",
+    "Power rating"
    ],
    "units": -1.0
   },
@@ -774,6 +789,20 @@
   },
   {
    "week": 4,
+   "game": "PIT @ CLE",
+   "kickoff": "Thu 8:15 PM",
+   "pick": "CLE +2.5",
+   "result": "W",
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
+   "families": [
+    "Power rating"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 4,
    "game": "IND @ WSH",
    "kickoff": "Sun 9:30 AM",
    "pick": "Under 46.5",
@@ -783,6 +812,20 @@
    "ml": null,
    "families": [
     "Line move"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 4,
+   "game": "DAL @ HOU",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "DAL +3",
+   "result": "W",
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
+   "families": [
+    "Power rating"
    ],
    "units": 0.91
   },
@@ -943,6 +986,20 @@
   },
   {
    "week": 4,
+   "game": "MIA @ MIN",
+   "kickoff": "Sun 4:05 PM",
+   "pick": "MIN -10",
+   "result": "L",
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
+   "families": [
+    "Power rating"
+   ],
+   "units": -1.0
+  },
+  {
+   "week": 4,
    "game": "DEN @ SF",
    "kickoff": "Sun 4:25 PM",
    "pick": "Over 48.5",
@@ -997,6 +1054,20 @@
     "Rivalry"
    ],
    "units": 0.91
+  },
+  {
+   "week": 5,
+   "game": "CLE @ NYJ",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "CLE +2.5",
+   "result": "L",
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": "L",
+   "families": [
+    "Power rating"
+   ],
+   "units": -1.0
   },
   {
    "week": 5,
@@ -1079,7 +1150,8 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Rivalry"
+    "Rivalry",
+    "Power rating"
    ],
    "units": 0.91
   },
@@ -1114,6 +1186,20 @@
   },
   {
    "week": 6,
+   "game": "HOU @ JAX",
+   "kickoff": "Sun 9:30 AM",
+   "pick": "JAX -2.5",
+   "result": "L",
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": "L",
+   "families": [
+    "Power rating"
+   ],
+   "units": -1.0
+  },
+  {
+   "week": 6,
    "game": "BAL @ CLE",
    "kickoff": "Sun 1:00 PM",
    "pick": "Under 40.5",
@@ -1139,6 +1225,20 @@
     "Line move"
    ],
    "units": 0.91
+  },
+  {
+   "week": 6,
+   "game": "CHI @ ATL",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "ATL +1.5",
+   "result": "L",
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": "L",
+   "families": [
+    "Power rating"
+   ],
+   "units": -1.0
   },
   {
    "week": 6,
@@ -1207,7 +1307,8 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Rivalry"
+    "Rivalry",
+    "Power rating"
    ],
    "units": 0.91
   },
@@ -1341,6 +1442,20 @@
   },
   {
    "week": 7,
+   "game": "NE @ CHI",
+   "kickoff": "Thu 8:15 PM",
+   "pick": "NE +3",
+   "result": "L",
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": "L",
+   "families": [
+    "Power rating"
+   ],
+   "units": -1.0
+  },
+  {
+   "week": 7,
    "game": "CIN @ BAL",
    "kickoff": "Sun 1:00 PM",
    "pick": "Under 46.5",
@@ -1392,20 +1507,6 @@
    "ml": "W",
    "families": [
     "Travel & rest"
-   ],
-   "units": 0.91
-  },
-  {
-   "week": 7,
-   "game": "TB @ CAR",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "TB +3",
-   "result": "W",
-   "strength": "Pick",
-   "bet": "Spread",
-   "ml": "W",
-   "families": [
-    "Rivalry"
    ],
    "units": 0.91
   },
@@ -1663,6 +1764,20 @@
    "units": 0.91
   },
   {
+   "week": 8,
+   "game": "CHI @ SEA",
+   "kickoff": "Mon 8:15 PM",
+   "pick": "SEA -3",
+   "result": "L",
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": "L",
+   "families": [
+    "Power rating"
+   ],
+   "units": -1.0
+  },
+  {
    "week": 9,
    "game": "JAX @ BAL",
    "kickoff": "Thu 8:15 PM",
@@ -1689,6 +1804,20 @@
     "Line move"
    ],
    "units": -1.0
+  },
+  {
+   "week": 9,
+   "game": "CIN @ ATL",
+   "kickoff": "Sun 9:30 AM",
+   "pick": "CIN -3",
+   "result": "W",
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
+   "families": [
+    "Power rating"
+   ],
+   "units": 0.91
   },
   {
    "week": 9,
@@ -1764,20 +1893,6 @@
    "week": 9,
    "game": "ARI @ SEA",
    "kickoff": "Sun 4:25 PM",
-   "pick": "ARI +9.5",
-   "result": "L",
-   "strength": "Pick",
-   "bet": "Spread",
-   "ml": "L",
-   "families": [
-    "Rivalry"
-   ],
-   "units": -1.0
-  },
-  {
-   "week": 9,
-   "game": "ARI @ SEA",
-   "kickoff": "Sun 4:25 PM",
    "pick": "Under 40.5",
    "result": "W",
    "strength": "Pick",
@@ -1819,6 +1934,20 @@
   },
   {
    "week": 10,
+   "game": "NE @ DET",
+   "kickoff": "Sun 9:30 AM",
+   "pick": "NE +2.5",
+   "result": "L",
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": "L",
+   "families": [
+    "Power rating"
+   ],
+   "units": -1.0
+  },
+  {
+   "week": 10,
    "game": "HOU @ CLE",
    "kickoff": "Sun 1:00 PM",
    "pick": "Under 40.5",
@@ -1844,6 +1973,20 @@
     "Big underdog"
    ],
    "units": -1.0
+  },
+  {
+   "week": 10,
+   "game": "KC @ ATL",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "KC -3",
+   "result": "W",
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
+   "families": [
+    "Power rating"
+   ],
+   "units": 0.91
   },
   {
    "week": 10,
@@ -2015,6 +2158,20 @@
   },
   {
    "week": 11,
+   "game": "NO @ CHI",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "NO +12.5",
+   "result": "W",
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": "L",
+   "families": [
+    "Power rating"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 11,
    "game": "TEN @ DAL",
    "kickoff": "Sun 1:00 PM",
    "pick": "Over 54.5",
@@ -2038,6 +2195,20 @@
    "ml": null,
    "families": [
     "Travel & rest"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 11,
+   "game": "NYJ @ LAC",
+   "kickoff": "Sun 4:05 PM",
+   "pick": "NYJ +3",
+   "result": "W",
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
+   "families": [
+    "Power rating"
    ],
    "units": 0.91
   },
@@ -2094,6 +2265,7 @@
    "ml": "W",
    "families": [
     "Rivalry",
+    "Power rating",
     "Rematch"
    ],
    "units": 0.91
@@ -2222,6 +2394,20 @@
    "ml": null,
    "families": [
     "Line move"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 12,
+   "game": "NO @ CIN",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "CIN -8.5",
+   "result": "W",
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
+   "families": [
+    "Power rating"
    ],
    "units": 0.91
   },
@@ -2427,6 +2613,20 @@
   },
   {
    "week": 14,
+   "game": "ATL @ CLE",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "CLE -3",
+   "result": "W",
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
+   "families": [
+    "Power rating"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 14,
    "game": "CHI @ MIA",
    "kickoff": "Sun 1:00 PM",
    "pick": "Under 40.5",
@@ -2484,6 +2684,20 @@
   },
   {
    "week": 14,
+   "game": "HOU @ WSH",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "WSH +3",
+   "result": "W",
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
+   "families": [
+    "Power rating"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 14,
    "game": "IND @ PHI",
    "kickoff": "Sun 1:00 PM",
    "pick": "Under 42.5",
@@ -2521,6 +2735,20 @@
    "ml": null,
    "families": [
     "Close game"
+   ],
+   "units": -1.0
+  },
+  {
+   "week": 14,
+   "game": "TB @ BAL",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "BAL -2.5",
+   "result": "L",
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": "L",
+   "families": [
+    "Power rating"
    ],
    "units": -1.0
   },
@@ -2569,6 +2797,20 @@
   },
   {
    "week": 14,
+   "game": "KC @ CIN",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "CIN +2.5",
+   "result": "W",
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
+   "families": [
+    "Power rating"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 14,
    "game": "LAR @ SF",
    "kickoff": "Sun 4:25 PM",
    "pick": "LAR +4.5",
@@ -2598,17 +2840,31 @@
   },
   {
    "week": 14,
-   "game": "BUF @ GB",
-   "kickoff": "Sun 8:20 PM",
-   "pick": "GB +2.5",
-   "result": null,
+   "game": "NYG @ SEA",
+   "kickoff": "Sun 4:25 PM",
+   "pick": "NYG +9.5",
+   "result": "L",
    "strength": "Pick",
    "bet": "Spread",
-   "ml": null,
+   "ml": "L",
    "families": [
-    "Weather"
+    "Power rating"
    ],
-   "units": null
+   "units": -1.0
+  },
+  {
+   "week": 14,
+   "game": "BUF @ GB",
+   "kickoff": "Sun 8:20 PM",
+   "pick": "BUF -2.5",
+   "result": "W",
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
+   "families": [
+    "Power rating"
+   ],
+   "units": 0.91
   },
   {
    "week": 14,
@@ -2919,7 +3175,7 @@
    "kickoff": "Sun 8:20 PM",
    "pick": "GB +8.5",
    "reason": "Teased from +2.5 to +8.5",
-   "result": null,
+   "result": "W",
    "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "GB +2.5"
@@ -3499,25 +3755,25 @@
  ],
  "record": {
   "all": {
-   "w": 95,
-   "l": 84,
+   "w": 105,
+   "l": 93,
    "p": 3,
-   "units": 2.5,
+   "units": 2.6,
    "form": {
-    "label": "Steady",
-    "recent": "9-11 last 20",
+    "label": "Cold",
+    "recent": "8-12 last 20",
     "run": 0
    }
   },
   "teasers": {
-   "w": 33,
+   "w": 34,
    "l": 8,
    "p": 0,
    "units": 0,
    "form": {
     "label": "Hot",
     "recent": "17-3 last 20",
-    "run": 5
+    "run": 6
    }
   }
  },
@@ -3538,13 +3794,26 @@
   {
    "label": "Rivalry",
    "strength": "Pick",
-   "w": 23,
-   "l": 24,
+   "w": 22,
+   "l": 23,
    "p": 0,
-   "units": -3.1,
+   "units": -3.0,
    "form": {
     "label": "Cold",
     "recent": "7-13 last 20",
+    "run": 0
+   }
+  },
+  {
+   "label": "Power rating",
+   "strength": "Pick",
+   "w": 14,
+   "l": 11,
+   "p": 0,
+   "units": 1.7,
+   "form": {
+    "label": "Hot",
+    "recent": "12-8 last 20",
     "run": 0
    }
   },
@@ -3575,12 +3844,12 @@
    }
   },
   {
-   "label": "Bounce back",
+   "label": "Week 1",
    "strength": "Pick",
-   "w": 9,
-   "l": 5,
-   "p": 1,
-   "units": 3.2,
+   "w": 6,
+   "l": 8,
+   "p": 0,
+   "units": -2.5,
    "form": {
     "label": null,
     "recent": null,
@@ -3588,12 +3857,12 @@
    }
   },
   {
-   "label": "Week 1",
+   "label": "Bounce back",
    "strength": "Pick",
-   "w": 6,
-   "l": 8,
-   "p": 0,
-   "units": -2.5,
+   "w": 9,
+   "l": 5,
+   "p": 1,
+   "units": 3.2,
    "form": {
     "label": null,
     "recent": null,
@@ -3668,14 +3937,14 @@
   {
    "label": "Teaser: small underdog",
    "strength": "Teaser",
-   "w": 33,
+   "w": 34,
    "l": 8,
    "p": 0,
    "units": 0,
    "form": {
     "label": "Hot",
     "recent": "17-3 last 20",
-    "run": 5
+    "run": 6
    }
   },
   {
@@ -3710,9 +3979,9 @@
    "week": 1,
    "all": {
     "w": 7,
-    "l": 10,
+    "l": 11,
     "p": 1,
-    "units": -3.6
+    "units": -4.6
    },
    "teasers": {
     "w": 2,
@@ -3754,10 +4023,10 @@
   {
    "week": 4,
    "all": {
-    "w": 10,
-    "l": 7,
+    "w": 12,
+    "l": 8,
     "p": 0,
-    "units": 2.1
+    "units": 2.9
    },
    "teasers": {
     "w": 5,
@@ -3770,9 +4039,9 @@
    "week": 5,
    "all": {
     "w": 5,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "units": 1.6
+    "units": 0.6
    },
    "teasers": {
     "w": 2,
@@ -3785,9 +4054,9 @@
    "week": 6,
    "all": {
     "w": 8,
-    "l": 6,
+    "l": 8,
     "p": 0,
-    "units": 1.3
+    "units": -0.7
    },
    "teasers": {
     "w": 4,
@@ -3799,10 +4068,10 @@
   {
    "week": 7,
    "all": {
-    "w": 7,
-    "l": 4,
+    "w": 6,
+    "l": 5,
     "p": 0,
-    "units": 2.4
+    "units": 0.5
    },
    "teasers": {
     "w": 2,
@@ -3815,9 +4084,9 @@
    "week": 8,
    "all": {
     "w": 4,
-    "l": 10,
+    "l": 11,
     "p": 0,
-    "units": -6.4
+    "units": -7.4
    },
    "teasers": {
     "w": 2,
@@ -3829,10 +4098,10 @@
   {
    "week": 9,
    "all": {
-    "w": 4,
-    "l": 5,
+    "w": 5,
+    "l": 4,
     "p": 0,
-    "units": -1.4
+    "units": 0.6
    },
    "teasers": {
     "w": 0,
@@ -3844,8 +4113,8 @@
   {
    "week": 10,
    "all": {
-    "w": 4,
-    "l": 7,
+    "w": 5,
+    "l": 8,
     "p": 0,
     "units": -3.4
    },
@@ -3859,10 +4128,10 @@
   {
    "week": 11,
    "all": {
-    "w": 4,
+    "w": 6,
     "l": 5,
     "p": 0,
-    "units": -1.4
+    "units": 0.5
    },
    "teasers": {
     "w": 1,
@@ -3874,10 +4143,10 @@
   {
    "week": 12,
    "all": {
-    "w": 12,
+    "w": 13,
     "l": 3,
     "p": 1,
-    "units": 7.9
+    "units": 8.8
    },
    "teasers": {
     "w": 2,
@@ -3904,13 +4173,13 @@
   {
    "week": 14,
    "all": {
-    "w": 4,
-    "l": 9,
+    "w": 8,
+    "l": 11,
     "p": 0,
-    "units": -5.4
+    "units": -3.7
    },
    "teasers": {
-    "w": 2,
+    "w": 3,
     "l": 0,
     "p": 0,
     "units": 0
