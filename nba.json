@@ -2,9 +2,9 @@
  "title": "ZC's The Board",
  "sport": "NBA",
  "disclaimer": "Picks come from many models voting on each game, built on NBA results since 2007. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 14, 2026 2:31 PM ET",
+ "updated": "Dec 15, 2026 12:16 PM ET",
  "season": 2027,
- "today": "2026-12-14",
+ "today": "2026-12-15",
  "plays": [
   {
    "date": "2026-12-10",
@@ -48,11 +48,11 @@
    "tip": "Mon 10:00 PM",
    "pick": "LAL -6.5",
    "bet": "Spread",
-   "result": null,
+   "result": "W",
    "families": [
     "Rested team vs back to back"
    ],
-   "units": null
+   "units": 0.91
   },
   {
    "date": "2026-12-14",
@@ -60,11 +60,11 @@
    "tip": "Mon 8:00 PM",
    "pick": "Under 234.5",
    "bet": "Total",
-   "result": null,
+   "result": "L",
    "families": [
     "Hot shooting cools off"
    ],
-   "units": null
+   "units": -1.0
   },
   {
    "date": "2026-12-14",
@@ -72,9 +72,21 @@
    "tip": "Mon 7:00 PM",
    "pick": "Over 210.5",
    "bet": "Total",
-   "result": null,
+   "result": "W",
    "families": [
     "Short handed games over"
+   ],
+   "units": 0.91
+  },
+  {
+   "date": "2026-12-15",
+   "game": "SAS @ CLE",
+   "tip": "Tue 8:00 PM",
+   "pick": "CLE +4.5",
+   "bet": "Spread",
+   "result": null,
+   "families": [
+    "Overtime hangover"
    ],
    "units": null
   }
