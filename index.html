@@ -341,11 +341,24 @@ function viewProps(app) {
   const list = (g) => `<div class="card list">${g.map(p => `<div class="item"><div><div class="p">${esc(p.pick)}</div>
       <div class="s">${esc(p.game)}${p.kickoff ? ' · ' + esc(p.kickoff) : ''}${p.reason ? ' · ' + esc(p.reason) : ''}</div></div>${resTag(p.result)}</div>`).join('')}</div>`;
   if (!ps.length) { app.append($(`<div class="section">Player props</div>`)); app.append($(`<div class="empty">No prop picks this week.</div>`)); return; }
-  [[ps.filter(p => p.core), 'Best bets'], [ps.filter(p => !p.core), 'More player props']].forEach(([g, label]) => {
-    if (!g.length) return;
-    const gr = recOf(g);
-    app.append($(`<div class="section">${label} <small>${g.length} ${g.length === 1 ? 'pick' : 'picks'}${gr.w + gr.l + gr.p ? ' · ' + recTxt(gr) : ''}</small></div>`));
-    app.append($(list(g)));
+  const sec = (label, g) => { const gr = recOf(g);
+    return `<div class="section">${label} <small>${g.length} ${g.length === 1 ? 'pick' : 'picks'}${gr.w + gr.l + gr.p ? ' · ' + recTxt(gr) : ''}</small></div>`; };
+  const best = ps.filter(p => p.core), more = ps.filter(p => !p.core);
+  if (best.length) { app.append($(sec('Best bets', best))); app.append($(list(best))); }
+  if (!more.length) return;
+  app.append($(sec('More player props', more)));
+  // one block per game, in kickoff order ("Thu 8:15 PM" ... "Mon 8:15 PM"; the NFL week runs Thursday to Wednesday)
+  const DAY = { Thu: 0, Fri: 1, Sat: 2, Sun: 3, Mon: 4, Tue: 5, Wed: 6 };
+  const koKey = (k) => { const m = /^(\w{3})\s+(\d{1,2}):(\d{2})\s*(AM|PM)/i.exec(k || '');
+    if (!m) return 1e6; let h = +m[2] % 12; if (m[4].toUpperCase() === 'PM') h += 12;
+    return (DAY[m[1]] ?? 7) * 1440 + h * 60 + +m[3]; };
+  const games = [...new Set(more.map(p => p.game))]
+    .sort((a, b) => koKey(more.find(p => p.game === a).kickoff) - koKey(more.find(p => p.game === b).kickoff) || a.localeCompare(b));
+  games.forEach(gm => {
+    const g = more.filter(p => p.game === gm), gr = recOf(g), ko = g[0].kickoff;
+    app.append($(`<div class="section" style="font-size:15px;margin-top:14px">${esc(gm)} <small>${ko ? esc(ko) + ' · ' : ''}${g.length} ${g.length === 1 ? 'pick' : 'picks'}${gr.w + gr.l + gr.p ? ' · ' + recTxt(gr) : ''}</small></div>`));
+    app.append($(`<div class="card list">${g.map(p => `<div class="item"><div><div class="p">${esc(p.pick)}</div>
+      <div class="s">${p.reason ? esc(p.reason) : ''}</div></div>${resTag(p.result)}</div>`).join('')}</div>`));
   });
 }
 
