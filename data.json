@@ -1,9 +1,9 @@
 {
  "title": "ZC's The Board",
  "disclaimer": "Picks come from many models voting on each game, built on decades of NFL results. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 15, 2026 2:22 PM EST",
+ "updated": "Dec 15, 2026 2:25 PM EST",
  "season": 2026,
- "current_week": 14,
+ "current_week": 15,
  "weeks": [
   1,
   2,
@@ -18,7 +18,8 @@
   11,
   12,
   13,
-  14
+  14,
+  15
  ],
  "plays": [
   {
@@ -2880,6 +2881,317 @@
     "Weather"
    ],
    "units": 0.91
+  },
+  {
+   "week": 15,
+   "game": "SF @ LAC",
+   "kickoff": "Thu 8:15 PM",
+   "pick": "LAC +10.5",
+   "result": null,
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": null,
+   "families": [
+    "Big underdog",
+    "Power rating"
+   ],
+   "units": null
+  },
+  {
+   "week": 15,
+   "game": "SEA @ PHI",
+   "kickoff": "Sat 5:00 PM",
+   "pick": "PHI +11.5",
+   "result": null,
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": null,
+   "families": [
+    "Big underdog",
+    "Travel & rest"
+   ],
+   "units": null
+  },
+  {
+   "week": 15,
+   "game": "CHI @ BUF",
+   "kickoff": "Sat 8:20 PM",
+   "pick": "CHI +2.5",
+   "result": null,
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": null,
+   "families": [
+    "Schedule"
+   ],
+   "units": null
+  },
+  {
+   "week": 15,
+   "game": "MIA @ GB",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "Under 42.5",
+   "result": null,
+   "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
+   "families": [
+    "Weather"
+   ],
+   "units": null
+  },
+  {
+   "week": 15,
+   "game": "IND @ TEN",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "IND +1.5",
+   "result": null,
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": null,
+   "families": [
+    "Rivalry"
+   ],
+   "units": null
+  },
+  {
+   "week": 15,
+   "game": "CLE @ NYG",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "Under 40.5",
+   "result": null,
+   "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
+   "families": [
+    "Close game"
+   ],
+   "units": null
+  },
+  {
+   "week": 15,
+   "game": "BAL @ PIT",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "Under 38.5",
+   "result": null,
+   "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
+   "families": [
+    "Weather"
+   ],
+   "units": null
+  },
+  {
+   "week": 15,
+   "game": "NO @ TB",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "NO +6.5",
+   "result": null,
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": null,
+   "families": [
+    "Rivalry"
+   ],
+   "units": null
+  },
+  {
+   "week": 15,
+   "game": "JAX @ HOU",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "JAX +3.5",
+   "result": null,
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": null,
+   "families": [
+    "Rivalry"
+   ],
+   "units": null
+  },
+  {
+   "week": 15,
+   "game": "NYJ @ ARI",
+   "kickoff": "Sun 4:05 PM",
+   "pick": "Over 43.5",
+   "result": null,
+   "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
+   "families": [
+    "Late season",
+    "Travel & rest"
+   ],
+   "units": null
+  },
+  {
+   "week": 15,
+   "game": "DAL @ LAR",
+   "kickoff": "Sun 4:25 PM",
+   "pick": "Over 51.5",
+   "result": null,
+   "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
+   "families": [
+    "Travel & rest"
+   ],
+   "units": null
+  },
+  {
+   "week": 15,
+   "game": "DET @ MIN",
+   "kickoff": "Sun 8:20 PM",
+   "pick": "Under 45.5",
+   "result": null,
+   "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
+   "families": [
+    "Rivalry"
+   ],
+   "units": null
+  },
+  {
+   "week": 15,
+   "game": "DET @ MIN",
+   "kickoff": "Sun 8:20 PM",
+   "pick": "DET +3.5",
+   "result": null,
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": null,
+   "families": [
+    "Rivalry"
+   ],
+   "units": null
+  },
+  {
+   "week": 15,
+   "game": "NE @ KC",
+   "kickoff": "Mon 8:15 PM",
+   "pick": "Under 38.5",
+   "result": null,
+   "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
+   "families": [
+    "Weather"
+   ],
+   "units": null
+  },
+  {
+   "week": 15,
+   "game": "SF @ LAC",
+   "kickoff": "Thu 8:15 PM",
+   "pick": "Over 50.5",
+   "result": null,
+   "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
+   "families": [
+    "Late season"
+   ],
+   "units": null
+  },
+  {
+   "week": 15,
+   "game": "SEA @ PHI",
+   "kickoff": "Sat 5:00 PM",
+   "pick": "Over 39.5",
+   "result": null,
+   "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
+   "families": [
+    "Late season"
+   ],
+   "units": null
+  },
+  {
+   "week": 15,
+   "game": "MIA @ GB",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "GB -13.5",
+   "result": null,
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": null,
+   "families": [
+    "Late season"
+   ],
+   "units": null
+  },
+  {
+   "week": 15,
+   "game": "IND @ TEN",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "Over 48.5",
+   "result": null,
+   "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
+   "families": [
+    "Late season"
+   ],
+   "units": null
+  },
+  {
+   "week": 15,
+   "game": "NO @ TB",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "Over 42.5",
+   "result": null,
+   "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
+   "families": [
+    "Late season"
+   ],
+   "units": null
+  },
+  {
+   "week": 15,
+   "game": "ATL @ WSH",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "WSH -5.5",
+   "result": null,
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": null,
+   "families": [
+    "Late season"
+   ],
+   "units": null
+  },
+  {
+   "week": 15,
+   "game": "ATL @ WSH",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "Over 41.5",
+   "result": null,
+   "strength": "Pick",
+   "bet": "Total",
+   "ml": null,
+   "families": [
+    "Late season"
+   ],
+   "units": null
+  },
+  {
+   "week": 15,
+   "game": "CLE @ NYG",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "CLE +3",
+   "result": null,
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": null,
+   "families": [
+    "Power rating"
+   ],
+   "units": null
   }
  ],
  "teaser_legs": [
@@ -2928,6 +3240,17 @@
    "from": "GB +2.5"
   },
   {
+   "week": 2,
+   "game": "CAR @ ATL",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "ATL +8.5",
+   "reason": "Teased from +2.5 to +8.5",
+   "result": "L",
+   "label": "Teaser: small underdog",
+   "rate": 0.77,
+   "from": "ATL +2.5"
+  },
+  {
    "week": 3,
    "game": "HOU @ IND",
    "kickoff": "Sun 1:00 PM",
@@ -2951,17 +3274,6 @@
   },
   {
    "week": 2,
-   "game": "CAR @ ATL",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "ATL +8.5",
-   "reason": "Teased from +2.5 to +8.5",
-   "result": "L",
-   "label": "Teaser: small underdog",
-   "rate": 0.77,
-   "from": "ATL +2.5"
-  },
-  {
-   "week": 2,
    "game": "JAX @ DEN",
    "kickoff": "Sun 4:05 PM",
    "pick": "JAX +8.5",
@@ -2972,26 +3284,26 @@
    "from": "JAX +2.5"
   },
   {
-   "week": 6,
-   "game": "CHI @ ATL",
+   "week": 3,
+   "game": "TEN @ NYG",
    "kickoff": "Sun 1:00 PM",
-   "pick": "ATL +7.5",
-   "reason": "Teased from +1.5 to +7.5",
-   "result": "L",
+   "pick": "TEN +8.5",
+   "reason": "Teased from +2.5 to +8.5",
+   "result": "W",
    "label": "Teaser: small underdog",
    "rate": 0.77,
-   "from": "ATL +1.5"
+   "from": "TEN +2.5"
   },
   {
-   "week": 6,
-   "game": "NO @ NYG",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "NYG +7.5",
+   "week": 3,
+   "game": "MIN @ TB",
+   "kickoff": "Sun 4:05 PM",
+   "pick": "MIN +7.5",
    "reason": "Teased from +1.5 to +7.5",
    "result": "W",
    "label": "Teaser: small underdog",
    "rate": 0.77,
-   "from": "NYG +1.5"
+   "from": "MIN +1.5"
   },
   {
    "week": 6,
@@ -3016,85 +3328,8 @@
    "from": "GB +1.5"
   },
   {
-   "week": 4,
-   "game": "GB @ TB",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "TB +8.5",
-   "reason": "Teased from +2.5 to +8.5",
-   "result": "W",
-   "label": "Teaser: small underdog",
-   "rate": 0.77,
-   "from": "TB +2.5"
-  },
-  {
-   "week": 4,
-   "game": "JAX @ CIN",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "JAX +8.5",
-   "reason": "Teased from +2.5 to +8.5",
-   "result": "W",
-   "label": "Teaser: small underdog",
-   "rate": 0.77,
-   "from": "JAX +2.5"
-  },
-  {
-   "week": 4,
-   "game": "ATL @ NO",
-   "kickoff": "Mon 8:15 PM",
-   "pick": "ATL +7.5",
-   "reason": "Teased from +1.5 to +7.5",
-   "result": "W",
-   "label": "Teaser: small underdog",
-   "rate": 0.77,
-   "from": "ATL +1.5"
-  },
-  {
-   "week": 4,
-   "game": "ARI @ NYG",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "NYG +8.5",
-   "reason": "Teased from +2.5 to +8.5",
-   "result": "W",
-   "label": "Teaser: small underdog",
-   "rate": 0.77,
-   "from": "NYG +2.5"
-  },
-  {
-   "week": 3,
-   "game": "LAR @ DEN",
-   "kickoff": "Sun 8:20 PM",
-   "pick": "LAR +7.5",
-   "reason": "Teased from +1.5 to +7.5",
-   "result": "W",
-   "label": "Teaser: small underdog",
-   "rate": 0.77,
-   "from": "LAR +1.5"
-  },
-  {
-   "week": 4,
-   "game": "PIT @ CLE",
-   "kickoff": "Thu 8:15 PM",
-   "pick": "CLE +8.5",
-   "reason": "Teased from +2.5 to +8.5",
-   "result": "W",
-   "label": "Teaser: small underdog",
-   "rate": 0.77,
-   "from": "CLE +2.5"
-  },
-  {
-   "week": 3,
-   "game": "MIN @ TB",
-   "kickoff": "Sun 4:05 PM",
-   "pick": "MIN +7.5",
-   "reason": "Teased from +1.5 to +7.5",
-   "result": "W",
-   "label": "Teaser: small underdog",
-   "rate": 0.77,
-   "from": "MIN +1.5"
-  },
-  {
-   "week": 3,
-   "game": "TEN @ NYG",
+   "week": 7,
+   "game": "CLE @ TEN",
    "kickoff": "Sun 1:00 PM",
    "pick": "TEN +8.5",
    "reason": "Teased from +2.5 to +8.5",
@@ -3104,136 +3339,26 @@
    "from": "TEN +2.5"
   },
   {
-   "week": 13,
-   "game": "KC @ LAR",
-   "kickoff": "Thu 8:15 PM",
-   "pick": "LAR +7.5",
-   "reason": "Teased from +1.5 to +7.5",
-   "result": "W",
-   "label": "Teaser: small underdog",
-   "rate": 0.77,
-   "from": "LAR +1.5"
-  },
-  {
-   "week": 12,
-   "game": "SEA @ SF",
-   "kickoff": "Sun 4:25 PM",
-   "pick": "SF +7.5",
-   "reason": "Teased from +1.5 to +7.5",
-   "result": "W",
-   "label": "Teaser: small underdog",
-   "rate": 0.77,
-   "from": "SF +1.5"
-  },
-  {
    "week": 8,
-   "game": "ATL @ TB",
+   "game": "LV @ NYJ",
    "kickoff": "Sun 1:00 PM",
-   "pick": "ATL +8.5",
-   "reason": "Teased from +2.5 to +8.5",
-   "result": "L",
-   "label": "Teaser: small underdog",
-   "rate": 0.77,
-   "from": "ATL +2.5"
-  },
-  {
-   "week": 7,
-   "game": "SF @ ATL",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "ATL +8.5",
-   "reason": "Teased from +2.5 to +8.5",
-   "result": "W",
-   "label": "Teaser: small underdog",
-   "rate": 0.77,
-   "from": "ATL +2.5"
-  },
-  {
-   "week": 14,
-   "game": "TB @ BAL",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "TB +8.5",
-   "reason": "Teased from +2.5 to +8.5",
-   "result": "W",
-   "label": "Teaser: small underdog",
-   "rate": 0.77,
-   "from": "TB +2.5"
-  },
-  {
-   "week": 14,
-   "game": "KC @ CIN",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "CIN +8.5",
-   "reason": "Teased from +2.5 to +8.5",
-   "result": "W",
-   "label": "Teaser: small underdog",
-   "rate": 0.77,
-   "from": "CIN +2.5"
-  },
-  {
-   "week": 14,
-   "game": "BUF @ GB",
-   "kickoff": "Sun 8:20 PM",
-   "pick": "GB +8.5",
-   "reason": "Teased from +2.5 to +8.5",
-   "result": "W",
-   "label": "Teaser: small underdog",
-   "rate": 0.77,
-   "from": "GB +2.5"
-  },
-  {
-   "week": 13,
-   "game": "HOU @ PIT",
-   "kickoff": "Sun 8:20 PM",
-   "pick": "PIT +8.5",
-   "reason": "Teased from +2.5 to +8.5",
-   "result": "W",
-   "label": "Teaser: small underdog",
-   "rate": 0.77,
-   "from": "PIT +2.5"
-  },
-  {
-   "week": 10,
-   "game": "MIN @ GB",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "MIN +8.5",
-   "reason": "Teased from +2.5 to +8.5",
-   "result": "W",
-   "label": "Teaser: small underdog",
-   "rate": 0.77,
-   "from": "MIN +2.5"
-  },
-  {
-   "week": 11,
-   "game": "BAL @ CAR",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "BAL +8.5",
-   "reason": "Teased from +2.5 to +8.5",
-   "result": "W",
-   "label": "Teaser: small underdog",
-   "rate": 0.77,
-   "from": "BAL +2.5"
-  },
-  {
-   "week": 12,
-   "game": "GB @ LAR",
-   "kickoff": "Wed 8:00 PM",
-   "pick": "GB +8.5",
-   "reason": "Teased from +2.5 to +8.5",
-   "result": "L",
-   "label": "Teaser: small underdog",
-   "rate": 0.77,
-   "from": "GB +2.5"
-  },
-  {
-   "week": 12,
-   "game": "CHI @ DET",
-   "kickoff": "Thu 1:00 PM",
-   "pick": "DET +7.5",
+   "pick": "LV +7.5",
    "reason": "Teased from +1.5 to +7.5",
    "result": "W",
    "label": "Teaser: small underdog",
    "rate": 0.77,
-   "from": "DET +1.5"
+   "from": "LV +1.5"
+  },
+  {
+   "week": 5,
+   "game": "CLE @ NYJ",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "CLE +8.5",
+   "reason": "Teased from +2.5 to +8.5",
+   "result": "W",
+   "label": "Teaser: small underdog",
+   "rate": 0.77,
+   "from": "CLE +2.5"
   },
   {
    "week": 6,
@@ -3245,6 +3370,17 @@
    "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "HOU +2.5"
+  },
+  {
+   "week": 4,
+   "game": "ATL @ NO",
+   "kickoff": "Mon 8:15 PM",
+   "pick": "ATL +7.5",
+   "reason": "Teased from +1.5 to +7.5",
+   "result": "W",
+   "label": "Teaser: small underdog",
+   "rate": 0.77,
+   "from": "ATL +1.5"
   },
   {
    "week": 5,
@@ -3269,9 +3405,42 @@
    "from": "NO +2.5"
   },
   {
-   "week": 5,
-   "game": "CLE @ NYJ",
+   "week": 4,
+   "game": "JAX @ CIN",
    "kickoff": "Sun 1:00 PM",
+   "pick": "JAX +8.5",
+   "reason": "Teased from +2.5 to +8.5",
+   "result": "W",
+   "label": "Teaser: small underdog",
+   "rate": 0.77,
+   "from": "JAX +2.5"
+  },
+  {
+   "week": 4,
+   "game": "GB @ TB",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "TB +8.5",
+   "reason": "Teased from +2.5 to +8.5",
+   "result": "W",
+   "label": "Teaser: small underdog",
+   "rate": 0.77,
+   "from": "TB +2.5"
+  },
+  {
+   "week": 4,
+   "game": "ARI @ NYG",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "NYG +8.5",
+   "reason": "Teased from +2.5 to +8.5",
+   "result": "W",
+   "label": "Teaser: small underdog",
+   "rate": 0.77,
+   "from": "NYG +2.5"
+  },
+  {
+   "week": 4,
+   "game": "PIT @ CLE",
+   "kickoff": "Thu 8:15 PM",
    "pick": "CLE +8.5",
    "reason": "Teased from +2.5 to +8.5",
    "result": "W",
@@ -3280,26 +3449,158 @@
    "from": "CLE +2.5"
   },
   {
-   "week": 8,
-   "game": "LV @ NYJ",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "LV +7.5",
+   "week": 3,
+   "game": "LAR @ DEN",
+   "kickoff": "Sun 8:20 PM",
+   "pick": "LAR +7.5",
    "reason": "Teased from +1.5 to +7.5",
    "result": "W",
    "label": "Teaser: small underdog",
    "rate": 0.77,
-   "from": "LV +1.5"
+   "from": "LAR +1.5"
   },
   {
-   "week": 7,
-   "game": "CLE @ TEN",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "TEN +8.5",
+   "week": 13,
+   "game": "HOU @ PIT",
+   "kickoff": "Sun 8:20 PM",
+   "pick": "PIT +8.5",
    "reason": "Teased from +2.5 to +8.5",
    "result": "W",
    "label": "Teaser: small underdog",
    "rate": 0.77,
-   "from": "TEN +2.5"
+   "from": "PIT +2.5"
+  },
+  {
+   "week": 15,
+   "game": "IND @ TEN",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "IND +7.5",
+   "reason": "Teased from +1.5 to +7.5",
+   "result": null,
+   "label": "Teaser: small underdog",
+   "rate": 0.77,
+   "from": "IND +1.5"
+  },
+  {
+   "week": 13,
+   "game": "KC @ LAR",
+   "kickoff": "Thu 8:15 PM",
+   "pick": "LAR +7.5",
+   "reason": "Teased from +1.5 to +7.5",
+   "result": "W",
+   "label": "Teaser: small underdog",
+   "rate": 0.77,
+   "from": "LAR +1.5"
+  },
+  {
+   "week": 15,
+   "game": "BAL @ PIT",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "BAL +8.5",
+   "reason": "Teased from +2.5 to +8.5",
+   "result": null,
+   "label": "Teaser: small underdog",
+   "rate": 0.77,
+   "from": "BAL +2.5"
+  },
+  {
+   "week": 15,
+   "game": "CHI @ BUF",
+   "kickoff": "Sat 8:20 PM",
+   "pick": "CHI +8.5",
+   "reason": "Teased from +2.5 to +8.5",
+   "result": null,
+   "label": "Teaser: small underdog",
+   "rate": 0.77,
+   "from": "CHI +2.5"
+  },
+  {
+   "week": 14,
+   "game": "BUF @ GB",
+   "kickoff": "Sun 8:20 PM",
+   "pick": "GB +8.5",
+   "reason": "Teased from +2.5 to +8.5",
+   "result": "W",
+   "label": "Teaser: small underdog",
+   "rate": 0.77,
+   "from": "GB +2.5"
+  },
+  {
+   "week": 14,
+   "game": "KC @ CIN",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "CIN +8.5",
+   "reason": "Teased from +2.5 to +8.5",
+   "result": "W",
+   "label": "Teaser: small underdog",
+   "rate": 0.77,
+   "from": "CIN +2.5"
+  },
+  {
+   "week": 14,
+   "game": "TB @ BAL",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "TB +8.5",
+   "reason": "Teased from +2.5 to +8.5",
+   "result": "W",
+   "label": "Teaser: small underdog",
+   "rate": 0.77,
+   "from": "TB +2.5"
+  },
+  {
+   "week": 12,
+   "game": "CHI @ DET",
+   "kickoff": "Thu 1:00 PM",
+   "pick": "DET +7.5",
+   "reason": "Teased from +1.5 to +7.5",
+   "result": "W",
+   "label": "Teaser: small underdog",
+   "rate": 0.77,
+   "from": "DET +1.5"
+  },
+  {
+   "week": 12,
+   "game": "GB @ LAR",
+   "kickoff": "Wed 8:00 PM",
+   "pick": "GB +8.5",
+   "reason": "Teased from +2.5 to +8.5",
+   "result": "L",
+   "label": "Teaser: small underdog",
+   "rate": 0.77,
+   "from": "GB +2.5"
+  },
+  {
+   "week": 12,
+   "game": "SEA @ SF",
+   "kickoff": "Sun 4:25 PM",
+   "pick": "SF +7.5",
+   "reason": "Teased from +1.5 to +7.5",
+   "result": "W",
+   "label": "Teaser: small underdog",
+   "rate": 0.77,
+   "from": "SF +1.5"
+  },
+  {
+   "week": 11,
+   "game": "BAL @ CAR",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "BAL +8.5",
+   "reason": "Teased from +2.5 to +8.5",
+   "result": "W",
+   "label": "Teaser: small underdog",
+   "rate": 0.77,
+   "from": "BAL +2.5"
+  },
+  {
+   "week": 10,
+   "game": "MIN @ GB",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "MIN +8.5",
+   "reason": "Teased from +2.5 to +8.5",
+   "result": "W",
+   "label": "Teaser: small underdog",
+   "rate": 0.77,
+   "from": "MIN +2.5"
   },
   {
    "week": 10,
@@ -3313,6 +3614,28 @@
    "from": "NO +1.5"
   },
   {
+   "week": 6,
+   "game": "NO @ NYG",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "NYG +7.5",
+   "reason": "Teased from +1.5 to +7.5",
+   "result": "W",
+   "label": "Teaser: small underdog",
+   "rate": 0.77,
+   "from": "NYG +1.5"
+  },
+  {
+   "week": 6,
+   "game": "CHI @ ATL",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "ATL +7.5",
+   "reason": "Teased from +1.5 to +7.5",
+   "result": "L",
+   "label": "Teaser: small underdog",
+   "rate": 0.77,
+   "from": "ATL +1.5"
+  },
+  {
    "week": 8,
    "game": "KC @ DEN",
    "kickoff": "Sun 4:25 PM",
@@ -3322,6 +3645,28 @@
    "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "KC +1.5"
+  },
+  {
+   "week": 7,
+   "game": "SF @ ATL",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "ATL +8.5",
+   "reason": "Teased from +2.5 to +8.5",
+   "result": "W",
+   "label": "Teaser: small underdog",
+   "rate": 0.77,
+   "from": "ATL +2.5"
+  },
+  {
+   "week": 8,
+   "game": "ATL @ TB",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "ATL +8.5",
+   "reason": "Teased from +2.5 to +8.5",
+   "result": "L",
+   "label": "Teaser: small underdog",
+   "rate": 0.77,
+   "from": "ATL +2.5"
   },
   {
    "week": 10,
@@ -3344,6 +3689,17 @@
    "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "NE +2.5"
+  },
+  {
+   "week": 3,
+   "game": "LAC @ BUF",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "BUF -1",
+   "reason": "Teased from -7 to -1",
+   "result": "W",
+   "label": "Teaser: favorite (2-team at -110 or better)",
+   "rate": 0.732,
+   "from": "BUF -7"
   },
   {
    "week": 3,
@@ -3379,59 +3735,15 @@
    "from": "TB -8.5"
   },
   {
-   "week": 1,
-   "game": "ARI @ LAC",
-   "kickoff": "Sun 4:25 PM",
-   "pick": "LAC -2.5",
-   "reason": "Teased from -8.5 to -2.5",
-   "result": "L",
-   "label": "Teaser: favorite (2-team at -110 or better)",
-   "rate": 0.732,
-   "from": "LAC -8.5"
-  },
-  {
-   "week": 1,
-   "game": "CLE @ JAX",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "JAX -2.5",
-   "reason": "Teased from -8.5 to -2.5",
-   "result": "W",
-   "label": "Teaser: favorite (2-team at -110 or better)",
-   "rate": 0.732,
-   "from": "JAX -8.5"
-  },
-  {
-   "week": 1,
-   "game": "NO @ DET",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "DET -1",
-   "reason": "Teased from -7 to -1",
-   "result": "P",
-   "label": "Teaser: favorite (2-team at -110 or better)",
-   "rate": 0.732,
-   "from": "DET -7"
-  },
-  {
-   "week": 3,
-   "game": "LAC @ BUF",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "BUF -1",
-   "reason": "Teased from -7 to -1",
-   "result": "W",
-   "label": "Teaser: favorite (2-team at -110 or better)",
-   "rate": 0.732,
-   "from": "BUF -7"
-  },
-  {
    "week": 2,
-   "game": "NYG @ LAR",
-   "kickoff": "Mon 8:15 PM",
-   "pick": "LAR -1",
+   "game": "PHI @ TEN",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "PHI -1",
    "reason": "Teased from -7 to -1",
    "result": "W",
    "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
-   "from": "LAR -7"
+   "from": "PHI -7"
   },
   {
    "week": 2,
@@ -3445,59 +3757,70 @@
    "from": "BAL -8.5"
   },
   {
-   "week": 2,
-   "game": "PHI @ TEN",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "PHI -1",
-   "reason": "Teased from -7 to -1",
-   "result": "W",
-   "label": "Teaser: favorite (2-team at -110 or better)",
-   "rate": 0.732,
-   "from": "PHI -7"
-  },
-  {
-   "week": 9,
-   "game": "LV @ SF",
+   "week": 1,
+   "game": "ARI @ LAC",
    "kickoff": "Sun 4:25 PM",
-   "pick": "SF -2.5",
+   "pick": "LAC -2.5",
    "reason": "Teased from -8.5 to -2.5",
-   "result": "W",
-   "label": "Teaser: favorite (2-team at -110 or better)",
-   "rate": 0.732,
-   "from": "SF -8.5"
-  },
-  {
-   "week": 9,
-   "game": "NYJ @ KC",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "KC -2.5",
-   "reason": "Teased from -8.5 to -2.5",
-   "result": "W",
-   "label": "Teaser: favorite (2-team at -110 or better)",
-   "rate": 0.732,
-   "from": "KC -8.5"
-  },
-  {
-   "week": 8,
-   "game": "ARI @ DAL",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "DAL -1",
-   "reason": "Teased from -7 to -1",
    "result": "L",
    "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
-   "from": "DAL -7"
+   "from": "LAC -8.5"
   },
   {
-   "week": 6,
-   "game": "WSH @ SF",
+   "week": 1,
+   "game": "NO @ DET",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "DET -1",
+   "reason": "Teased from -7 to -1",
+   "result": "P",
+   "label": "Teaser: favorite (2-team at -110 or better)",
+   "rate": 0.732,
+   "from": "DET -7"
+  },
+  {
+   "week": 1,
+   "game": "CLE @ JAX",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "JAX -2.5",
+   "reason": "Teased from -8.5 to -2.5",
+   "result": "W",
+   "label": "Teaser: favorite (2-team at -110 or better)",
+   "rate": 0.732,
+   "from": "JAX -8.5"
+  },
+  {
+   "week": 2,
+   "game": "NYG @ LAR",
    "kickoff": "Mon 8:15 PM",
+   "pick": "LAR -1",
+   "reason": "Teased from -7 to -1",
+   "result": "W",
+   "label": "Teaser: favorite (2-team at -110 or better)",
+   "rate": 0.732,
+   "from": "LAR -7"
+  },
+  {
+   "week": 3,
+   "game": "ARI @ SF",
+   "kickoff": "Sun 4:05 PM",
    "pick": "SF -1.5",
    "reason": "Teased from -7.5 to -1.5",
    "result": "W",
    "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "SF -7.5"
+  },
+  {
+   "week": 11,
+   "game": "TEN @ DAL",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "DAL -1.5",
+   "reason": "Teased from -7.5 to -1.5",
+   "result": "W",
+   "label": "Teaser: favorite (2-team at -110 or better)",
+   "rate": 0.732,
+   "from": "DAL -7.5"
   },
   {
    "week": 13,
@@ -3509,6 +3832,17 @@
    "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
    "from": "BUF -8.5"
+  },
+  {
+   "week": 10,
+   "game": "LAR @ ARI",
+   "kickoff": "Sun 4:05 PM",
+   "pick": "LAR -2.5",
+   "reason": "Teased from -8.5 to -2.5",
+   "result": "W",
+   "label": "Teaser: favorite (2-team at -110 or better)",
+   "rate": 0.732,
+   "from": "LAR -8.5"
   },
   {
    "week": 13,
@@ -3533,15 +3867,70 @@
    "from": "KC -7.5"
   },
   {
-   "week": 6,
-   "game": "NYJ @ NE",
+   "week": 9,
+   "game": "LV @ SF",
+   "kickoff": "Sun 4:25 PM",
+   "pick": "SF -2.5",
+   "reason": "Teased from -8.5 to -2.5",
+   "result": "W",
+   "label": "Teaser: favorite (2-team at -110 or better)",
+   "rate": 0.732,
+   "from": "SF -8.5"
+  },
+  {
+   "week": 8,
+   "game": "NE @ MIA",
+   "kickoff": "Sun 4:25 PM",
+   "pick": "NE -1",
+   "reason": "Teased from -7 to -1",
+   "result": "W",
+   "label": "Teaser: favorite (2-team at -110 or better)",
+   "rate": 0.732,
+   "from": "NE -7"
+  },
+  {
+   "week": 9,
+   "game": "NYJ @ KC",
    "kickoff": "Sun 1:00 PM",
-   "pick": "NE -1.5",
+   "pick": "KC -2.5",
+   "reason": "Teased from -8.5 to -2.5",
+   "result": "W",
+   "label": "Teaser: favorite (2-team at -110 or better)",
+   "rate": 0.732,
+   "from": "KC -8.5"
+  },
+  {
+   "week": 5,
+   "game": "TB @ DAL",
+   "kickoff": "Thu 8:15 PM",
+   "pick": "DAL -2.5",
+   "reason": "Teased from -8.5 to -2.5",
+   "result": "L",
+   "label": "Teaser: favorite (2-team at -110 or better)",
+   "rate": 0.732,
+   "from": "DAL -8.5"
+  },
+  {
+   "week": 5,
+   "game": "CIN @ MIA",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "CIN -1.5",
    "reason": "Teased from -7.5 to -1.5",
    "result": "W",
    "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
-   "from": "NE -7.5"
+   "from": "CIN -7.5"
+  },
+  {
+   "week": 4,
+   "game": "NE @ BUF",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "BUF -1",
+   "reason": "Teased from -7 to -1",
+   "result": "L",
+   "label": "Teaser: favorite (2-team at -110 or better)",
+   "rate": 0.732,
+   "from": "BUF -7"
   },
   {
    "week": 4,
@@ -3556,39 +3945,6 @@
   },
   {
    "week": 5,
-   "game": "TB @ DAL",
-   "kickoff": "Thu 8:15 PM",
-   "pick": "DAL -2.5",
-   "reason": "Teased from -8.5 to -2.5",
-   "result": "L",
-   "label": "Teaser: favorite (2-team at -110 or better)",
-   "rate": 0.732,
-   "from": "DAL -8.5"
-  },
-  {
-   "week": 3,
-   "game": "ARI @ SF",
-   "kickoff": "Sun 4:05 PM",
-   "pick": "SF -1.5",
-   "reason": "Teased from -7.5 to -1.5",
-   "result": "W",
-   "label": "Teaser: favorite (2-team at -110 or better)",
-   "rate": 0.732,
-   "from": "SF -7.5"
-  },
-  {
-   "week": 4,
-   "game": "NE @ BUF",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "BUF -1",
-   "reason": "Teased from -7 to -1",
-   "result": "L",
-   "label": "Teaser: favorite (2-team at -110 or better)",
-   "rate": 0.732,
-   "from": "BUF -7"
-  },
-  {
-   "week": 5,
    "game": "PHI @ JAX",
    "kickoff": "Sun 9:30 AM",
    "pick": "JAX -1.5",
@@ -3599,37 +3955,37 @@
    "from": "JAX -7.5"
   },
   {
-   "week": 5,
-   "game": "CIN @ MIA",
+   "week": 6,
+   "game": "NYJ @ NE",
    "kickoff": "Sun 1:00 PM",
-   "pick": "CIN -1.5",
+   "pick": "NE -1.5",
    "reason": "Teased from -7.5 to -1.5",
    "result": "W",
    "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
-   "from": "CIN -7.5"
+   "from": "NE -7.5"
   },
   {
-   "week": 10,
-   "game": "BUF @ NYJ",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "BUF -2.5",
-   "reason": "Teased from -8.5 to -2.5",
+   "week": 6,
+   "game": "WSH @ SF",
+   "kickoff": "Mon 8:15 PM",
+   "pick": "SF -1.5",
+   "reason": "Teased from -7.5 to -1.5",
    "result": "W",
    "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
-   "from": "BUF -8.5"
+   "from": "SF -7.5"
   },
   {
    "week": 8,
-   "game": "NE @ MIA",
-   "kickoff": "Sun 4:25 PM",
-   "pick": "NE -1",
+   "game": "ARI @ DAL",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "DAL -1",
    "reason": "Teased from -7 to -1",
-   "result": "W",
+   "result": "L",
    "label": "Teaser: favorite (2-team at -110 or better)",
    "rate": 0.732,
-   "from": "NE -7"
+   "from": "DAL -7"
   },
   {
    "week": 13,
@@ -3643,6 +3999,17 @@
    "from": "SF -7"
   },
   {
+   "week": 10,
+   "game": "BUF @ NYJ",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "BUF -2.5",
+   "reason": "Teased from -8.5 to -2.5",
+   "result": "W",
+   "label": "Teaser: favorite (2-team at -110 or better)",
+   "rate": 0.732,
+   "from": "BUF -8.5"
+  },
+  {
    "week": 12,
    "game": "NO @ CIN",
    "kickoff": "Sun 1:00 PM",
@@ -3654,28 +4021,6 @@
    "from": "CIN -8.5"
   },
   {
-   "week": 10,
-   "game": "LAR @ ARI",
-   "kickoff": "Sun 4:05 PM",
-   "pick": "LAR -2.5",
-   "reason": "Teased from -8.5 to -2.5",
-   "result": "W",
-   "label": "Teaser: favorite (2-team at -110 or better)",
-   "rate": 0.732,
-   "from": "LAR -8.5"
-  },
-  {
-   "week": 11,
-   "game": "TEN @ DAL",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "DAL -1.5",
-   "reason": "Teased from -7.5 to -1.5",
-   "result": "W",
-   "label": "Teaser: favorite (2-team at -110 or better)",
-   "rate": 0.732,
-   "from": "DAL -7.5"
-  },
-  {
    "week": 3,
    "game": "CIN @ PIT",
    "kickoff": "Sun 1:00 PM",
@@ -3685,17 +4030,6 @@
    "label": "Teaser: windy under",
    "rate": 0.73,
    "from": "Under 42.5"
-  },
-  {
-   "week": 11,
-   "game": "CIN @ WSH",
-   "kickoff": "Mon 8:15 PM",
-   "pick": "Under 60.5",
-   "reason": "Winds around 17 mph expected",
-   "result": "W",
-   "label": "Teaser: windy under",
-   "rate": 0.73,
-   "from": "Under 54.5"
   },
   {
    "week": 11,
@@ -3718,6 +4052,17 @@
    "label": "Teaser: windy under",
    "rate": 0.73,
    "from": "Under 46.5"
+  },
+  {
+   "week": 11,
+   "game": "CIN @ WSH",
+   "kickoff": "Mon 8:15 PM",
+   "pick": "Under 60.5",
+   "reason": "Winds around 17 mph expected",
+   "result": "W",
+   "label": "Teaser: windy under",
+   "rate": 0.73,
+   "from": "Under 54.5"
   },
   {
    "week": 13,
@@ -3751,6 +4096,17 @@
    "label": "Teaser: windy under",
    "rate": 0.73,
    "from": "Under 40.5"
+  },
+  {
+   "week": 15,
+   "game": "NE @ KC",
+   "kickoff": "Mon 8:15 PM",
+   "pick": "Under 44.5",
+   "reason": "Winds around 15 mph expected",
+   "result": null,
+   "label": "Teaser: windy under",
+   "rate": 0.73,
+   "from": "Under 38.5"
   }
  ],
  "record": {
@@ -3932,6 +4288,19 @@
     "label": null,
     "recent": null,
     "run": 1
+   }
+  },
+  {
+   "label": "Late season",
+   "strength": "Pick",
+   "w": 0,
+   "l": 0,
+   "p": 0,
+   "units": 0,
+   "form": {
+    "label": null,
+    "recent": null,
+    "run": 0
    }
   },
   {
@@ -4180,6 +4549,21 @@
    },
    "teasers": {
     "w": 3,
+    "l": 0,
+    "p": 0,
+    "units": 0
+   }
+  },
+  {
+   "week": 15,
+   "all": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "units": 0
+   },
+   "teasers": {
+    "w": 0,
     "l": 0,
     "p": 0,
     "units": 0
