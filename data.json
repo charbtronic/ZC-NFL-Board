@@ -1,7 +1,7 @@
 {
  "title": "ZC's The Board",
  "disclaimer": "Picks come from many models voting on each game, built on decades of NFL results. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 14, 2026 2:29 PM EST",
+ "updated": "Dec 15, 2026 2:22 PM EST",
  "season": 2026,
  "current_week": 14,
  "weeks": [
@@ -2871,7 +2871,7 @@
    "game": "PIT @ JAX",
    "kickoff": "Mon 8:15 PM",
    "pick": "Under 37.5",
-   "result": null,
+   "result": "W",
    "strength": "Pick",
    "bet": "Total",
    "ml": null,
@@ -2879,7 +2879,7 @@
     "Line move",
     "Weather"
    ],
-   "units": null
+   "units": 0.91
   }
  ],
  "teaser_legs": [
@@ -3755,13 +3755,13 @@
  ],
  "record": {
   "all": {
-   "w": 105,
+   "w": 106,
    "l": 93,
    "p": 3,
-   "units": 2.6,
+   "units": 3.5,
    "form": {
-    "label": "Cold",
-    "recent": "8-12 last 20",
+    "label": "Steady",
+    "recent": "9-11 last 20",
     "run": 0
    }
   },
@@ -3781,14 +3781,14 @@
   {
    "label": "Line move",
    "strength": "Pick",
-   "w": 38,
+   "w": 39,
    "l": 30,
    "p": 0,
-   "units": 4.6,
+   "units": 5.5,
    "form": {
     "label": "Hot",
-    "recent": "13-7 last 20",
-    "run": 0
+    "recent": "14-6 last 20",
+    "run": 1
    }
   },
   {
@@ -3820,14 +3820,14 @@
   {
    "label": "Weather",
    "strength": "Pick",
-   "w": 10,
+   "w": 11,
    "l": 14,
    "p": 0,
-   "units": -4.9,
+   "units": -4.0,
    "form": {
     "label": "Steady",
     "recent": "9-11 last 20",
-    "run": 0
+    "run": 1
    }
   },
   {
@@ -4173,10 +4173,10 @@
   {
    "week": 14,
    "all": {
-    "w": 8,
+    "w": 9,
     "l": 11,
     "p": 0,
-    "units": -3.7
+    "units": -2.8
    },
    "teasers": {
     "w": 3,
