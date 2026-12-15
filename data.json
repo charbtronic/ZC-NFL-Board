@@ -1,7 +1,7 @@
 {
  "title": "ZC's The Board",
  "disclaimer": "Picks come from many models voting on each game, built on decades of NFL results. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 15, 2026 2:41 PM EST",
+ "updated": "Dec 15, 2026 3:04 PM EST",
  "season": 2026,
  "current_week": 15,
  "weeks": [
@@ -4568,6 +4568,7721 @@
     "p": 0,
     "units": 0
    }
+  }
+ ],
+ "prop_picks": [
+  {
+   "week": 1,
+   "game": "ARI @ LAC",
+   "pick": "Jacoby Brissett Under 10.5 rushing yards (-113)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "ARI @ LAC",
+   "pick": "Jacoby Brissett Under 2.5 rush attempts (-144)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "ARI @ LAC",
+   "pick": "Jeremiyah Love Under 31.5 rushing yards (-113)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "ARI @ LAC",
+   "pick": "Jeremiyah Love Under 8.5 rush attempts (+100)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "ARI @ LAC",
+   "pick": "Tyler Allgeier Under 32.5 rushing yards (-113)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "ARI @ LAC",
+   "pick": "Tyler Allgeier Under 9.5 rush attempts (-132)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "ATL @ PIT",
+   "pick": "Bijan Robinson Under 18.5 rush attempts (-111)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "ATL @ PIT",
+   "pick": "Bijan Robinson Under 71.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "ATL @ PIT",
+   "pick": "Brian Robinson Jr. Under 19.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "BUF @ HOU",
+   "pick": "David Montgomery Under 55.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "BUF @ HOU",
+   "pick": "Kayshon Boutte Under 22.5 receiving yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 1,
+   "game": "BUF @ HOU",
+   "pick": "Woody Marks Under 27.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "CLE @ JAX",
+   "pick": "Bhayshul Tuten Under 44.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "CLE @ JAX",
+   "pick": "Chris Rodriguez Jr. Under 37.5 rushing yards (-111)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 1,
+   "game": "CLE @ JAX",
+   "pick": "Deshaun Watson Under 16.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "CLE @ JAX",
+   "pick": "Deshaun Watson Under 4.5 rush attempts (-148)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "CLE @ JAX",
+   "pick": "Quinshon Judkins Under 15.5 rush attempts (-110)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 1,
+   "game": "CLE @ JAX",
+   "pick": "Quinshon Judkins Under 56.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 1,
+   "game": "DEN @ KC",
+   "pick": "Bo Nix Over 226.5 passing yards (-114)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "DEN @ KC",
+   "pick": "Jaylen Waddle Under 59.5 receiving yards (-110)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 1,
+   "game": "GB @ MIN",
+   "pick": "Aaron Jones Under 29.5 rushing yards (-116)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "GB @ MIN",
+   "pick": "Christian Watson Under 56.5 receiving yards (-112)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "GB @ MIN",
+   "pick": "Jordan Addison Under 43.5 receiving yards (-115)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 1,
+   "game": "GB @ MIN",
+   "pick": "Jordan Love Over 236.5 passing yards (-113)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 1,
+   "game": "GB @ MIN",
+   "pick": "Jordan Mason Under 44.5 rushing yards (-114)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "MIA @ LV",
+   "pick": "Ashton Jeanty Under 60.5 rushing yards (-114)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "MIA @ LV",
+   "pick": "De'Von Achane Under 68.5 rushing yards (-112)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 1,
+   "game": "MIA @ LV",
+   "pick": "Mike Washington Jr. Under 30.5 rushing yards (-112)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "NE @ SEA",
+   "pick": "George Holani Under 19.5 rushing yards (-113)",
+   "kickoff": "Wed 8:20 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "NE @ SEA",
+   "pick": "Jadarian Price Under 50.5 rushing yards (-113)",
+   "kickoff": "Wed 8:20 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "NE @ SEA",
+   "pick": "Kyle Williams Under 0.5 receiving yards (-219)",
+   "kickoff": "Wed 8:20 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 1,
+   "game": "NE @ SEA",
+   "pick": "Mack Hollins Under 8.5 receiving yards (-116)",
+   "kickoff": "Wed 8:20 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "NO @ DET",
+   "pick": "Jared Goff Over 258.5 passing yards (-111)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "NO @ DET",
+   "pick": "Travis Etienne Jr. Under 14.5 rush attempts (-105)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 1,
+   "game": "NO @ DET",
+   "pick": "Travis Etienne Jr. Under 57.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 1,
+   "game": "NO @ DET",
+   "pick": "Tyler Shough Over 242.5 passing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 1,
+   "game": "NO @ DET",
+   "pick": "Tyler Shough Under 18.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 1,
+   "game": "NO @ DET",
+   "pick": "Tyler Shough Under 4.5 rush attempts (-132)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 1,
+   "game": "NYJ @ TEN",
+   "pick": "Adonai Mitchell Under 33.5 receiving yards (-109)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "NYJ @ TEN",
+   "pick": "Braelon Allen Under 19.5 rushing yards (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "NYJ @ TEN",
+   "pick": "Breece Hall Under 63.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "NYJ @ TEN",
+   "pick": "Tony Pollard Under 48.5 rushing yards (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 1,
+   "game": "NYJ @ TEN",
+   "pick": "Tyjae Spears Under 26.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 1,
+   "game": "SF @ LAR",
+   "pick": "Demarcus Robinson Under 9.5 receiving yards (-113)",
+   "kickoff": "Thu 8:35 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "SF @ LAR",
+   "pick": "Mike Evans Under 49.5 receiving yards (-114)",
+   "kickoff": "Thu 8:35 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 1,
+   "game": "TB @ CIN",
+   "pick": "Chase Brown Under 56.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 1,
+   "game": "TB @ CIN",
+   "pick": "Samaje Perine Under 17.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "WSH @ PHI",
+   "pick": "Jacory Croskey-Merritt Under 10.5 rush attempts (-101)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "WSH @ PHI",
+   "pick": "Jacory Croskey-Merritt Under 40.5 rushing yards (-114)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 1,
+   "game": "WSH @ PHI",
+   "pick": "Jayden Daniels Under 35.5 rushing yards (-110)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 1,
+   "game": "WSH @ PHI",
+   "pick": "Jayden Daniels Under 7.5 rush attempts (+103)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 1,
+   "game": "WSH @ PHI",
+   "pick": "Rachaad White Under 22.5 rushing yards (-113)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 1,
+   "game": "WSH @ PHI",
+   "pick": "Rachaad White Under 6.5 rush attempts (-143)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "CAR @ ATL",
+   "pick": "Chuba Hubbard Under 13.5 rush attempts (-105)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "CAR @ ATL",
+   "pick": "Jonathon Brooks Under 6.5 rush attempts (-122)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "CIN @ HOU",
+   "pick": "Chase Brown Under 55.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "CIN @ HOU",
+   "pick": "Samaje Perine Under 16.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "CLE @ TB",
+   "pick": "Bucky Irving Under 65.5 rushing yards (-110)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "CLE @ TB",
+   "pick": "Deshaun Watson Under 22.5 rushing yards (-111)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "CLE @ TB",
+   "pick": "Deshaun Watson Under 4.5 rush attempts (+112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "CLE @ TB",
+   "pick": "KC Concepcion Under 7.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "CLE @ TB",
+   "pick": "Kenny Gainwell Under 26.5 rushing yards (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "CLE @ TB",
+   "pick": "Quinshon Judkins Under 13.5 rush attempts (+100)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "CLE @ TB",
+   "pick": "Quinshon Judkins Under 49.5 rushing yards (-111)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "CLE @ TB",
+   "pick": "Raheim Sanders Under 9.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "DET @ BUF",
+   "pick": "Jahmyr Gibbs Under 18.5 rush attempts (-108)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "DET @ BUF",
+   "pick": "Jahmyr Gibbs Under 89.5 rushing yards (-114)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "DET @ BUF",
+   "pick": "James Cook Under 17.5 rush attempts (+100)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "DET @ BUF",
+   "pick": "James Cook Under 79.5 rushing yards (-115)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "DET @ BUF",
+   "pick": "Jameson Williams Under 56.5 receiving yards (-110)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "DET @ BUF",
+   "pick": "Ray Davis Under 7.5 rushing yards (-118)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "DET @ BUF",
+   "pick": "Sione Vaki Under 5.5 rushing yards (-120)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "GB @ NYJ",
+   "pick": "Adonai Mitchell Under 33.5 receiving yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "GB @ NYJ",
+   "pick": "Breece Hall Under 15.5 rush attempts (-101)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "GB @ NYJ",
+   "pick": "Chris Brooks Under 24.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "GB @ NYJ",
+   "pick": "MarShawn Lloyd Under 49.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "IND @ KC",
+   "pick": "Alec Pierce Under 45.5 receiving yards (-114)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "IND @ KC",
+   "pick": "Daniel Jones Under 8.5 rushing yards (-109)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "IND @ KC",
+   "pick": "Jonathan Taylor Under 18.5 rush attempts (-105)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "IND @ KC",
+   "pick": "Jonathan Taylor Under 79.5 rushing yards (-114)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "IND @ KC",
+   "pick": "Seth McGowan Under 5.5 rushing yards (-113)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "JAX @ DEN",
+   "pick": "Bo Nix Over 221.5 passing yards (-115)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "LV @ LAC",
+   "pick": "Ashton Jeanty Under 16.5 rush attempts (-115)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "LV @ LAC",
+   "pick": "Ashton Jeanty Under 63.5 rushing yards (-113)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "LV @ LAC",
+   "pick": "Keaton Mitchell Under 22.5 rushing yards (-109)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "LV @ LAC",
+   "pick": "Kirk Cousins Under 0.5 rushing yards (-174)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "LV @ LAC",
+   "pick": "Mike Washington Jr. Under 17.5 rushing yards (-115)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "LV @ LAC",
+   "pick": "Mike Washington Jr. Under 4.5 rush attempts (+115)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "LV @ LAC",
+   "pick": "Omarion Hampton Under 61.5 rushing yards (-113)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "MIA @ SF",
+   "pick": "Brock Purdy Over 238.5 passing yards (-114)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "MIA @ SF",
+   "pick": "Christian McCaffrey Under 59.5 rushing yards (-113)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "MIA @ SF",
+   "pick": "De'Von Achane Under 14.5 rush attempts (-117)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "MIA @ SF",
+   "pick": "De'Von Achane Under 56.5 rushing yards (-110)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "MIA @ SF",
+   "pick": "Demarcus Robinson Under 26.5 receiving yards (-113)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "MIA @ SF",
+   "pick": "Kaelon Black Under 38.5 rushing yards (-110)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "MIA @ SF",
+   "pick": "Malik Willis Under 37.5 rushing yards (-111)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "MIA @ SF",
+   "pick": "Malik Willis Under 7.5 rush attempts (-138)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "MIN @ CHI",
+   "pick": "Caleb Williams Over 225.5 passing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "MIN @ CHI",
+   "pick": "D'Andre Swift Under 14.5 rush attempts (-111)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "MIN @ CHI",
+   "pick": "Kyle Monangai Under 8.5 rush attempts (+104)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "MIN @ CHI",
+   "pick": "Rome Odunze Under 39.5 receiving yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "NO @ BAL",
+   "pick": "Alvin Kamara Under 21.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "NO @ BAL",
+   "pick": "Travis Etienne Jr. Under 10.5 rush attempts (-105)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "NO @ BAL",
+   "pick": "Travis Etienne Jr. Under 40.5 rushing yards (-117)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "NO @ BAL",
+   "pick": "Tyler Shough Under 15.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "NYG @ LAR",
+   "pick": "Blake Corum Under 10.5 rush attempts (-104)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "NYG @ LAR",
+   "pick": "Cam Skattebo Under 14.5 rush attempts (-125)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "NYG @ LAR",
+   "pick": "Cam Skattebo Under 52.5 rushing yards (-113)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "NYG @ LAR",
+   "pick": "Darnell Mooney Under 17.5 receiving yards (-111)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "NYG @ LAR",
+   "pick": "Devin Singletary Under 11.5 rushing yards (-113)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "NYG @ LAR",
+   "pick": "Jaxson Dart Under 35.5 rushing yards (-114)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "NYG @ LAR",
+   "pick": "Jaxson Dart Under 6.5 rush attempts (-102)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "NYG @ LAR",
+   "pick": "Kyren Williams Under 13.5 rush attempts (-103)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "NYG @ LAR",
+   "pick": "Malik Nabers Under 61.5 receiving yards (-112)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "PHI @ TEN",
+   "pick": "Cam Ward Under 11.5 rushing yards (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "PHI @ TEN",
+   "pick": "Saquon Barkley Under 78.5 rushing yards (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "PHI @ TEN",
+   "pick": "Tony Pollard Under 11.5 rush attempts (-118)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "PHI @ TEN",
+   "pick": "Tony Pollard Under 39.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "PHI @ TEN",
+   "pick": "Tyjae Spears Under 16.5 rushing yards (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "PHI @ TEN",
+   "pick": "Tyjae Spears Under 6.5 rush attempts (-180)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "PIT @ NE",
+   "pick": "Drake Maye Over 224.5 passing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "PIT @ NE",
+   "pick": "Rhamondre Stevenson Under 12.5 rush attempts (+102)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "PIT @ NE",
+   "pick": "Rhamondre Stevenson Under 48.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "PIT @ NE",
+   "pick": "TreVeyon Henderson Under 35.5 rushing yards (-116)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "PIT @ NE",
+   "pick": "TreVeyon Henderson Under 8.5 rush attempts (-126)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 2,
+   "game": "SEA @ ARI",
+   "pick": "George Holani Under 7.5 rush attempts (-104)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "SEA @ ARI",
+   "pick": "Jadarian Price Under 14.5 rush attempts (-127)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "SEA @ ARI",
+   "pick": "Jeremiyah Love Under 9.5 rush attempts (-111)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "SEA @ ARI",
+   "pick": "Marvin Harrison Jr. Under 35.5 receiving yards (-115)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "SEA @ ARI",
+   "pick": "Tyler Allgeier Under 9.5 rush attempts (-130)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "WSH @ DAL",
+   "pick": "Jacory Croskey-Merritt Under 51.5 rushing yards (-114)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 2,
+   "game": "WSH @ DAL",
+   "pick": "Rachaad White Under 21.5 rushing yards (-113)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "ARI @ SF",
+   "pick": "Christian McCaffrey Under 57.5 rushing yards (-114)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "ARI @ SF",
+   "pick": "Jacoby Brissett Under 7.5 rushing yards (-112)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 3,
+   "game": "ARI @ SF",
+   "pick": "Jeremiyah Love Under 11.5 rush attempts (-125)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "ARI @ SF",
+   "pick": "Jeremiyah Love Under 39.5 rushing yards (-118)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "ARI @ SF",
+   "pick": "Kaelon Black Under 32.5 rushing yards (-113)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 3,
+   "game": "ARI @ SF",
+   "pick": "Tyler Allgeier Under 34.5 rushing yards (-115)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 3,
+   "game": "ATL @ GB",
+   "pick": "Bijan Robinson Under 18.5 rush attempts (-119)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "ATL @ GB",
+   "pick": "Brian Robinson Jr. Under 6.5 rush attempts (-111)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "ATL @ GB",
+   "pick": "Chris Brooks Under 4.5 rush attempts (-152)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 3,
+   "game": "ATL @ GB",
+   "pick": "Jahan Dotson Under 17.5 receiving yards (-113)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 3,
+   "game": "ATL @ GB",
+   "pick": "Kaleb Johnson Under 10.5 rush attempts (-132)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 3,
+   "game": "ATL @ GB",
+   "pick": "MarShawn Lloyd Under 6.5 rush attempts (+105)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 3,
+   "game": "BAL @ DAL",
+   "pick": "Javonte Williams Under 14.5 rush attempts (-110)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "CAR @ CLE",
+   "pick": "AJ Dillon Under 13.5 rushing yards (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "CAR @ CLE",
+   "pick": "Chuba Hubbard Under 70.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "CIN @ PIT",
+   "pick": "Chase Brown Under 63.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 3,
+   "game": "CIN @ PIT",
+   "pick": "Samaje Perine Under 13.5 rushing yards (-110)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 3,
+   "game": "HOU @ IND",
+   "pick": "Jonathan Taylor Under 82.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 3,
+   "game": "KC @ MIA",
+   "pick": "De'Von Achane Under 15.5 rush attempts (-120)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 3,
+   "game": "KC @ MIA",
+   "pick": "De'Von Achane Under 60.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 3,
+   "game": "KC @ MIA",
+   "pick": "Emmett Johnson Under 26.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 3,
+   "game": "KC @ MIA",
+   "pick": "Kenneth Walker III Under 85.5 rushing yards (-117)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 3,
+   "game": "KC @ MIA",
+   "pick": "Malik Willis Under 32.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "KC @ MIA",
+   "pick": "Malik Willis Under 5.5 rush attempts (+117)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "KC @ MIA",
+   "pick": "Ollie Gordon II Under 9.5 rushing yards (-120)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "KC @ MIA",
+   "pick": "Patrick Mahomes Over 236.5 passing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 3,
+   "game": "KC @ MIA",
+   "pick": "Tyquan Thornton Under 18.5 receiving yards (-111)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "LAC @ BUF",
+   "pick": "James Cook Under 17.5 rush attempts (-120)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "LAC @ BUF",
+   "pick": "Justin Herbert Under 19.5 rushing yards (-110)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 3,
+   "game": "LAC @ BUF",
+   "pick": "Justin Herbert Under 3.5 rush attempts (+126)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "LAC @ BUF",
+   "pick": "Keaton Mitchell Under 14.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "LAC @ BUF",
+   "pick": "Omarion Hampton Under 15.5 rush attempts (-125)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 3,
+   "game": "LAC @ BUF",
+   "pick": "Omarion Hampton Under 58.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 3,
+   "game": "LAR @ DEN",
+   "pick": "Jaylen Waddle Under 60.5 receiving yards (-115)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 3,
+   "game": "LV @ NO",
+   "pick": "Alvin Kamara Under 22.5 rushing yards (-112)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "LV @ NO",
+   "pick": "Travis Etienne Jr. Under 39.5 rushing yards (-116)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "MIN @ TB",
+   "pick": "Aaron Jones Under 13.5 rush attempts (-104)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "MIN @ TB",
+   "pick": "Aaron Jones Under 52.5 rushing yards (-116)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "MIN @ TB",
+   "pick": "Bucky Irving Under 14.5 rush attempts (-107)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "NE @ JAX",
+   "pick": "Bhayshul Tuten Under 50.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "NE @ JAX",
+   "pick": "Chris Rodriguez Jr. Under 19.5 rushing yards (-110)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "NE @ JAX",
+   "pick": "Drake Maye Over 222.5 passing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "NE @ JAX",
+   "pick": "Kyle Williams Under 8.5 receiving yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "NE @ JAX",
+   "pick": "Trevor Lawrence Over 230.5 passing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "NYJ @ DET",
+   "pick": "Braelon Allen Under 17.5 rushing yards (-118)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 3,
+   "game": "NYJ @ DET",
+   "pick": "Braelon Allen Under 5.5 rush attempts (-180)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 3,
+   "game": "NYJ @ DET",
+   "pick": "Breece Hall Under 14.5 rush attempts (-104)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 3,
+   "game": "NYJ @ DET",
+   "pick": "Breece Hall Under 60.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 3,
+   "game": "NYJ @ DET",
+   "pick": "Geno Smith Under 11.5 rushing yards (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "NYJ @ DET",
+   "pick": "Jahmyr Gibbs Under 89.5 rushing yards (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "NYJ @ DET",
+   "pick": "Sione Vaki Under 10.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "SEA @ WSH",
+   "pick": "Dyami Brown Under 8.5 receiving yards (-119)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 3,
+   "game": "SEA @ WSH",
+   "pick": "Jacory Croskey-Merritt Under 10.5 rush attempts (-107)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "SEA @ WSH",
+   "pick": "Jacory Croskey-Merritt Under 37.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 3,
+   "game": "SEA @ WSH",
+   "pick": "Marcus Mariota Under 23.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 3,
+   "game": "SEA @ WSH",
+   "pick": "Rachaad White Under 19.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "SEA @ WSH",
+   "pick": "Rachaad White Under 6.5 rush attempts (-180)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "SEA @ WSH",
+   "pick": "Terry McLaurin Under 41.5 receiving yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "TEN @ NYG",
+   "pick": "Cam Skattebo Under 15.5 rush attempts (-103)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "TEN @ NYG",
+   "pick": "Darnell Mooney Under 17.5 receiving yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 3,
+   "game": "TEN @ NYG",
+   "pick": "Malik Nabers Under 54.5 receiving yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 3,
+   "game": "TEN @ NYG",
+   "pick": "Najee Harris Under 5.5 rush attempts (+115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "ARI @ NYG",
+   "pick": "Darnell Mooney Under 20.5 receiving yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "ARI @ NYG",
+   "pick": "Jeremiyah Love Under 65.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "ARI @ NYG",
+   "pick": "Malik Nabers Under 54.5 receiving yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "ARI @ NYG",
+   "pick": "Tyler Allgeier Under 21.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "ATL @ NO",
+   "pick": "Alvin Kamara Under 10.5 rush attempts (-101)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "ATL @ NO",
+   "pick": "Kendre Miller Under 7.5 rush attempts (-122)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "DAL @ HOU",
+   "pick": "David Montgomery Under 43.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "DAL @ HOU",
+   "pick": "Javonte Williams Under 15.5 rush attempts (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "DAL @ HOU",
+   "pick": "Javonte Williams Under 57.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "DAL @ HOU",
+   "pick": "Woody Marks Under 37.5 rushing yards (-110)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "DEN @ SF",
+   "pick": "Brock Purdy Over 236.5 passing yards (-115)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "DEN @ SF",
+   "pick": "J.K. Dobbins Under 13.5 rush attempts (-110)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "DET @ CAR",
+   "pick": "AJ Dillon Under 12.5 rushing yards (-114)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "DET @ CAR",
+   "pick": "Chuba Hubbard Under 65.5 rushing yards (-115)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "GB @ TB",
+   "pick": "Kaleb Johnson Under 31.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "GB @ TB",
+   "pick": "Kaleb Johnson Under 9.5 rush attempts (-124)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "GB @ TB",
+   "pick": "MarShawn Lloyd Under 22.5 rushing yards (-110)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "GB @ TB",
+   "pick": "Tez Johnson Under 8.5 receiving yards (-117)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "IND @ WSH",
+   "pick": "Jacory Croskey-Merritt Under 59.5 rushing yards (-115)",
+   "kickoff": "Sun 9:30 AM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "IND @ WSH",
+   "pick": "Kaytron Allen Under 14.5 rushing yards (-112)",
+   "kickoff": "Sun 9:30 AM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "JAX @ CIN",
+   "pick": "Chase Brown Under 15.5 rush attempts (-120)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "JAX @ CIN",
+   "pick": "Tee Higgins Under 62.5 receiving yards (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "KC @ LV",
+   "pick": "Ashton Jeanty Under 16.5 rush attempts (-125)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "KC @ LV",
+   "pick": "Kirk Cousins Over 221.5 passing yards (-113)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "KC @ LV",
+   "pick": "Mike Washington Jr. Under 4.5 rush attempts (-127)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "LAC @ SEA",
+   "pick": "Justin Herbert Under 20.5 rushing yards (-112)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "LAC @ SEA",
+   "pick": "Justin Herbert Under 4.5 rush attempts (-113)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "LAC @ SEA",
+   "pick": "Keaton Mitchell Under 18.5 rushing yards (-115)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "LAC @ SEA",
+   "pick": "Keaton Mitchell Under 5.5 rush attempts (-105)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "LAC @ SEA",
+   "pick": "Omarion Hampton Under 13.5 rush attempts (-113)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "LAC @ SEA",
+   "pick": "Omarion Hampton Under 45.5 rushing yards (-113)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "LAC @ SEA",
+   "pick": "Tory Horton Under 8.5 receiving yards (-116)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "MIA @ MIN",
+   "pick": "Aaron Jones Under 16.5 rush attempts (-115)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "MIA @ MIN",
+   "pick": "Aaron Jones Under 66.5 rushing yards (-110)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "MIA @ MIN",
+   "pick": "Jaylen Wright Under 27.5 rushing yards (-113)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "MIA @ MIN",
+   "pick": "Jaylen Wright Under 8.5 rush attempts (-116)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "MIA @ MIN",
+   "pick": "Jordan Addison Under 62.5 receiving yards (-113)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "MIA @ MIN",
+   "pick": "Malik Washington Under 4.5 rushing yards (-110)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "MIA @ MIN",
+   "pick": "Malik Willis Under 30.5 rushing yards (-113)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "MIA @ MIN",
+   "pick": "Malik Willis Under 6.5 rush attempts (-123)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "MIA @ MIN",
+   "pick": "Ollie Gordon II Under 24.5 rushing yards (-117)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "MIA @ MIN",
+   "pick": "Ollie Gordon II Under 7.5 rush attempts (-128)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "MIA @ MIN",
+   "pick": "Ryan Miller Under 4.5 receiving yards (-125)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "NE @ BUF",
+   "pick": "Drake Maye Under 27.5 rushing yards (-111)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "NE @ BUF",
+   "pick": "Drake Maye Under 5.5 rush attempts (-125)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "NE @ BUF",
+   "pick": "James Cook Under 86.5 rushing yards (-110)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "NE @ BUF",
+   "pick": "Kyle Williams Under 12.5 receiving yards (-117)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "NE @ BUF",
+   "pick": "Rhamondre Stevenson Under 32.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "NE @ BUF",
+   "pick": "Rhamondre Stevenson Under 8.5 rush attempts (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "NE @ BUF",
+   "pick": "TreVeyon Henderson Under 40.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "NE @ BUF",
+   "pick": "TreVeyon Henderson Under 9.5 rush attempts (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "NE @ BUF",
+   "pick": "Ty Johnson Under 4.5 rushing yards (-111)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "NYJ @ CHI",
+   "pick": "D'Andre Swift Under 64.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "NYJ @ CHI",
+   "pick": "Kyle Monangai Under 39.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "PIT @ CLE",
+   "pick": "Quinshon Judkins Under 56.5 rushing yards (-115)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "PIT @ CLE",
+   "pick": "Raheim Sanders Under 5.5 rushing yards (-114)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "TEN @ BAL",
+   "pick": "Cam Ward Under 10.5 rushing yards (-117)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "TEN @ BAL",
+   "pick": "Derrick Henry Under 20.5 rush attempts (+100)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "TEN @ BAL",
+   "pick": "Justice Hill Under 4.5 rush attempts (-117)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 4,
+   "game": "TEN @ BAL",
+   "pick": "Tony Pollard Under 12.5 rush attempts (-119)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "TEN @ BAL",
+   "pick": "Tony Pollard Under 47.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 4,
+   "game": "TEN @ BAL",
+   "pick": "Tyjae Spears Under 14.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "BAL @ ATL",
+   "pick": "Bijan Robinson Under 18.5 rush attempts (-113)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "BAL @ ATL",
+   "pick": "Brian Robinson Jr. Under 8.5 rush attempts (-115)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "BAL @ ATL",
+   "pick": "Derrick Henry Under 19.5 rush attempts (-120)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 5,
+   "game": "BUF @ LAR",
+   "pick": "Blake Corum Under 32.5 rushing yards (-114)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "BUF @ LAR",
+   "pick": "Davante Adams Under 62.5 receiving yards (-114)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "BUF @ LAR",
+   "pick": "James Cook Under 16.5 rush attempts (-109)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 5,
+   "game": "BUF @ LAR",
+   "pick": "Kyren Williams Under 70.5 rushing yards (-114)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "CHI @ GB",
+   "pick": "Rome Odunze Under 39.5 receiving yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 5,
+   "game": "CIN @ MIA",
+   "pick": "Chase Brown Under 63.5 rushing yards (-110)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "CIN @ MIA",
+   "pick": "Jaylen Wright Under 22.5 rushing yards (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "CIN @ MIA",
+   "pick": "Malik Willis Under 32.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 5,
+   "game": "CIN @ MIA",
+   "pick": "Malik Willis Under 5.5 rush attempts (+102)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 5,
+   "game": "CIN @ MIA",
+   "pick": "Ollie Gordon II Under 11.5 rush attempts (-125)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 5,
+   "game": "CIN @ MIA",
+   "pick": "Ollie Gordon II Under 42.5 rushing yards (-111)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 5,
+   "game": "CIN @ MIA",
+   "pick": "Samaje Perine Under 15.5 rushing yards (-118)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 5,
+   "game": "CIN @ MIA",
+   "pick": "Tee Higgins Under 50.5 receiving yards (-117)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "CLE @ NYJ",
+   "pick": "Quinshon Judkins Under 59.5 rushing yards (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "DEN @ LAC",
+   "pick": "Jaylen Waddle Under 55.5 receiving yards (-114)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "DEN @ LAC",
+   "pick": "Justin Herbert Over 199.5 passing yards (-114)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 5,
+   "game": "DEN @ LAC",
+   "pick": "Troy Franklin Under 19.5 receiving yards (-114)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "DET @ ARI",
+   "pick": "Jeremiyah Love Under 45.5 rushing yards (-114)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "DET @ ARI",
+   "pick": "Tyler Allgeier Under 27.5 rushing yards (-115)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "HOU @ TEN",
+   "pick": "Cam Ward Under 10.5 rushing yards (-111)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "HOU @ TEN",
+   "pick": "David Montgomery Under 13.5 rush attempts (-121)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "HOU @ TEN",
+   "pick": "Kayshon Boutte Under 24.5 receiving yards (-110)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 5,
+   "game": "HOU @ TEN",
+   "pick": "Tony Pollard Under 14.5 rush attempts (-135)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "HOU @ TEN",
+   "pick": "Tony Pollard Under 50.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 5,
+   "game": "HOU @ TEN",
+   "pick": "Tyjae Spears Under 14.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "HOU @ TEN",
+   "pick": "Woody Marks Under 9.5 rush attempts (-134)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 5,
+   "game": "IND @ PIT",
+   "pick": "Jaylen Warren Under 73.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 5,
+   "game": "IND @ PIT",
+   "pick": "Jonathan Taylor Under 84.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "LV @ NE",
+   "pick": "Ashton Jeanty Under 45.5 rushing yards (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "LV @ NE",
+   "pick": "Kirk Cousins Over 231.5 passing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "LV @ NE",
+   "pick": "Mike Washington Jr. Under 31.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "MIN @ NO",
+   "pick": "Chris Olave Under 80.5 receiving yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "NYG @ WSH",
+   "pick": "Jacory Croskey-Merritt Under 46.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 5,
+   "game": "NYG @ WSH",
+   "pick": "Jayden Daniels Over 190.5 passing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "NYG @ WSH",
+   "pick": "Rachaad White Under 20.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "PHI @ JAX",
+   "pick": "Dameon Pierce Under 23.5 rushing yards (-115)",
+   "kickoff": "Sun 9:30 AM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "PHI @ JAX",
+   "pick": "Jalen Hurts Under 26.5 rushing yards (-110)",
+   "kickoff": "Sun 9:30 AM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "PHI @ JAX",
+   "pick": "Jalen Hurts Under 6.5 rush attempts (-133)",
+   "kickoff": "Sun 9:30 AM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "PHI @ JAX",
+   "pick": "Will Shipley Under 10.5 rush attempts (-126)",
+   "kickoff": "Sun 9:30 AM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "PHI @ JAX",
+   "pick": "Will Shipley Under 33.5 rushing yards (-112)",
+   "kickoff": "Sun 9:30 AM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "SF @ SEA",
+   "pick": "Christian McCaffrey Under 14.5 rush attempts (-129)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "SF @ SEA",
+   "pick": "Emanuel Wilson Under 16.5 rush attempts (-118)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 5,
+   "game": "SF @ SEA",
+   "pick": "Mike Evans Under 51.5 receiving yards (-115)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 5,
+   "game": "TB @ DAL",
+   "pick": "Bucky Irving Under 13.5 rush attempts (-114)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 5,
+   "game": "TB @ DAL",
+   "pick": "Bucky Irving Under 52.5 rushing yards (-114)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 5,
+   "game": "TB @ DAL",
+   "pick": "Jalon Daniels Under 44.5 rushing yards (-115)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "TB @ DAL",
+   "pick": "Jalon Daniels Under 7.5 rush attempts (-120)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "TB @ DAL",
+   "pick": "Javonte Williams Under 16.5 rush attempts (-120)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "TB @ DAL",
+   "pick": "Javonte Williams Under 66.5 rushing yards (-113)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 5,
+   "game": "TB @ DAL",
+   "pick": "Kenny Gainwell Under 11.5 rushing yards (-113)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 5,
+   "game": "TB @ DAL",
+   "pick": "Sean Tucker Under 9.5 rushing yards (-116)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 6,
+   "game": "ARI @ LAR",
+   "pick": "Davante Adams Under 57.5 receiving yards (-113)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "ARI @ LAR",
+   "pick": "Jacoby Brissett Under 10.5 rushing yards (-114)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "ARI @ LAR",
+   "pick": "Jalen Brooks Under 22.5 receiving yards (-114)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 6,
+   "game": "ARI @ LAR",
+   "pick": "Tyler Allgeier Under 13.5 rush attempts (-139)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 6,
+   "game": "ARI @ LAR",
+   "pick": "Tyler Allgeier Under 47.5 rushing yards (-114)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "BUF @ LV",
+   "pick": "Ashton Jeanty Under 14.5 rush attempts (-110)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "BUF @ LV",
+   "pick": "Ashton Jeanty Under 55.5 rushing yards (-114)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "BUF @ LV",
+   "pick": "Kirk Cousins Over 248.5 passing yards (-116)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "BUF @ LV",
+   "pick": "Mike Washington Jr. Under 14.5 rushing yards (-114)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 6,
+   "game": "CHI @ ATL",
+   "pick": "Bijan Robinson Under 90.5 rushing yards (-119)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "CHI @ ATL",
+   "pick": "Brian Robinson Jr. Under 31.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "CHI @ ATL",
+   "pick": "Michael Penix Jr. Over 236.5 passing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 6,
+   "game": "DAL @ GB",
+   "pick": "Kaleb Johnson Under 10.5 rushing yards (-113)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "DAL @ GB",
+   "pick": "MarShawn Lloyd Under 42.5 rushing yards (-114)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "DAL @ GB",
+   "pick": "Pierre Strong Jr. Under 17.5 rushing yards (-114)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 6,
+   "game": "HOU @ JAX",
+   "pick": "Bhayshul Tuten Under 16.5 rush attempts (-125)",
+   "kickoff": "Sun 9:30 AM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "HOU @ JAX",
+   "pick": "Bhayshul Tuten Under 62.5 rushing yards (-115)",
+   "kickoff": "Sun 9:30 AM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "HOU @ JAX",
+   "pick": "Chris Rodriguez Jr. Under 14.5 rushing yards (-118)",
+   "kickoff": "Sun 9:30 AM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 6,
+   "game": "HOU @ JAX",
+   "pick": "Chris Rodriguez Jr. Under 4.5 rush attempts (-130)",
+   "kickoff": "Sun 9:30 AM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 6,
+   "game": "HOU @ JAX",
+   "pick": "Kayshon Boutte Under 22.5 receiving yards (-111)",
+   "kickoff": "Sun 9:30 AM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "HOU @ JAX",
+   "pick": "Marvin Harrison Jr. Under 20.5 receiving yards (-118)",
+   "kickoff": "Sun 9:30 AM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 6,
+   "game": "HOU @ JAX",
+   "pick": "Woody Marks Under 14.5 rush attempts (-114)",
+   "kickoff": "Sun 9:30 AM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 6,
+   "game": "LAC @ KC",
+   "pick": "Justin Herbert Over 196.5 passing yards (-114)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "LAC @ KC",
+   "pick": "Justin Herbert Under 24.5 rushing yards (-115)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 6,
+   "game": "LAC @ KC",
+   "pick": "Justin Herbert Under 3.5 rush attempts (+115)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 6,
+   "game": "LAC @ KC",
+   "pick": "Keaton Mitchell Under 18.5 rushing yards (-115)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "LAC @ KC",
+   "pick": "Keaton Mitchell Under 5.5 rush attempts (-111)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "LAC @ KC",
+   "pick": "Kimani Vidal Under 16.5 rushing yards (-114)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 6,
+   "game": "LAC @ KC",
+   "pick": "Omarion Hampton Under 34.5 rushing yards (-114)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "LAC @ KC",
+   "pick": "Omarion Hampton Under 9.5 rush attempts (-107)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "NYJ @ NE",
+   "pick": "Braelon Allen Under 17.5 rush attempts (-137)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "NYJ @ NE",
+   "pick": "Braelon Allen Under 64.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 6,
+   "game": "NYJ @ NE",
+   "pick": "Drake Maye Over 235.5 passing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 6,
+   "game": "NYJ @ NE",
+   "pick": "Geno Smith Under 7.5 rushing yards (-109)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "NYJ @ NE",
+   "pick": "Isaiah Davis Under 5.5 rushing yards (-107)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 6,
+   "game": "NYJ @ NE",
+   "pick": "Rhamondre Stevenson Under 54.5 rushing yards (-111)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "NYJ @ NE",
+   "pick": "TreVeyon Henderson Under 30.5 rushing yards (-111)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 6,
+   "game": "PIT @ TB",
+   "pick": "Bucky Irving Under 64.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "PIT @ TB",
+   "pick": "Jaylen Warren Under 14.5 rush attempts (-120)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "PIT @ TB",
+   "pick": "Jaylen Warren Under 60.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "PIT @ TB",
+   "pick": "Rico Dowdle Under 17.5 rushing yards (-120)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 6,
+   "game": "PIT @ TB",
+   "pick": "Rico Dowdle Under 6.5 rush attempts (-132)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 6,
+   "game": "SEA @ DEN",
+   "pick": "J.K. Dobbins Under 13.5 rush attempts (-120)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 6,
+   "game": "SEA @ DEN",
+   "pick": "Jaylen Waddle Under 45.5 receiving yards (-113)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "SEA @ DEN",
+   "pick": "RJ Harvey Under 4.5 rush attempts (+100)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 6,
+   "game": "SEA @ DEN",
+   "pick": "Sam Darnold Over 224.5 passing yards (-113)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "SEA @ DEN",
+   "pick": "Troy Franklin Under 17.5 receiving yards (-113)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "TEN @ IND",
+   "pick": "Cam Ward Under 10.5 rushing yards (-110)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "TEN @ IND",
+   "pick": "Jonathan Taylor Under 19.5 rush attempts (+100)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 6,
+   "game": "TEN @ IND",
+   "pick": "Laquon Treadwell Under 29.5 receiving yards (-111)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "TEN @ IND",
+   "pick": "Tony Pollard Under 14.5 rush attempts (-110)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 6,
+   "game": "TEN @ IND",
+   "pick": "Tony Pollard Under 57.5 rushing yards (-111)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 6,
+   "game": "TEN @ IND",
+   "pick": "Tyjae Spears Under 12.5 rushing yards (-111)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "WSH @ SF",
+   "pick": "Austin Ekeler Under 19.5 rushing yards (-114)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "WSH @ SF",
+   "pick": "Brock Purdy Over 250.5 passing yards (-114)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "WSH @ SF",
+   "pick": "Jayden Daniels Under 38.5 rushing yards (-113)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "WSH @ SF",
+   "pick": "Jayden Daniels Under 7.5 rush attempts (-131)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "WSH @ SF",
+   "pick": "Rachaad White Under 12.5 rush attempts (-129)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 6,
+   "game": "WSH @ SF",
+   "pick": "Rachaad White Under 44.5 rushing yards (-111)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 7,
+   "game": "CIN @ BAL",
+   "pick": "Chase Brown Under 11.5 rush attempts (-133)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 7,
+   "game": "CIN @ BAL",
+   "pick": "Samaje Perine Under 7.5 rush attempts (+103)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 7,
+   "game": "CLE @ TEN",
+   "pick": "Denzel Boston Under 49.5 receiving yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 7,
+   "game": "DEN @ ARI",
+   "pick": "Troy Franklin Under 15.5 receiving yards (-115)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 7,
+   "game": "GB @ DET",
+   "pick": "Josh Jacobs Under 47.5 rushing yards (-113)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 7,
+   "game": "GB @ DET",
+   "pick": "MarShawn Lloyd Under 10.5 rushing yards (-112)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 7,
+   "game": "IND @ MIN",
+   "pick": "Aaron Jones Under 39.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 7,
+   "game": "IND @ MIN",
+   "pick": "Daniel Jones Under 6.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 7,
+   "game": "IND @ MIN",
+   "pick": "Jonathan Taylor Under 17.5 rush attempts (-125)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 7,
+   "game": "IND @ MIN",
+   "pick": "Jonathan Taylor Under 69.5 rushing yards (-111)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 7,
+   "game": "IND @ MIN",
+   "pick": "Jordan Mason Under 47.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 7,
+   "game": "IND @ MIN",
+   "pick": "Laquon Treadwell Under 19.5 receiving yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 7,
+   "game": "IND @ MIN",
+   "pick": "Seth McGowan Under 13.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 7,
+   "game": "KC @ SEA",
+   "pick": "Emanuel Wilson Under 14.5 rush attempts (-109)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 7,
+   "game": "KC @ SEA",
+   "pick": "Kenneth Walker III Under 18.5 rush attempts (-105)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 7,
+   "game": "KC @ SEA",
+   "pick": "Tory Horton Under 11.5 receiving yards (-118)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 7,
+   "game": "MIA @ NYJ",
+   "pick": "Adonai Mitchell Under 26.5 receiving yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 7,
+   "game": "MIA @ NYJ",
+   "pick": "Braelon Allen Under 76.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 7,
+   "game": "MIA @ NYJ",
+   "pick": "Jaylen Wright Under 15.5 rushing yards (-109)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 7,
+   "game": "MIA @ NYJ",
+   "pick": "Ollie Gordon II Under 55.5 rushing yards (+105)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 7,
+   "game": "NE @ CHI",
+   "pick": "Corey Kiner Under 14.5 rushing yards (-113)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 7,
+   "game": "NE @ CHI",
+   "pick": "D'Andre Swift Under 14.5 rush attempts (-115)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 7,
+   "game": "NE @ CHI",
+   "pick": "D'Andre Swift Under 60.5 rushing yards (-115)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 7,
+   "game": "NE @ CHI",
+   "pick": "Drake Maye Over 247.5 passing yards (-115)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 7,
+   "game": "NE @ CHI",
+   "pick": "Rhamondre Stevenson Under 42.5 rushing yards (-113)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 7,
+   "game": "NE @ CHI",
+   "pick": "Roschon Johnson Under 27.5 rushing yards (-114)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 7,
+   "game": "NE @ CHI",
+   "pick": "Roschon Johnson Under 6.5 rush attempts (+113)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 7,
+   "game": "NE @ CHI",
+   "pick": "TreVeyon Henderson Under 24.5 rushing yards (-114)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 7,
+   "game": "NYG @ HOU",
+   "pick": "C.J. Stroud Over 256.5 passing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 7,
+   "game": "NYG @ HOU",
+   "pick": "Cam Skattebo Under 35.5 rushing yards (-111)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 7,
+   "game": "NYG @ HOU",
+   "pick": "J.J. McCarthy Under 23.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 7,
+   "game": "NYG @ HOU",
+   "pick": "J.J. McCarthy Under 5.5 rush attempts (-143)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 7,
+   "game": "NYG @ HOU",
+   "pick": "Tyrone Tracy Jr. Under 22.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 7,
+   "game": "NYG @ HOU",
+   "pick": "Woody Marks Under 66.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 7,
+   "game": "PIT @ NO",
+   "pick": "Alvin Kamara Under 17.5 rushing yards (-118)",
+   "kickoff": "Sun 9:30 AM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 7,
+   "game": "PIT @ NO",
+   "pick": "Kendre Miller Under 37.5 rushing yards (-115)",
+   "kickoff": "Sun 9:30 AM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 7,
+   "game": "SF @ ATL",
+   "pick": "Bijan Robinson Under 19.5 rush attempts (-120)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 7,
+   "game": "SF @ ATL",
+   "pick": "Christian McCaffrey Under 14.5 rush attempts (-110)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 7,
+   "game": "TB @ CAR",
+   "pick": "Chuba Hubbard Under 17.5 rush attempts (-104)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 7,
+   "game": "TB @ CAR",
+   "pick": "Chuba Hubbard Under 65.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "ARI @ DAL",
+   "pick": "Bam Knight Under 17.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "ARI @ DAL",
+   "pick": "Jacoby Brissett Under 9.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "ARI @ DAL",
+   "pick": "Jeremiyah Love Under 11.5 rush attempts (-130)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "ARI @ DAL",
+   "pick": "Jeremiyah Love Under 46.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "ARI @ DAL",
+   "pick": "Tyler Allgeier Under 13.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 8,
+   "game": "ATL @ TB",
+   "pick": "Bijan Robinson Under 19.5 rush attempts (-128)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "ATL @ TB",
+   "pick": "Bijan Robinson Under 80.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "ATL @ TB",
+   "pick": "Khalil Herbert Under 8.5 rushing yards (-110)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 8,
+   "game": "BAL @ BUF",
+   "pick": "Derrick Henry Under 18.5 rush attempts (-120)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "BAL @ BUF",
+   "pick": "Derrick Henry Under 77.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "BAL @ BUF",
+   "pick": "James Cook Under 18.5 rush attempts (-125)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 8,
+   "game": "BAL @ BUF",
+   "pick": "Justice Hill Under 9.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 8,
+   "game": "BAL @ BUF",
+   "pick": "Rashod Bateman Under 25.5 receiving yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "CHI @ SEA",
+   "pick": "D'Andre Swift Under 16.5 rush attempts (-128)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 8,
+   "game": "CHI @ SEA",
+   "pick": "Jadarian Price Under 30.5 rushing yards (-115)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "CHI @ SEA",
+   "pick": "Rome Odunze Under 39.5 receiving yards (-112)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 8,
+   "game": "CHI @ SEA",
+   "pick": "Sam Darnold Over 240.5 passing yards (-112)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 8,
+   "game": "CHI @ SEA",
+   "pick": "Zach Charbonnet Under 26.5 rushing yards (-113)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "CLE @ PIT",
+   "pick": "Dylan Sampson Under 11.5 rushing yards (-111)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "CLE @ PIT",
+   "pick": "Quinshon Judkins Under 13.5 rush attempts (-106)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "CLE @ PIT",
+   "pick": "Quinshon Judkins Under 46.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "IND @ JAX",
+   "pick": "Bhayshul Tuten Under 66.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 8,
+   "game": "IND @ JAX",
+   "pick": "Chris Rodriguez Jr. Under 31.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 8,
+   "game": "IND @ JAX",
+   "pick": "Daniel Jones Under 7.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "IND @ JAX",
+   "pick": "Jonathan Taylor Under 13.5 rush attempts (+100)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "IND @ JAX",
+   "pick": "Jonathan Taylor Under 48.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "IND @ JAX",
+   "pick": "Seth McGowan Under 24.5 rushing yards (-117)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 8,
+   "game": "KC @ DEN",
+   "pick": "J.K. Dobbins Under 8.5 rush attempts (+109)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "KC @ DEN",
+   "pick": "Jonah Coleman Under 11.5 rush attempts (-117)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "KC @ DEN",
+   "pick": "Patrick Mahomes Over 220.5 passing yards (-113)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "KC @ DEN",
+   "pick": "Troy Franklin Under 13.5 receiving yards (-117)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "LAC @ LAR",
+   "pick": "Justin Herbert Under 24.5 rushing yards (-115)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "LAC @ LAR",
+   "pick": "Justin Herbert Under 4.5 rush attempts (-118)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "LAC @ LAR",
+   "pick": "Keaton Mitchell Under 15.5 rushing yards (-114)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "LAC @ LAR",
+   "pick": "Kimani Vidal Under 22.5 rushing yards (-113)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 8,
+   "game": "LAC @ LAR",
+   "pick": "Konata Mumpfield Under 17.5 receiving yards (-112)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "LAC @ LAR",
+   "pick": "Omarion Hampton Under 33.5 rushing yards (-115)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "LAC @ LAR",
+   "pick": "Omarion Hampton Under 9.5 rush attempts (-107)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "LV @ NYJ",
+   "pick": "Ashton Jeanty Under 49.5 rushing yards (-111)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "LV @ NYJ",
+   "pick": "Mike Washington Jr. Under 31.5 rushing yards (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 8,
+   "game": "MIN @ DET",
+   "pick": "Aaron Jones Under 27.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "MIN @ DET",
+   "pick": "Jared Goff Over 257.5 passing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 8,
+   "game": "MIN @ DET",
+   "pick": "Jordan Mason Under 49.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "NE @ MIA",
+   "pick": "Corey Kiner Under 34.5 rushing yards (-113)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 8,
+   "game": "NE @ MIA",
+   "pick": "Jaylen Wright Under 14.5 rushing yards (-117)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "NE @ MIA",
+   "pick": "Jaylen Wright Under 4.5 rush attempts (-110)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "NE @ MIA",
+   "pick": "Kyle Williams Under 23.5 receiving yards (-115)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 8,
+   "game": "NE @ MIA",
+   "pick": "Malik Washington Under 5.5 rushing yards (-120)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "NE @ MIA",
+   "pick": "Malik Willis Over 173.5 passing yards (-115)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "NE @ MIA",
+   "pick": "Malik Willis Under 33.5 rushing yards (-113)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "NE @ MIA",
+   "pick": "Malik Willis Under 6.5 rush attempts (-110)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 8,
+   "game": "NE @ MIA",
+   "pick": "Ollie Gordon II Under 15.5 rush attempts (-107)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 8,
+   "game": "NE @ MIA",
+   "pick": "Ollie Gordon II Under 58.5 rushing yards (-103)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 8,
+   "game": "NE @ MIA",
+   "pick": "Rhamondre Stevenson Under 56.5 rushing yards (-112)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 8,
+   "game": "TEN @ CIN",
+   "pick": "Cam Ward Under 9.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 8,
+   "game": "TEN @ CIN",
+   "pick": "Tee Higgins Under 70.5 receiving yards (-111)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 8,
+   "game": "TEN @ CIN",
+   "pick": "Tony Pollard Under 15.5 rush attempts (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 8,
+   "game": "TEN @ CIN",
+   "pick": "Tony Pollard Under 65.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 9,
+   "game": "ARI @ SEA",
+   "pick": "Gardner Minshew II Under 5.5 rushing yards (-111)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "ARI @ SEA",
+   "pick": "Tyler Allgeier Under 15.5 rush attempts (-125)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 9,
+   "game": "ARI @ SEA",
+   "pick": "Tyler Allgeier Under 49.5 rushing yards (-113)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "BUF @ MIN",
+   "pick": "Aaron Jones Under 29.5 rushing yards (-113)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "BUF @ MIN",
+   "pick": "Aaron Jones Under 8.5 rush attempts (-120)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "BUF @ MIN",
+   "pick": "DJ Moore Under 48.5 receiving yards (-113)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "BUF @ MIN",
+   "pick": "Jordan Addison Under 40.5 receiving yards (-114)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "BUF @ MIN",
+   "pick": "Jordan Mason Under 11.5 rush attempts (-114)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "BUF @ MIN",
+   "pick": "Jordan Mason Under 47.5 rushing yards (-115)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "DAL @ IND",
+   "pick": "Javonte Williams Under 72.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 9,
+   "game": "DAL @ IND",
+   "pick": "Tyler Goodson Under 20.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 9,
+   "game": "DET @ MIA",
+   "pick": "Jahmyr Gibbs Under 98.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "DET @ MIA",
+   "pick": "Malik Willis Under 29.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "DET @ MIA",
+   "pick": "Malik Willis Under 5.5 rush attempts (-105)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "DET @ MIA",
+   "pick": "Ollie Gordon II Under 16.5 rush attempts (+104)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "DET @ MIA",
+   "pick": "Ollie Gordon II Under 69.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "DET @ MIA",
+   "pick": "Sione Vaki Under 16.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "GB @ NE",
+   "pick": "Josh Jacobs Under 15.5 rush attempts (-120)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "GB @ NE",
+   "pick": "Josh Jacobs Under 49.5 rushing yards (-112)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "GB @ NE",
+   "pick": "Kyle Williams Under 17.5 receiving yards (-117)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "GB @ NE",
+   "pick": "Mack Hollins Under 34.5 receiving yards (-111)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 9,
+   "game": "HOU @ LAC",
+   "pick": "Kayshon Boutte Under 13.5 receiving yards (-114)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 9,
+   "game": "HOU @ LAC",
+   "pick": "Keaton Mitchell Under 11.5 rushing yards (-110)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 9,
+   "game": "HOU @ LAC",
+   "pick": "Kimani Vidal Under 18.5 rushing yards (-112)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 9,
+   "game": "HOU @ LAC",
+   "pick": "Kimani Vidal Under 5.5 rush attempts (-110)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 9,
+   "game": "HOU @ LAC",
+   "pick": "Marvin Harrison Jr. Under 22.5 receiving yards (-113)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "HOU @ LAC",
+   "pick": "Nico Collins Under 69.5 receiving yards (-115)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "HOU @ LAC",
+   "pick": "Omarion Hampton Under 10.5 rush attempts (+100)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 9,
+   "game": "HOU @ LAC",
+   "pick": "Omarion Hampton Under 35.5 rushing yards (-113)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 9,
+   "game": "JAX @ BAL",
+   "pick": "Bhayshul Tuten Under 14.5 rush attempts (-130)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "JAX @ BAL",
+   "pick": "Chris Rodriguez Jr. Under 8.5 rush attempts (-138)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 9,
+   "game": "JAX @ BAL",
+   "pick": "Derrick Henry Under 17.5 rush attempts (-106)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "JAX @ BAL",
+   "pick": "Derrick Henry Under 70.5 rushing yards (-114)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "JAX @ BAL",
+   "pick": "Joe Fagnano Under 2.5 rushing yards (-113)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 9,
+   "game": "JAX @ BAL",
+   "pick": "Justice Hill Under 13.5 rushing yards (-113)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 9,
+   "game": "JAX @ BAL",
+   "pick": "Rashod Bateman Under 14.5 receiving yards (-115)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "LAR @ WSH",
+   "pick": "Matthew Stafford Over 247.5 passing yards (-111)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 9,
+   "game": "LV @ SF",
+   "pick": "Ashton Jeanty Under 27.5 rushing yards (-112)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "LV @ SF",
+   "pick": "Ashton Jeanty Under 8.5 rush attempts (-104)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "LV @ SF",
+   "pick": "Kirk Cousins Under 1.5 rushing yards (-120)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "LV @ SF",
+   "pick": "Mike Washington Jr. Under 32.5 rushing yards (-114)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "LV @ SF",
+   "pick": "Mike Washington Jr. Under 9.5 rush attempts (-115)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "NYG @ PHI",
+   "pick": "Elijah Mitchell Under 24.5 rushing yards (-109)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "NYG @ PHI",
+   "pick": "Saquon Barkley Under 54.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "NYJ @ KC",
+   "pick": "Adonai Mitchell Under 50.5 receiving yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "NYJ @ KC",
+   "pick": "Braelon Allen Under 34.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "NYJ @ KC",
+   "pick": "Braelon Allen Under 9.5 rush attempts (-105)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "NYJ @ KC",
+   "pick": "Breece Hall Under 10.5 rush attempts (-120)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 9,
+   "game": "NYJ @ KC",
+   "pick": "Breece Hall Under 38.5 rushing yards (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 9,
+   "game": "NYJ @ KC",
+   "pick": "Emmett Johnson Under 9.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 9,
+   "game": "NYJ @ KC",
+   "pick": "Geno Smith Under 6.5 rushing yards (-116)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 9,
+   "game": "NYJ @ KC",
+   "pick": "Kenneth Walker III Under 90.5 rushing yards (-106)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 9,
+   "game": "TB @ CHI",
+   "pick": "Baker Mayfield Under 16.5 rushing yards (-118)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "TB @ CHI",
+   "pick": "Bucky Irving Under 15.5 rush attempts (-110)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 9,
+   "game": "TB @ CHI",
+   "pick": "Bucky Irving Under 63.5 rushing yards (-113)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 9,
+   "game": "TB @ CHI",
+   "pick": "Caleb Williams Over 244.5 passing yards (-113)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "TB @ CHI",
+   "pick": "D'Andre Swift Under 16.5 rush attempts (-131)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "TB @ CHI",
+   "pick": "Kenny Gainwell Under 21.5 rushing yards (-112)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "TB @ CHI",
+   "pick": "Kenny Gainwell Under 6.5 rush attempts (-135)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 9,
+   "game": "TB @ CHI",
+   "pick": "Roschon Johnson Under 5.5 rush attempts (-134)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "BUF @ NYJ",
+   "pick": "Adonai Mitchell Under 35.5 receiving yards (-110)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 10,
+   "game": "BUF @ NYJ",
+   "pick": "Braelon Allen Under 31.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 10,
+   "game": "BUF @ NYJ",
+   "pick": "Breece Hall Under 13.5 rush attempts (-130)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "BUF @ NYJ",
+   "pick": "Breece Hall Under 52.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "BUF @ NYJ",
+   "pick": "Geno Smith Under 5.5 rushing yards (-111)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "BUF @ NYJ",
+   "pick": "James Cook Under 91.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 10,
+   "game": "HOU @ CLE",
+   "pick": "Dylan Sampson Under 18.5 rushing yards (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "HOU @ CLE",
+   "pick": "Quinshon Judkins Under 43.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "JAX @ TEN",
+   "pick": "Brian Thomas Jr Under 9.5 receiving yards (-110)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 10,
+   "game": "JAX @ TEN",
+   "pick": "Cam Ward Under 10.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 10,
+   "game": "JAX @ TEN",
+   "pick": "Tony Pollard Under 15.5 rush attempts (-125)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "JAX @ TEN",
+   "pick": "Tony Pollard Under 55.5 rushing yards (-109)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "JAX @ TEN",
+   "pick": "Tyjae Spears Under 10.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 10,
+   "game": "KC @ ATL",
+   "pick": "Bijan Robinson Under 19.5 rush attempts (-109)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "KC @ ATL",
+   "pick": "Bijan Robinson Under 85.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "KC @ ATL",
+   "pick": "Jahan Dotson Under 28.5 receiving yards (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 10,
+   "game": "KC @ ATL",
+   "pick": "Khalil Herbert Under 8.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "LAC @ BAL",
+   "pick": "Justin Herbert Over 198.5 passing yards (-117)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 10,
+   "game": "LAC @ BAL",
+   "pick": "Keaton Mitchell Under 3.5 rush attempts (+105)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "LAC @ BAL",
+   "pick": "Kimani Vidal Under 6.5 rush attempts (-130)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "LAC @ BAL",
+   "pick": "Omarion Hampton Under 10.5 rush attempts (+106)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 10,
+   "game": "LAR @ ARI",
+   "pick": "Bam Knight Under 33.5 rushing yards (-116)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "LAR @ ARI",
+   "pick": "Bam Knight Under 8.5 rush attempts (+105)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "LAR @ ARI",
+   "pick": "Carson Beck Under 10.5 rushing yards (-112)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "LAR @ ARI",
+   "pick": "Carson Beck Under 2.5 rush attempts (+130)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "LAR @ ARI",
+   "pick": "Konata Mumpfield Under 27.5 receiving yards (-113)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 10,
+   "game": "LAR @ ARI",
+   "pick": "Tutu Atwell Under 29.5 receiving yards (-112)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 10,
+   "game": "LAR @ ARI",
+   "pick": "Tyler Allgeier Under 10.5 rush attempts (-118)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "LAR @ ARI",
+   "pick": "Tyler Allgeier Under 35.5 rushing yards (-116)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "MIA @ IND",
+   "pick": "Ashton Dulin Under 14.5 receiving yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 10,
+   "game": "MIA @ IND",
+   "pick": "Deion Burks Under 17.5 receiving yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "MIA @ IND",
+   "pick": "Jaylen Wright Under 12.5 rushing yards (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "MIA @ IND",
+   "pick": "Jonathan Taylor Under 70.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 10,
+   "game": "MIA @ IND",
+   "pick": "Ollie Gordon II Under 74.5 rushing yards (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 10,
+   "game": "MIA @ IND",
+   "pick": "Seth McGowan Under 25.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 10,
+   "game": "MIN @ GB",
+   "pick": "Christian Watson Under 74.5 receiving yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "MIN @ GB",
+   "pick": "Matthew Golden Under 69.5 receiving yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 10,
+   "game": "NE @ DET",
+   "pick": "Corey Kiner Under 31.5 rushing yards (-114)",
+   "kickoff": "Sun 9:30 AM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "NE @ DET",
+   "pick": "Jahmyr Gibbs Under 20.5 rush attempts (-128)",
+   "kickoff": "Sun 9:30 AM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 10,
+   "game": "NE @ DET",
+   "pick": "Jared Goff Over 270.5 passing yards (-115)",
+   "kickoff": "Sun 9:30 AM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "NE @ DET",
+   "pick": "Rhamondre Stevenson Under 39.5 rushing yards (-110)",
+   "kickoff": "Sun 9:30 AM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "PIT @ CIN",
+   "pick": "Chase Brown Under 11.5 rush attempts (+103)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "PIT @ CIN",
+   "pick": "Chase Brown Under 45.5 rushing yards (-115)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "PIT @ CIN",
+   "pick": "Samaje Perine Under 20.5 rushing yards (-110)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "PIT @ CIN",
+   "pick": "Samaje Perine Under 5.5 rush attempts (-104)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 10,
+   "game": "SEA @ LV",
+   "pick": "Ashton Jeanty Under 10.5 rush attempts (-105)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "SEA @ LV",
+   "pick": "Ashton Jeanty Under 35.5 rushing yards (-117)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "SEA @ LV",
+   "pick": "Fernando Mendoza Under 15.5 rushing yards (-112)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 10,
+   "game": "SEA @ LV",
+   "pick": "Mike Washington Jr. Under 25.5 rushing yards (-114)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "SEA @ LV",
+   "pick": "Mike Washington Jr. Under 8.5 rush attempts (-118)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "SF @ DAL",
+   "pick": "Javonte Williams Under 16.5 rush attempts (-106)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "WSH @ NYG",
+   "pick": "Austin Ekeler Under 28.5 rushing yards (-114)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "WSH @ NYG",
+   "pick": "Jayden Daniels Over 202.5 passing yards (-113)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 10,
+   "game": "WSH @ NYG",
+   "pick": "Rachaad White Under 38.5 rushing yards (-113)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "ARI @ KC",
+   "pick": "Bam Knight Under 15.5 rushing yards (+230)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "ARI @ KC",
+   "pick": "Bam Knight Under 7.5 rush attempts (-105)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "ARI @ KC",
+   "pick": "Emmett Johnson Under 87.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "ARI @ KC",
+   "pick": "Jaydn Ott Under 10.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "ARI @ KC",
+   "pick": "Josh Johnson Under 14.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "ARI @ KC",
+   "pick": "Tyler Allgeier Under 28.5 rushing yards (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "ARI @ KC",
+   "pick": "Tyler Allgeier Under 9.5 rush attempts (-117)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "BAL @ CAR",
+   "pick": "Chuba Hubbard Under 18.5 rush attempts (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "CIN @ WSH",
+   "pick": "Austin Ekeler Under 11.5 rushing yards (-114)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "CIN @ WSH",
+   "pick": "Jacory Croskey-Merritt Under 36.5 rushing yards (-113)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "CIN @ WSH",
+   "pick": "Jacory Croskey-Merritt Under 9.5 rush attempts (-129)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "CIN @ WSH",
+   "pick": "Jayden Daniels Under 42.5 rushing yards (-114)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "CIN @ WSH",
+   "pick": "Rachaad White Under 19.5 rushing yards (-110)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "IND @ HOU",
+   "pick": "Daniel Jones Under 3.5 rush attempts (-164)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "IND @ HOU",
+   "pick": "Daniel Jones Under 8.5 rushing yards (-110)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "IND @ HOU",
+   "pick": "David Montgomery Under 56.5 rushing yards (-114)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "IND @ HOU",
+   "pick": "Emari Demercado Under 20.5 rushing yards (-110)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "IND @ HOU",
+   "pick": "Jonathan Taylor Under 13.5 rush attempts (-135)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "IND @ HOU",
+   "pick": "Jonathan Taylor Under 51.5 rushing yards (-113)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "IND @ HOU",
+   "pick": "Seth McGowan Under 26.5 rushing yards (-114)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "IND @ HOU",
+   "pick": "Seth McGowan Under 6.5 rush attempts (+110)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "JAX @ NYG",
+   "pick": "Cam Skattebo Under 15.5 rush attempts (-114)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "JAX @ NYG",
+   "pick": "Cam Skattebo Under 57.5 rushing yards (-110)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "JAX @ NYG",
+   "pick": "Darnell Mooney Under 15.5 receiving yards (-110)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "JAX @ NYG",
+   "pick": "Devin Singletary Under 10.5 rushing yards (-114)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "JAX @ NYG",
+   "pick": "J.J. McCarthy Under 17.5 rushing yards (-115)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "JAX @ NYG",
+   "pick": "Malachi Fields Under 30.5 receiving yards (-113)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "LV @ DEN",
+   "pick": "Ashton Jeanty Under 32.5 rushing yards (-117)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "LV @ DEN",
+   "pick": "Ashton Jeanty Under 9.5 rush attempts (-105)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "LV @ DEN",
+   "pick": "Fernando Mendoza Under 18.5 rushing yards (-111)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "LV @ DEN",
+   "pick": "Fernando Mendoza Under 4.5 rush attempts (-130)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "LV @ DEN",
+   "pick": "Mike Washington Jr. Under 27.5 rushing yards (-118)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "LV @ DEN",
+   "pick": "Mike Washington Jr. Under 8.5 rush attempts (+110)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "MIA @ BUF",
+   "pick": "Caleb Douglas Under 48.5 receiving yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "MIA @ BUF",
+   "pick": "Chris Bell Under 14.5 receiving yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "MIA @ BUF",
+   "pick": "DJ Moore Under 49.5 receiving yards (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "MIA @ BUF",
+   "pick": "James Cook Under 94.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "MIA @ BUF",
+   "pick": "Jaylen Wright Under 5.5 rushing yards (-118)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "MIA @ BUF",
+   "pick": "Kyle McCord Under 5.5 rushing yards (-110)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "MIA @ BUF",
+   "pick": "Ollie Gordon II Under 15.5 rush attempts (-126)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "MIA @ BUF",
+   "pick": "Ollie Gordon II Under 54.5 rushing yards (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "MIA @ BUF",
+   "pick": "Ray Davis Under 18.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "MIN @ SF",
+   "pick": "Aaron Jones Under 8.5 rush attempts (-130)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "MIN @ SF",
+   "pick": "Brock Purdy Over 241.5 passing yards (-114)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "MIN @ SF",
+   "pick": "Jordan Mason Under 11.5 rush attempts (-135)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "MIN @ SF",
+   "pick": "Jordan Watkins Under 8.5 receiving yards (-113)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "MIN @ SF",
+   "pick": "Mike Evans Under 47.5 receiving yards (-112)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "NO @ CHI",
+   "pick": "Alvin Kamara Under 10.5 rushing yards (-111)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "NO @ CHI",
+   "pick": "Caleb Williams Over 240.5 passing yards (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "NO @ CHI",
+   "pick": "Travis Etienne Jr. Under 10.5 rush attempts (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "NO @ CHI",
+   "pick": "Travis Etienne Jr. Under 37.5 rushing yards (-111)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "NO @ CHI",
+   "pick": "Tyler Shough Under 17.5 rushing yards (-117)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "NYJ @ LAC",
+   "pick": "Adonai Mitchell Under 46.5 receiving yards (-114)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "NYJ @ LAC",
+   "pick": "Justin Herbert Over 200.5 passing yards (-115)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "NYJ @ LAC",
+   "pick": "Keaton Mitchell Under 13.5 rushing yards (-116)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "NYJ @ LAC",
+   "pick": "Kimani Vidal Under 13.5 rushing yards (-115)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "NYJ @ LAC",
+   "pick": "Omarion Hampton Under 63.5 rushing yards (-115)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "PIT @ PHI",
+   "pick": "Saquon Barkley Under 14.5 rush attempts (-131)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "PIT @ PHI",
+   "pick": "Saquon Barkley Under 53.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "TB @ DET",
+   "pick": "Bucky Irving Under 64.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "TB @ DET",
+   "pick": "Jahmyr Gibbs Under 19.5 rush attempts (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "TB @ DET",
+   "pick": "Jahmyr Gibbs Under 84.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "TB @ DET",
+   "pick": "Jared Goff Over 255.5 passing yards (-111)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "TB @ DET",
+   "pick": "Kenny Gainwell Under 17.5 rushing yards (-116)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "TB @ DET",
+   "pick": "Sione Vaki Under 13.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "TEN @ DAL",
+   "pick": "Cam Ward Under 14.5 rushing yards (-110)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 11,
+   "game": "TEN @ DAL",
+   "pick": "Tony Pollard Under 16.5 rush attempts (-104)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 11,
+   "game": "TEN @ DAL",
+   "pick": "Tony Pollard Under 71.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "ATL @ MIN",
+   "pick": "Beaux Collins Under 8.5 receiving yards (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "ATL @ MIN",
+   "pick": "Bijan Robinson Under 18.5 rush attempts (-105)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "ATL @ MIN",
+   "pick": "Bijan Robinson Under 78.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "ATL @ MIN",
+   "pick": "Michael Penix Jr. Under 6.5 rushing yards (-116)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "BAL @ HOU",
+   "pick": "C.J. Stroud Over 261.5 passing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "BAL @ HOU",
+   "pick": "David Montgomery Under 12.5 rush attempts (-102)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "BAL @ HOU",
+   "pick": "Derrick Henry Under 14.5 rush attempts (-106)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "BAL @ HOU",
+   "pick": "Derrick Henry Under 53.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "BAL @ HOU",
+   "pick": "Jacoby Brissett Under 3.5 rushing yards (-103)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "BAL @ HOU",
+   "pick": "Justice Hill Under 13.5 rushing yards (-119)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "BAL @ HOU",
+   "pick": "Justice Hill Under 3.5 rush attempts (+100)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "BAL @ HOU",
+   "pick": "Woody Marks Under 8.5 rush attempts (-110)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "CAR @ TB",
+   "pick": "Chuba Hubbard Under 16.5 rush attempts (-106)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "CAR @ TB",
+   "pick": "Chuba Hubbard Under 65.5 rushing yards (-112)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "CAR @ TB",
+   "pick": "Trevor Etienne Under 7.5 rushing yards (-118)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "CHI @ DET",
+   "pick": "D'Andre Swift Under 46.5 rushing yards (-112)",
+   "kickoff": "Thu 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "CHI @ DET",
+   "pick": "Jahmyr Gibbs Under 95.5 rushing yards (-112)",
+   "kickoff": "Thu 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "CHI @ DET",
+   "pick": "Jared Goff Over 278.5 passing yards (-112)",
+   "kickoff": "Thu 1:00 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "CHI @ DET",
+   "pick": "Kyle Monangai Under 33.5 rushing yards (-114)",
+   "kickoff": "Thu 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "CHI @ DET",
+   "pick": "Sione Vaki Under 9.5 rushing yards (-115)",
+   "kickoff": "Thu 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "DEN @ PIT",
+   "pick": "Jonah Coleman Under 19.5 rush attempts (-115)",
+   "kickoff": "Fri 3:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "GB @ LAR",
+   "pick": "Christian Watson Under 72.5 receiving yards (-112)",
+   "kickoff": "Wed 8:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "GB @ LAR",
+   "pick": "Kaleb Johnson Under 9.5 rush attempts (-125)",
+   "kickoff": "Wed 8:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "GB @ LAR",
+   "pick": "Konata Mumpfield Under 34.5 receiving yards (-113)",
+   "kickoff": "Wed 8:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "GB @ LAR",
+   "pick": "Matthew Golden Under 74.5 receiving yards (-110)",
+   "kickoff": "Wed 8:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "GB @ LAR",
+   "pick": "Xavier Smith Under 4.5 receiving yards (-112)",
+   "kickoff": "Wed 8:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "KC @ BUF",
+   "pick": "Cyrus Allen Under 11.5 receiving yards (-111)",
+   "kickoff": "Thu 8:20 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "KC @ BUF",
+   "pick": "DJ Moore Under 49.5 receiving yards (-113)",
+   "kickoff": "Thu 8:20 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "KC @ BUF",
+   "pick": "Emmett Johnson Under 81.5 rushing yards (-114)",
+   "kickoff": "Thu 8:20 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "KC @ BUF",
+   "pick": "James Cook Under 20.5 rush attempts (-125)",
+   "kickoff": "Thu 8:20 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "KC @ BUF",
+   "pick": "James Cook Under 87.5 rushing yards (-111)",
+   "kickoff": "Thu 8:20 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "KC @ BUF",
+   "pick": "Jaydn Ott Under 5.5 rushing yards (-114)",
+   "kickoff": "Thu 8:20 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "KC @ BUF",
+   "pick": "Ray Davis Under 3.5 rushing yards (-114)",
+   "kickoff": "Thu 8:20 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "KC @ BUF",
+   "pick": "Ty Johnson Under 1.5 rushing yards (-142)",
+   "kickoff": "Thu 8:20 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "LV @ CLE",
+   "pick": "Ashton Jeanty Under 12.5 rush attempts (-122)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "LV @ CLE",
+   "pick": "Ashton Jeanty Under 43.5 rushing yards (-112)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "LV @ CLE",
+   "pick": "Fernando Mendoza Under 19.5 rushing yards (-105)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "LV @ CLE",
+   "pick": "Mike Washington Jr. Under 31.5 rushing yards (-115)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "LV @ CLE",
+   "pick": "Mike Washington Jr. Under 9.5 rush attempts (-134)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "NE @ LAC",
+   "pick": "Kyle Williams Under 11.5 receiving yards (-114)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "NE @ LAC",
+   "pick": "Mack Hollins Under 31.5 receiving yards (-114)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "NO @ CIN",
+   "pick": "Travis Etienne Jr. Under 11.5 rush attempts (-116)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "NO @ CIN",
+   "pick": "Travis Etienne Jr. Under 42.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "NO @ CIN",
+   "pick": "Tyler Shough Under 23.5 rushing yards (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "NYG @ IND",
+   "pick": "Cam Skattebo Under 76.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "NYG @ IND",
+   "pick": "Devin Singletary Under 10.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "NYJ @ MIA",
+   "pick": "Adonai Mitchell Under 38.5 receiving yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "NYJ @ MIA",
+   "pick": "Braelon Allen Under 46.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "NYJ @ MIA",
+   "pick": "Breece Hall Under 63.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "NYJ @ MIA",
+   "pick": "Jaylen Wright Under 11.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "NYJ @ MIA",
+   "pick": "Kyle McCord Under 7.5 rushing yards (-108)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "NYJ @ MIA",
+   "pick": "Ollie Gordon II Under 16.5 rush attempts (-126)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "NYJ @ MIA",
+   "pick": "Ollie Gordon II Under 70.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "PHI @ DAL",
+   "pick": "Joe Milton Under 32.5 rushing yards (-116)",
+   "kickoff": "Thu 4:30 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "PHI @ DAL",
+   "pick": "Joe Milton Under 6.5 rush attempts (-125)",
+   "kickoff": "Thu 4:30 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "PHI @ DAL",
+   "pick": "Saquon Barkley Under 16.5 rush attempts (-125)",
+   "kickoff": "Thu 4:30 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "PHI @ DAL",
+   "pick": "Saquon Barkley Under 64.5 rushing yards (-112)",
+   "kickoff": "Thu 4:30 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "PHI @ DAL",
+   "pick": "Will Shipley Under 12.5 rushing yards (-111)",
+   "kickoff": "Thu 4:30 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "SEA @ SF",
+   "pick": "Christian McCaffrey Under 13.5 rush attempts (-100)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "SEA @ SF",
+   "pick": "Jadarian Price Under 7.5 rush attempts (-107)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "SEA @ SF",
+   "pick": "Kaelon Black Under 6.5 rush attempts (+110)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "SEA @ SF",
+   "pick": "Mike Evans Under 50.5 receiving yards (-114)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "SEA @ SF",
+   "pick": "Zach Charbonnet Under 14.5 rush attempts (-126)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "TEN @ JAX",
+   "pick": "Brian Thomas Jr Under 29.5 receiving yards (-110)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "TEN @ JAX",
+   "pick": "Cam Ward Under 9.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "TEN @ JAX",
+   "pick": "Tony Pollard Under 14.5 rush attempts (-120)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "TEN @ JAX",
+   "pick": "Tony Pollard Under 51.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "WSH @ ARI",
+   "pick": "Bam Knight Under 29.5 rushing yards (-113)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "WSH @ ARI",
+   "pick": "Bam Knight Under 8.5 rush attempts (+105)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "WSH @ ARI",
+   "pick": "Josh Johnson Under 12.5 rushing yards (-112)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "WSH @ ARI",
+   "pick": "Treylon Burks Under 25.5 receiving yards (-111)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 12,
+   "game": "WSH @ ARI",
+   "pick": "Tyler Allgeier Under 27.5 rushing yards (-113)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 12,
+   "game": "WSH @ ARI",
+   "pick": "Tyler Allgeier Under 8.5 rush attempts (+107)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "BUF @ NE",
+   "pick": "Corey Kiner Under 14.5 rushing yards (-113)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "BUF @ NE",
+   "pick": "Corey Kiner Under 5.5 rush attempts (-143)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "BUF @ NE",
+   "pick": "Kyle Williams Under 10.5 receiving yards (-114)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "BUF @ NE",
+   "pick": "Mack Hollins Under 27.5 receiving yards (-115)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "BUF @ NE",
+   "pick": "Rhamondre Stevenson Under 13.5 rush attempts (-122)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "BUF @ NE",
+   "pick": "Rhamondre Stevenson Under 52.5 rushing yards (-115)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "BUF @ NE",
+   "pick": "Romeo Doubs Under 18.5 receiving yards (-117)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "BUF @ NE",
+   "pick": "Tommy DeVito Under 18.5 rushing yards (-113)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "CAR @ MIN",
+   "pick": "Bryce Young Under 2.5 rushing yards (-105)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "CAR @ MIN",
+   "pick": "Chuba Hubbard Under 17.5 rush attempts (-122)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "CAR @ MIN",
+   "pick": "Chuba Hubbard Under 72.5 rushing yards (-113)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "CAR @ MIN",
+   "pick": "Jonathon Brooks Under 6.5 rushing yards (-120)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "CIN @ CLE",
+   "pick": "Dylan Sampson Under 14.5 rushing yards (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "CIN @ CLE",
+   "pick": "Dylan Sampson Under 4.5 rush attempts (-109)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "CIN @ CLE",
+   "pick": "Quinshon Judkins Under 13.5 rush attempts (+102)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "CIN @ CLE",
+   "pick": "Quinshon Judkins Under 46.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "CIN @ CLE",
+   "pick": "Shedeur Sanders Under 21.5 rushing yards (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "CIN @ CLE",
+   "pick": "Shedeur Sanders Under 4.5 rush attempts (-119)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "DAL @ SEA",
+   "pick": "Dak Prescott Under 9.5 rushing yards (-111)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "DAL @ SEA",
+   "pick": "Javonte Williams Under 16.5 rush attempts (-109)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "DAL @ SEA",
+   "pick": "Javonte Williams Under 57.5 rushing yards (-113)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "DAL @ SEA",
+   "pick": "Kendre Miller Under 8.5 rushing yards (-113)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "DET @ ATL",
+   "pick": "Bijan Robinson Under 18.5 rush attempts (-107)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "DET @ ATL",
+   "pick": "Bijan Robinson Under 88.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "DET @ ATL",
+   "pick": "Michael Penix Jr. Under 10.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "GB @ NO",
+   "pick": "Audric Estime Under 17.5 rushing yards (-110)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "GB @ NO",
+   "pick": "Chris Olave Under 64.5 receiving yards (-117)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "GB @ NO",
+   "pick": "Jordan Love Over 265.5 passing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "GB @ NO",
+   "pick": "Spencer Rattler Under 15.5 rushing yards (-110)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "GB @ NO",
+   "pick": "Spencer Rattler Under 3.5 rush attempts (-105)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "GB @ NO",
+   "pick": "Travis Etienne Jr. Under 12.5 rush attempts (-109)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "GB @ NO",
+   "pick": "Travis Etienne Jr. Under 46.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "HOU @ PIT",
+   "pick": "David Montgomery Under 13.5 rush attempts (-128)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "HOU @ PIT",
+   "pick": "Jaylen Warren Under 16.5 rush attempts (-110)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "HOU @ PIT",
+   "pick": "Jaylen Warren Under 62.5 rushing yards (-113)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "HOU @ PIT",
+   "pick": "Rico Dowdle Under 35.5 rushing yards (-110)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "HOU @ PIT",
+   "pick": "Rico Dowdle Under 9.5 rush attempts (-111)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "HOU @ PIT",
+   "pick": "Woody Marks Under 7.5 rush attempts (-104)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "JAX @ CHI",
+   "pick": "Ameer Abdullah Under 28.5 rushing yards (-117)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "JAX @ CHI",
+   "pick": "Chris Rodriguez Jr. Under 48.5 rushing yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "JAX @ CHI",
+   "pick": "D'Andre Swift Under 12.5 rush attempts (-116)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "JAX @ CHI",
+   "pick": "D'Andre Swift Under 46.5 rushing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "JAX @ CHI",
+   "pick": "Kyle Monangai Under 32.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "JAX @ CHI",
+   "pick": "Kyle Monangai Under 8.5 rush attempts (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "JAX @ CHI",
+   "pick": "Rome Odunze Under 46.5 receiving yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "KC @ LAR",
+   "pick": "Blake Corum Under 16.5 rush attempts (-133)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "KC @ LAR",
+   "pick": "Blake Corum Under 71.5 rushing yards (-115)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "KC @ LAR",
+   "pick": "Cyrus Allen Under 12.5 receiving yards (-113)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "KC @ LAR",
+   "pick": "Emmett Johnson Under 5.5 rush attempts (+103)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "KC @ LAR",
+   "pick": "Kenneth Walker III Under 14.5 rush attempts (-105)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "KC @ LAR",
+   "pick": "Konata Mumpfield Under 45.5 receiving yards (-113)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "KC @ LAR",
+   "pick": "Kyren Williams Under 10.5 rush attempts (-132)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "KC @ LAR",
+   "pick": "Kyren Williams Under 38.5 rushing yards (-112)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "KC @ LAR",
+   "pick": "Tutu Atwell Under 7.5 receiving yards (-114)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "KC @ LAR",
+   "pick": "Xavier Smith Under 10.5 receiving yards (-116)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "LAC @ TB",
+   "pick": "Justin Herbert Over 184.5 passing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "LAC @ TB",
+   "pick": "Justin Herbert Under 23.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "LAC @ TB",
+   "pick": "Justin Herbert Under 5.5 rush attempts (-139)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "LAC @ TB",
+   "pick": "Keaton Mitchell Under 14.5 rushing yards (-111)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "LAC @ TB",
+   "pick": "Omarion Hampton Under 17.5 rush attempts (-125)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "LAC @ TB",
+   "pick": "Omarion Hampton Under 65.5 rushing yards (-112)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "LAC @ TB",
+   "pick": "Ted Hurst III Under 22.5 receiving yards (-118)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "MIA @ DEN",
+   "pick": "Jonah Coleman Under 76.5 rushing yards (-113)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "MIA @ DEN",
+   "pick": "Kyle McCord Under 6.5 rushing yards (-108)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "MIA @ DEN",
+   "pick": "Ollie Gordon II Under 15.5 rush attempts (-121)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "MIA @ DEN",
+   "pick": "Ollie Gordon II Under 51.5 rushing yards (-113)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "MIA @ DEN",
+   "pick": "RJ Harvey Under 15.5 rushing yards (-114)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "PHI @ ARI",
+   "pick": "DeVonta Smith Under 71.5 receiving yards (-113)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "SF @ NYG",
+   "pick": "Brock Purdy Over 249.5 passing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "SF @ NYG",
+   "pick": "Devin Singletary Under 13.5 rush attempts (-101)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "SF @ NYG",
+   "pick": "Devin Singletary Under 43.5 rushing yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "SF @ NYG",
+   "pick": "J.J. McCarthy Under 14.5 rushing yards (-109)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 13,
+   "game": "WSH @ TEN",
+   "pick": "Dyami Brown Under 13.5 receiving yards (-113)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "WSH @ TEN",
+   "pick": "Tony Pollard Under 20.5 rush attempts (-111)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 13,
+   "game": "WSH @ TEN",
+   "pick": "Treylon Burks Under 25.5 receiving yards (-115)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 14,
+   "game": "BUF @ GB",
+   "pick": "Christian Watson Under 72.5 receiving yards (-111)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 14,
+   "game": "BUF @ GB",
+   "pick": "DJ Moore Under 51.5 receiving yards (-115)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 14,
+   "game": "BUF @ GB",
+   "pick": "Jordan Love Over 268.5 passing yards (-114)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 14,
+   "game": "BUF @ GB",
+   "pick": "Josh Jacobs Under 55.5 rushing yards (-115)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 14,
+   "game": "BUF @ GB",
+   "pick": "Keon Coleman Under 15.5 receiving yards (-114)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 14,
+   "game": "BUF @ GB",
+   "pick": "Matthew Golden Under 73.5 receiving yards (-113)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 14,
+   "game": "LAC @ LV",
+   "pick": "Tre Tucker Under 29.5 receiving yards (-110)",
+   "kickoff": "Sun 4:05 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 14,
+   "game": "LAR @ SF",
+   "pick": "Blake Corum Under 18.5 rush attempts (-127)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 14,
+   "game": "LAR @ SF",
+   "pick": "Christian McCaffrey Under 13.5 rush attempts (+105)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 14,
+   "game": "LAR @ SF",
+   "pick": "Jordan Watkins Under 9.5 receiving yards (-113)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 14,
+   "game": "LAR @ SF",
+   "pick": "Kyren Williams Under 6.5 rush attempts (-130)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 14,
+   "game": "LAR @ SF",
+   "pick": "Mike Evans Under 55.5 receiving yards (-113)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 14,
+   "game": "MIN @ NE",
+   "pick": "Corey Kiner Under 19.5 rushing yards (-116)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 14,
+   "game": "MIN @ NE",
+   "pick": "Mack Hollins Under 30.5 receiving yards (-114)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 14,
+   "game": "MIN @ NE",
+   "pick": "Rhamondre Stevenson Under 53.5 rushing yards (-113)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 14,
+   "game": "MIN @ NE",
+   "pick": "Romeo Doubs Under 24.5 receiving yards (-114)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 14,
+   "game": "NYG @ SEA",
+   "pick": "Cam Skattebo Under 11.5 rush attempts (-137)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 14,
+   "game": "NYG @ SEA",
+   "pick": "Cam Skattebo Under 30.5 rushing yards (-115)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 14,
+   "game": "NYG @ SEA",
+   "pick": "Darnell Mooney Under 16.5 receiving yards (-114)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 14,
+   "game": "NYG @ SEA",
+   "pick": "J.J. McCarthy Under 13.5 rushing yards (-112)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 14,
+   "game": "NYG @ SEA",
+   "pick": "Jameis Winston Under 2.5 rush attempts (-168)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 14,
+   "game": "NYG @ SEA",
+   "pick": "Malachi Fields Under 30.5 receiving yards (-109)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 14,
+   "game": "NYG @ SEA",
+   "pick": "Sam Darnold Over 217.5 passing yards (-114)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Blitz matchup",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 14,
+   "game": "NYG @ SEA",
+   "pick": "Tyrone Tracy Jr. Under 13.5 rushing yards (-110)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 14,
+   "game": "PIT @ JAX",
+   "pick": "Bhayshul Tuten Under 13.5 rush attempts (-126)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 14,
+   "game": "PIT @ JAX",
+   "pick": "J.K. Dobbins Under 10.5 rushing yards (-112)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 14,
+   "game": "PIT @ JAX",
+   "pick": "Jaylen Warren Under 15.5 rush attempts (-114)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 14,
+   "game": "PIT @ JAX",
+   "pick": "Jaylen Warren Under 54.5 rushing yards (-114)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 14,
+   "game": "PIT @ JAX",
+   "pick": "Mason Rudolph Under 4.5 rushing yards (-114)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": "L"
+  },
+  {
+   "week": 14,
+   "game": "PIT @ JAX",
+   "pick": "Rico Dowdle Under 30.5 rushing yards (-112)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 14,
+   "game": "PIT @ JAX",
+   "pick": "Rico Dowdle Under 8.5 rush attempts (-136)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": "W"
+  },
+  {
+   "week": 15,
+   "game": "CLE @ NYG",
+   "pick": "Shedeur Sanders Over 218.5 passing yards (-114)",
+   "kickoff": "Sun 1:00 PM",
+   "reason": "Blitz matchup",
+   "core": true,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "DET @ MIN",
+   "pick": "Jared Goff Over 235.5 passing yards (-115)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Blitz matchup",
+   "core": true,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "CHI @ BUF",
+   "pick": "D'Andre Swift Under 46.5 rushing yards (-112)",
+   "kickoff": "Sat 8:20 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "CHI @ BUF",
+   "pick": "James Cook Under 90.5 rushing yards (-114)",
+   "kickoff": "Sat 8:20 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "CHI @ BUF",
+   "pick": "Kyle Monangai Under 44.5 rushing yards (-114)",
+   "kickoff": "Sat 8:20 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "CHI @ BUF",
+   "pick": "Rome Odunze Under 66.5 receiving yards (-114)",
+   "kickoff": "Sat 8:20 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "CHI @ BUF",
+   "pick": "Zavion Thomas Under 8.5 receiving yards (-117)",
+   "kickoff": "Sat 8:20 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "DAL @ LAR",
+   "pick": "Javonte Williams Under 17.5 rush attempts (-127)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "DEN @ LV",
+   "pick": "Ashton Jeanty Under 43.5 rushing yards (-114)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "DEN @ LV",
+   "pick": "Fernando Mendoza Under 18.5 rushing yards (-114)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "DEN @ LV",
+   "pick": "Mike Washington Jr. Under 28.5 rushing yards (-114)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "DET @ MIN",
+   "pick": "Aaron Jones Under 32.5 rushing yards (-112)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "DET @ MIN",
+   "pick": "Aaron Jones Under 9.5 rush attempts (-109)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "DET @ MIN",
+   "pick": "Jahmyr Gibbs Under 89.5 rushing yards (-114)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "DET @ MIN",
+   "pick": "Jameson Williams Under 50.5 receiving yards (-114)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "DET @ MIN",
+   "pick": "Jordan Mason Under 12.5 rush attempts (-109)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Tough run defense",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "DET @ MIN",
+   "pick": "Jordan Mason Under 43.5 rushing yards (-114)",
+   "kickoff": "Sun 8:20 PM",
+   "reason": "Stacked box",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "NE @ KC",
+   "pick": "Corey Kiner Under 13.5 rushing yards (-114)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "NE @ KC",
+   "pick": "Rhamondre Stevenson Under 14.5 rush attempts (-106)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "NE @ KC",
+   "pick": "Rhamondre Stevenson Under 50.5 rushing yards (-118)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "NE @ KC",
+   "pick": "Romeo Doubs Under 27.5 receiving yards (-118)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "NE @ KC",
+   "pick": "Tommy DeVito Under 15.5 rushing yards (-118)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "SEA @ PHI",
+   "pick": "Joe Milton Under 18.5 rushing yards (-115)",
+   "kickoff": "Sat 5:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "SEA @ PHI",
+   "pick": "Saquon Barkley Under 13.5 rush attempts (-118)",
+   "kickoff": "Sat 5:00 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "SEA @ PHI",
+   "pick": "Saquon Barkley Under 47.5 rushing yards (-115)",
+   "kickoff": "Sat 5:00 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "SF @ LAC",
+   "pick": "Justin Herbert Under 26.5 rushing yards (-116)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "SF @ LAC",
+   "pick": "Mike Evans Under 57.5 receiving yards (-114)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Two-high safeties",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "SF @ LAC",
+   "pick": "Omarion Hampton Under 15.5 rush attempts (-109)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "SF @ LAC",
+   "pick": "Omarion Hampton Under 58.5 rushing yards (-116)",
+   "kickoff": "Thu 8:15 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": ""
   }
  ]
 }
