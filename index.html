@@ -328,15 +328,25 @@ function viewSeason(app) {
   pickBlocks(app, ps, 'No picks this week.');
 }
 
-// Player props: own tab, appears once publish adds prop_picks to data.json ({week, game, pick, kickoff, reason, result})
+// Player props: own tab, appears once publish adds prop_picks to data.json ({week, game, pick, kickoff, reason, core, result})
 function viewProps(app) {
-  const ps = (D.prop_picks || []).filter(p => p.week === state.week);
-  const r = recOf(ps);
-  if (r.w + r.l + r.p) app.append($(`<div class="stats"><div class="stat"><div class="v">${recTxt(r)}</div><div class="l">Week ${state.week} props · ${pct(r)}</div></div></div>`));
-  app.append($(`<div class="section">Player props</div>`));
-  if (!ps.length) { app.append($(`<div class="empty">No prop picks this week.</div>`)); return; }
-  app.append($(`<div class="card list">${ps.map(p => `<div class="item"><div><div class="p">${esc(p.pick)}</div>
-      <div class="s">${esc(p.game)}${p.kickoff ? ' · ' + esc(p.kickoff) : ''}${p.reason ? ' · ' + esc(p.reason) : ''}</div></div>${resTag(p.result)}</div>`).join('')}</div>`));
+  const all = D.prop_picks || [], ps = all.filter(p => p.week === state.week);
+  const r = recOf(ps), season = recOf(all), core = recOf(all.filter(p => p.core));
+  app.append($(`<div class="stats">
+    <div class="stat"><div class="v">${recTxt(r)}</div><div class="l">Week ${state.week} props · ${pct(r)}</div></div>
+    <div class="stat"><div class="v" style="color:var(--accent)">${recTxt(season)}</div><div class="l">${D.season} props · ${pct(season)}</div></div>
+    <div class="stat"><div class="v">${recTxt(core)}</div><div class="l">Best bets · ${pct(core)}</div></div>
+  </div>`));
+  app.append($(`<div class="tip"><b>How these are picked:</b> each player prop comes from a model that has beaten its break even price over its backtest and live picks. Best bets come from the models with the strongest records. Prices are the market consensus when the pick was logged.</div>`));
+  const list = (g) => `<div class="card list">${g.map(p => `<div class="item"><div><div class="p">${esc(p.pick)}</div>
+      <div class="s">${esc(p.game)}${p.kickoff ? ' · ' + esc(p.kickoff) : ''}${p.reason ? ' · ' + esc(p.reason) : ''}</div></div>${resTag(p.result)}</div>`).join('')}</div>`;
+  if (!ps.length) { app.append($(`<div class="section">Player props</div>`)); app.append($(`<div class="empty">No prop picks this week.</div>`)); return; }
+  [[ps.filter(p => p.core), 'Best bets'], [ps.filter(p => !p.core), 'More player props']].forEach(([g, label]) => {
+    if (!g.length) return;
+    const gr = recOf(g);
+    app.append($(`<div class="section">${label} <small>${g.length} ${g.length === 1 ? 'pick' : 'picks'}${gr.w + gr.l + gr.p ? ' · ' + recTxt(gr) : ''}</small></div>`));
+    app.append($(list(g)));
+  });
 }
 
 const teaseTxt = (t) => t.from ? `Teased from ${t.from} to ${t.pick}` : (t.reason || '');
