@@ -2,9 +2,9 @@
  "title": "ZC's The Board",
  "sport": "NBA",
  "disclaimer": "Picks come from many models voting on each game, built on NBA results since 2007. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 15, 2026 3:06 PM ET",
+ "updated": "Dec 16, 2026 1:07 PM ET",
  "season": 2027,
- "today": "2026-12-15",
+ "today": "2026-12-16",
  "plays": [
   {
    "date": "2026-12-10",
@@ -84,9 +84,57 @@
    "tip": "Tue 8:00 PM",
    "pick": "CLE +4.5",
    "bet": "Spread",
-   "result": null,
+   "result": "W",
    "families": [
     "Overtime hangover"
+   ],
+   "units": 0.91
+  },
+  {
+   "date": "2026-12-16",
+   "game": "UTA @ CHI",
+   "tip": "Wed 8:00 PM",
+   "pick": "UTA -1.5",
+   "bet": "Spread",
+   "result": null,
+   "families": [
+    "Line movement"
+   ],
+   "units": null
+  },
+  {
+   "date": "2026-12-16",
+   "game": "GSW @ IND",
+   "tip": "Wed 7:00 PM",
+   "pick": "IND -4.5",
+   "bet": "Spread",
+   "result": null,
+   "families": [
+    "Line movement"
+   ],
+   "units": null
+  },
+  {
+   "date": "2026-12-16",
+   "game": "SAS @ TOR",
+   "tip": "Wed 7:30 PM",
+   "pick": "TOR -1.5",
+   "bet": "Spread",
+   "result": null,
+   "families": [
+    "Line movement"
+   ],
+   "units": null
+  },
+  {
+   "date": "2026-12-16",
+   "game": "GSW @ IND",
+   "tip": "Wed 7:00 PM",
+   "pick": "Under 228.5",
+   "bet": "Total",
+   "result": null,
+   "families": [
+    "Hot shooting cools off"
    ],
    "units": null
   }
