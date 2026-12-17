@@ -2,9 +2,9 @@
  "title": "ZC's The Board",
  "sport": "NBA",
  "disclaimer": "Picks come from many models voting on each game, built on NBA results since 2007. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 16, 2026 1:07 PM ET",
+ "updated": "Dec 17, 2026 10:03 AM ET",
  "season": 2027,
- "today": "2026-12-16",
+ "today": "2026-12-17",
  "plays": [
   {
    "date": "2026-12-10",
@@ -96,11 +96,11 @@
    "tip": "Wed 8:00 PM",
    "pick": "UTA -1.5",
    "bet": "Spread",
-   "result": null,
+   "result": "L",
    "families": [
     "Line movement"
    ],
-   "units": null
+   "units": 0.0
   },
   {
    "date": "2026-12-16",
@@ -108,17 +108,41 @@
    "tip": "Wed 7:00 PM",
    "pick": "IND -4.5",
    "bet": "Spread",
-   "result": null,
+   "result": "W",
    "families": [
     "Line movement"
    ],
-   "units": null
+   "units": 0.0
   },
   {
    "date": "2026-12-16",
    "game": "SAS @ TOR",
    "tip": "Wed 7:30 PM",
    "pick": "TOR -1.5",
+   "bet": "Spread",
+   "result": "L",
+   "families": [
+    "Line movement"
+   ],
+   "units": 0.0
+  },
+  {
+   "date": "2026-12-16",
+   "game": "GSW @ IND",
+   "tip": "Wed 7:00 PM",
+   "pick": "Under 228.5",
+   "bet": "Total",
+   "result": "L",
+   "families": [
+    "Hot shooting cools off"
+   ],
+   "units": 0.0
+  },
+  {
+   "date": "2026-12-17",
+   "game": "ATL @ DEN",
+   "tip": "Thu 9:00 PM",
+   "pick": "ATL +4.5",
    "bet": "Spread",
    "result": null,
    "families": [
@@ -127,14 +151,15 @@
    "units": null
   },
   {
-   "date": "2026-12-16",
-   "game": "GSW @ IND",
-   "tip": "Wed 7:00 PM",
-   "pick": "Under 228.5",
-   "bet": "Total",
+   "date": "2026-12-17",
+   "game": "DAL @ PHI",
+   "tip": "Thu 7:00 PM",
+   "pick": "PHI -7.5",
+   "bet": "Spread",
    "result": null,
    "families": [
-    "Hot shooting cools off"
+    "Rested team vs back to back",
+    "Line movement"
    ],
    "units": null
   }
