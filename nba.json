@@ -2,9 +2,9 @@
  "title": "ZC's The Board",
  "sport": "NBA",
  "disclaimer": "Picks come from many models voting on each game, built on NBA results since 2007. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 18, 2026 12:13 PM ET",
+ "updated": "Dec 19, 2026 10:14 AM ET",
  "season": 2027,
- "today": "2026-12-18",
+ "today": "2026-12-19",
  "plays": [
   {
    "date": "2026-12-10",
@@ -169,17 +169,53 @@
    "tip": "Fri 7:30 PM",
    "pick": "ORL -4.5",
    "bet": "Spread",
-   "result": null,
+   "result": "L",
    "families": [
     "Line movement"
    ],
-   "units": null
+   "units": 0.0
   },
   {
    "date": "2026-12-18",
    "game": "GSW @ TOR",
    "tip": "Fri 7:00 PM",
    "pick": "GSW -2.5",
+   "bet": "Spread",
+   "result": "L",
+   "families": [
+    "Line movement"
+   ],
+   "units": 0.0
+  },
+  {
+   "date": "2026-12-18",
+   "game": "PHX @ MIL",
+   "tip": "Fri 8:00 PM",
+   "pick": "Under 226.5",
+   "bet": "Total",
+   "result": "L",
+   "families": [
+    "Hot shooting cools off"
+   ],
+   "units": 0.0
+  },
+  {
+   "date": "2026-12-18",
+   "game": "SAC @ NOP",
+   "tip": "Fri 8:00 PM",
+   "pick": "Under 231.5",
+   "bet": "Total",
+   "result": "L",
+   "families": [
+    "Hot shooting cools off"
+   ],
+   "units": 0.0
+  },
+  {
+   "date": "2026-12-19",
+   "game": "LAL @ DEN",
+   "tip": "Sat 9:00 PM",
+   "pick": "DEN -5.5",
    "bet": "Spread",
    "result": null,
    "families": [
@@ -188,26 +224,14 @@
    "units": null
   },
   {
-   "date": "2026-12-18",
-   "game": "PHX @ MIL",
-   "tip": "Fri 8:00 PM",
-   "pick": "Under 226.5",
+   "date": "2026-12-19",
+   "game": "ORL @ ATL",
+   "tip": "Sat 7:00 PM",
+   "pick": "Over 216.5",
    "bet": "Total",
    "result": null,
    "families": [
-    "Hot shooting cools off"
-   ],
-   "units": null
-  },
-  {
-   "date": "2026-12-18",
-   "game": "SAC @ NOP",
-   "tip": "Fri 8:00 PM",
-   "pick": "Under 231.5",
-   "bet": "Total",
-   "result": null,
-   "families": [
-    "Hot shooting cools off"
+    "Short handed games over"
    ],
    "units": null
   }
