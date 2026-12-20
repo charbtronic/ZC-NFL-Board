@@ -2,9 +2,9 @@
  "title": "ZC's The Board",
  "sport": "NBA",
  "disclaimer": "Picks come from many models voting on each game, built on NBA results since 2007. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 19, 2026 10:14 AM ET",
+ "updated": "Dec 20, 2026 1:55 PM ET",
  "season": 2027,
- "today": "2026-12-19",
+ "today": "2026-12-20",
  "plays": [
   {
    "date": "2026-12-10",
@@ -217,6 +217,30 @@
    "tip": "Sat 9:00 PM",
    "pick": "DEN -5.5",
    "bet": "Spread",
+   "result": "L",
+   "families": [
+    "Line movement"
+   ],
+   "units": 0.0
+  },
+  {
+   "date": "2026-12-19",
+   "game": "ORL @ ATL",
+   "tip": "Sat 7:00 PM",
+   "pick": "Over 216.5",
+   "bet": "Total",
+   "result": "L",
+   "families": [
+    "Short handed games over"
+   ],
+   "units": 0.0
+  },
+  {
+   "date": "2026-12-20",
+   "game": "DET @ BOS",
+   "tip": "Sun 8:00 PM",
+   "pick": "BOS -8.5",
+   "bet": "Spread",
    "result": null,
    "families": [
     "Line movement"
@@ -224,10 +248,34 @@
    "units": null
   },
   {
-   "date": "2026-12-19",
-   "game": "ORL @ ATL",
-   "tip": "Sat 7:00 PM",
-   "pick": "Over 216.5",
+   "date": "2026-12-20",
+   "game": "IND @ LAC",
+   "tip": "Sun 10:00 PM",
+   "pick": "IND -5.5",
+   "bet": "Spread",
+   "result": null,
+   "families": [
+    "Line movement"
+   ],
+   "units": null
+  },
+  {
+   "date": "2026-12-20",
+   "game": "GSW @ MIL",
+   "tip": "Sun 8:00 PM",
+   "pick": "MIL +3.5",
+   "bet": "Spread",
+   "result": null,
+   "families": [
+    "Line movement"
+   ],
+   "units": null
+  },
+  {
+   "date": "2026-12-20",
+   "game": "OKC @ ATL",
+   "tip": "Sun 7:00 PM",
+   "pick": "Over 228.5",
    "bet": "Total",
    "result": null,
    "families": [
