@@ -1,7 +1,7 @@
 {
  "title": "ZC's The Board",
  "disclaimer": "Picks come from many models voting on each game, built on decades of NFL results. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 20, 2026 7:29 PM EST",
+ "updated": "Dec 21, 2026 6:06 PM EST",
  "season": 2026,
  "current_week": 15,
  "weeks": [
@@ -2957,34 +2957,34 @@
    "game": "DET @ MIN",
    "kickoff": "Sun 8:20 PM",
    "pick": "Under 46.5",
-   "result": null,
+   "result": "L",
    "strength": "Pick",
    "bet": "Total",
    "ml": null,
    "families": [
     "Rivalry"
    ],
-   "units": null
+   "units": -1.0
   },
   {
    "week": 15,
    "game": "DET @ MIN",
    "kickoff": "Sun 8:20 PM",
    "pick": "DET +3.5",
-   "result": null,
+   "result": "W",
    "strength": "Pick",
    "bet": "Spread",
-   "ml": null,
+   "ml": "W",
    "families": [
     "Rivalry"
    ],
-   "units": null
+   "units": 0.91
   },
   {
    "week": 15,
    "game": "NE @ KC",
    "kickoff": "Mon 8:15 PM",
-   "pick": "Under 37.5",
+   "pick": "Under 36.5",
    "result": null,
    "strength": "Pick",
    "bet": "Total",
@@ -3891,23 +3891,23 @@
    "week": 15,
    "game": "NE @ KC",
    "kickoff": "Mon 8:15 PM",
-   "pick": "Under 43.5",
+   "pick": "Under 42.5",
    "reason": "Winds around 20 mph expected",
    "result": null,
    "label": "Teaser: windy under",
    "rate": 0.73,
-   "from": "Under 37.5"
+   "from": "Under 36.5"
   }
  ],
  "record": {
   "all": {
-   "w": 112,
-   "l": 92,
+   "w": 113,
+   "l": 93,
    "p": 3,
-   "units": 9.9,
+   "units": 9.8,
    "form": {
     "label": "Hot",
-    "recent": "12-8 last 20",
+    "recent": "13-7 last 20",
     "run": 6
    }
   },
@@ -3940,14 +3940,14 @@
   {
    "label": "Rivalry",
    "strength": "Pick",
-   "w": 23,
-   "l": 24,
+   "w": 24,
+   "l": 25,
    "p": 0,
-   "units": -3.1,
+   "units": -3.2,
    "form": {
     "label": "Cold",
     "recent": "7-13 last 20",
-    "run": 1
+    "run": 2
    }
   },
   {
@@ -3977,12 +3977,12 @@
    }
   },
   {
-   "label": "Bounce back",
+   "label": "Week 1",
    "strength": "Pick",
-   "w": 9,
-   "l": 5,
-   "p": 1,
-   "units": 3.2,
+   "w": 6,
+   "l": 8,
+   "p": 0,
+   "units": -2.5,
    "form": {
     "label": null,
     "recent": null,
@@ -3990,12 +3990,12 @@
    }
   },
   {
-   "label": "Week 1",
+   "label": "Bounce back",
    "strength": "Pick",
-   "w": 6,
-   "l": 8,
-   "p": 0,
-   "units": -2.5,
+   "w": 9,
+   "l": 5,
+   "p": 1,
+   "units": 3.2,
    "form": {
     "label": null,
     "recent": null,
@@ -4136,7 +4136,7 @@
    "label": "Prop: Blitz matchup",
    "strength": "Prop",
    "w": 27,
-   "l": 19,
+   "l": 20,
    "p": 0,
    "units": 0.0,
    "form": {
@@ -4148,26 +4148,26 @@
   {
    "label": "Prop: Stacked box",
    "strength": "Prop",
-   "w": 141,
-   "l": 128,
+   "w": 144,
+   "l": 129,
    "p": 0,
    "units": 0.0,
    "form": {
     "label": "Steady",
-    "recent": "9-11 last 20",
+    "recent": "10-10 last 20",
     "run": 0
    }
   },
   {
    "label": "Prop: Tough run defense",
    "strength": "Prop",
-   "w": 103,
+   "w": 105,
    "l": 72,
    "p": 0,
    "units": 0.0,
    "form": {
     "label": "Hot",
-    "recent": "13-7 last 20",
+    "recent": "14-6 last 20",
     "run": 2
    }
   },
@@ -4175,7 +4175,7 @@
    "label": "Prop: Two-high safeties",
    "strength": "Prop",
    "w": 77,
-   "l": 55,
+   "l": 56,
    "p": 0,
    "units": 0.0,
    "form": {
@@ -4399,10 +4399,10 @@
   {
    "week": 15,
    "all": {
-    "w": 11,
-    "l": 4,
+    "w": 12,
+    "l": 5,
     "p": 0,
-    "units": 6.0
+    "units": 5.9
    },
    "teasers": {
     "w": 2,
@@ -11881,7 +11881,7 @@
    "kickoff": "Sun 8:20 PM",
    "reason": "Blitz matchup",
    "core": true,
-   "result": ""
+   "result": "L"
   },
   {
    "week": 15,
@@ -11998,7 +11998,7 @@
    "kickoff": "Sun 8:20 PM",
    "reason": "Stacked box",
    "core": false,
-   "result": ""
+   "result": "W"
   },
   {
    "week": 15,
@@ -12007,7 +12007,7 @@
    "kickoff": "Sun 8:20 PM",
    "reason": "Tough run defense",
    "core": false,
-   "result": ""
+   "result": "W"
   },
   {
    "week": 15,
@@ -12016,7 +12016,7 @@
    "kickoff": "Sun 8:20 PM",
    "reason": "Stacked box",
    "core": false,
-   "result": ""
+   "result": "W"
   },
   {
    "week": 15,
@@ -12025,7 +12025,7 @@
    "kickoff": "Sun 8:20 PM",
    "reason": "Stacked box",
    "core": false,
-   "result": ""
+   "result": "L"
   },
   {
    "week": 15,
@@ -12034,7 +12034,7 @@
    "kickoff": "Sun 8:20 PM",
    "reason": "Two-high safeties",
    "core": false,
-   "result": ""
+   "result": "L"
   },
   {
    "week": 15,
@@ -12043,7 +12043,7 @@
    "kickoff": "Sun 8:20 PM",
    "reason": "Tough run defense",
    "core": false,
-   "result": ""
+   "result": "W"
   },
   {
    "week": 15,
@@ -12052,7 +12052,7 @@
    "kickoff": "Sun 8:20 PM",
    "reason": "Stacked box",
    "core": false,
-   "result": ""
+   "result": "W"
   },
   {
    "week": 15,
@@ -12219,16 +12219,7 @@
   {
    "week": 15,
    "game": "NE @ KC",
-   "pick": "Rhamondre Stevenson Under 14.5 rush attempts (-128)",
-   "kickoff": "Mon 8:15 PM",
-   "reason": "Tough run defense + Big underdog",
-   "core": false,
-   "result": ""
-  },
-  {
-   "week": 15,
-   "game": "NE @ KC",
-   "pick": "Rhamondre Stevenson Under 49.5 rushing yards (-112)",
+   "pick": "Corey Kiner Under 17.5 rushing yards (-113)",
    "kickoff": "Mon 8:15 PM",
    "reason": "Stacked box + Big underdog",
    "core": false,
@@ -12237,7 +12228,25 @@
   {
    "week": 15,
    "game": "NE @ KC",
-   "pick": "Romeo Doubs Under 27.5 receiving yards (-116)",
+   "pick": "Rhamondre Stevenson Under 14.5 rush attempts (-130)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "NE @ KC",
+   "pick": "Rhamondre Stevenson Under 52.5 rushing yards (-114)",
+   "kickoff": "Mon 8:15 PM",
+   "reason": "Stacked box + Big underdog",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 15,
+   "game": "NE @ KC",
+   "pick": "Romeo Doubs Under 26.5 receiving yards (-113)",
    "kickoff": "Mon 8:15 PM",
    "reason": "Two-high safeties",
    "core": false,
@@ -12246,7 +12255,7 @@
   {
    "week": 15,
    "game": "NE @ KC",
-   "pick": "Tommy DeVito Under 14.5 rushing yards (-109)",
+   "pick": "Tommy DeVito Under 15.5 rushing yards (-110)",
    "kickoff": "Mon 8:15 PM",
    "reason": "Big underdog",
    "core": false,
