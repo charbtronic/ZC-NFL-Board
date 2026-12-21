@@ -1,7 +1,7 @@
 {
  "title": "ZC's The Board",
  "disclaimer": "Picks come from many models voting on each game, built on decades of NFL results. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 20, 2026 1:53 PM EST",
+ "updated": "Dec 20, 2026 7:29 PM EST",
  "season": 2026,
  "current_week": 15,
  "weeks": [
@@ -76,20 +76,6 @@
    "ml": null,
    "families": [
     "Week 1"
-   ],
-   "units": -1.0
-  },
-  {
-   "week": 1,
-   "game": "BUF @ HOU",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "HOU +1.5",
-   "result": "L",
-   "strength": "Pick",
-   "bet": "Spread",
-   "ml": "L",
-   "families": [
-    "Power rating"
    ],
    "units": -1.0
   },
@@ -288,8 +274,7 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "Rivalry",
-    "Power rating"
+    "Rivalry"
    ],
    "units": -1.0
   },
@@ -790,20 +775,6 @@
   },
   {
    "week": 4,
-   "game": "PIT @ CLE",
-   "kickoff": "Thu 8:15 PM",
-   "pick": "CLE +2.5",
-   "result": "W",
-   "strength": "Pick",
-   "bet": "Spread",
-   "ml": "W",
-   "families": [
-    "Power rating"
-   ],
-   "units": 0.91
-  },
-  {
-   "week": 4,
    "game": "IND @ WSH",
    "kickoff": "Sun 9:30 AM",
    "pick": "Under 46.5",
@@ -813,20 +784,6 @@
    "ml": null,
    "families": [
     "Line move"
-   ],
-   "units": 0.91
-  },
-  {
-   "week": 4,
-   "game": "DAL @ HOU",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "DAL +3",
-   "result": "W",
-   "strength": "Pick",
-   "bet": "Spread",
-   "ml": "W",
-   "families": [
-    "Power rating"
    ],
    "units": 0.91
   },
@@ -987,20 +944,6 @@
   },
   {
    "week": 4,
-   "game": "MIA @ MIN",
-   "kickoff": "Sun 4:05 PM",
-   "pick": "MIN -10",
-   "result": "L",
-   "strength": "Pick",
-   "bet": "Spread",
-   "ml": "W",
-   "families": [
-    "Power rating"
-   ],
-   "units": -1.0
-  },
-  {
-   "week": 4,
    "game": "DEN @ SF",
    "kickoff": "Sun 4:25 PM",
    "pick": "Over 48.5",
@@ -1055,20 +998,6 @@
     "Rivalry"
    ],
    "units": 0.91
-  },
-  {
-   "week": 5,
-   "game": "CLE @ NYJ",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "CLE +2.5",
-   "result": "L",
-   "strength": "Pick",
-   "bet": "Spread",
-   "ml": "L",
-   "families": [
-    "Power rating"
-   ],
-   "units": -1.0
   },
   {
    "week": 5,
@@ -1151,8 +1080,7 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Rivalry",
-    "Power rating"
+    "Rivalry"
    ],
    "units": 0.91
   },
@@ -1201,20 +1129,6 @@
   },
   {
    "week": 6,
-   "game": "HOU @ JAX",
-   "kickoff": "Sun 9:30 AM",
-   "pick": "JAX -2.5",
-   "result": "L",
-   "strength": "Pick",
-   "bet": "Spread",
-   "ml": "L",
-   "families": [
-    "Power rating"
-   ],
-   "units": -1.0
-  },
-  {
-   "week": 6,
    "game": "BAL @ CLE",
    "kickoff": "Sun 1:00 PM",
    "pick": "Under 40.5",
@@ -1240,20 +1154,6 @@
     "Line move"
    ],
    "units": 0.91
-  },
-  {
-   "week": 6,
-   "game": "CHI @ ATL",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "ATL +1.5",
-   "result": "L",
-   "strength": "Pick",
-   "bet": "Spread",
-   "ml": "L",
-   "families": [
-    "Power rating"
-   ],
-   "units": -1.0
   },
   {
    "week": 6,
@@ -1323,7 +1223,6 @@
    "ml": "W",
    "families": [
     "Rivalry",
-    "Power rating",
     "Travel & rest"
    ],
    "units": 0.91
@@ -1466,7 +1365,6 @@
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "Power rating",
     "Travel & rest"
    ],
    "units": -1.0
@@ -1524,6 +1422,20 @@
    "ml": "W",
    "families": [
     "Travel & rest"
+   ],
+   "units": 0.91
+  },
+  {
+   "week": 7,
+   "game": "TB @ CAR",
+   "kickoff": "Sun 1:00 PM",
+   "pick": "TB +3",
+   "result": "W",
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": "W",
+   "families": [
+    "Rivalry"
    ],
    "units": 0.91
   },
@@ -1809,20 +1721,6 @@
    "units": 0.91
   },
   {
-   "week": 8,
-   "game": "CHI @ SEA",
-   "kickoff": "Mon 8:15 PM",
-   "pick": "SEA -3",
-   "result": "L",
-   "strength": "Pick",
-   "bet": "Spread",
-   "ml": "L",
-   "families": [
-    "Power rating"
-   ],
-   "units": -1.0
-  },
-  {
    "week": 9,
    "game": "JAX @ BAL",
    "kickoff": "Thu 8:15 PM",
@@ -1863,20 +1761,6 @@
     "Line move"
    ],
    "units": -1.0
-  },
-  {
-   "week": 9,
-   "game": "CIN @ ATL",
-   "kickoff": "Sun 9:30 AM",
-   "pick": "CIN -3",
-   "result": "W",
-   "strength": "Pick",
-   "bet": "Spread",
-   "ml": "W",
-   "families": [
-    "Power rating"
-   ],
-   "units": 0.91
   },
   {
    "week": 9,
@@ -1952,6 +1836,20 @@
    "week": 9,
    "game": "ARI @ SEA",
    "kickoff": "Sun 4:25 PM",
+   "pick": "ARI +9.5",
+   "result": "L",
+   "strength": "Pick",
+   "bet": "Spread",
+   "ml": "L",
+   "families": [
+    "Rivalry"
+   ],
+   "units": -1.0
+  },
+  {
+   "week": 9,
+   "game": "ARI @ SEA",
+   "kickoff": "Sun 4:25 PM",
    "pick": "Under 40.5",
    "result": "W",
    "strength": "Pick",
@@ -1993,20 +1891,6 @@
   },
   {
    "week": 10,
-   "game": "NE @ DET",
-   "kickoff": "Sun 9:30 AM",
-   "pick": "NE +2.5",
-   "result": "L",
-   "strength": "Pick",
-   "bet": "Spread",
-   "ml": "L",
-   "families": [
-    "Power rating"
-   ],
-   "units": -1.0
-  },
-  {
-   "week": 10,
    "game": "HOU @ CLE",
    "kickoff": "Sun 1:00 PM",
    "pick": "Under 40.5",
@@ -2032,20 +1916,6 @@
     "Big underdog"
    ],
    "units": -1.0
-  },
-  {
-   "week": 10,
-   "game": "KC @ ATL",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "KC -3",
-   "result": "W",
-   "strength": "Pick",
-   "bet": "Spread",
-   "ml": "W",
-   "families": [
-    "Power rating"
-   ],
-   "units": 0.91
   },
   {
    "week": 10,
@@ -2217,20 +2087,6 @@
   },
   {
    "week": 11,
-   "game": "NO @ CHI",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "NO +12.5",
-   "result": "W",
-   "strength": "Pick",
-   "bet": "Spread",
-   "ml": "L",
-   "families": [
-    "Power rating"
-   ],
-   "units": 0.91
-  },
-  {
-   "week": 11,
    "game": "TEN @ DAL",
    "kickoff": "Sun 1:00 PM",
    "pick": "Over 54.5",
@@ -2267,7 +2123,6 @@
    "bet": "Spread",
    "ml": "W",
    "families": [
-    "Power rating",
     "Travel & rest"
    ],
    "units": 0.91
@@ -2325,7 +2180,6 @@
    "ml": "W",
    "families": [
     "Rivalry",
-    "Power rating",
     "Rematch"
    ],
    "units": 0.91
@@ -2468,20 +2322,6 @@
    "ml": null,
    "families": [
     "Line move"
-   ],
-   "units": 0.91
-  },
-  {
-   "week": 12,
-   "game": "NO @ CIN",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "CIN -8.5",
-   "result": "W",
-   "strength": "Pick",
-   "bet": "Spread",
-   "ml": "W",
-   "families": [
-    "Power rating"
    ],
    "units": 0.91
   },
@@ -2701,20 +2541,6 @@
   },
   {
    "week": 14,
-   "game": "ATL @ CLE",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "CLE -3",
-   "result": "W",
-   "strength": "Pick",
-   "bet": "Spread",
-   "ml": "W",
-   "families": [
-    "Power rating"
-   ],
-   "units": 0.91
-  },
-  {
-   "week": 14,
    "game": "CHI @ MIA",
    "kickoff": "Sun 1:00 PM",
    "pick": "Under 40.5",
@@ -2772,20 +2598,6 @@
   },
   {
    "week": 14,
-   "game": "HOU @ WSH",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "WSH +3",
-   "result": "W",
-   "strength": "Pick",
-   "bet": "Spread",
-   "ml": "W",
-   "families": [
-    "Power rating"
-   ],
-   "units": 0.91
-  },
-  {
-   "week": 14,
    "game": "IND @ PHI",
    "kickoff": "Sun 1:00 PM",
    "pick": "Under 42.5",
@@ -2823,20 +2635,6 @@
    "ml": null,
    "families": [
     "Close game"
-   ],
-   "units": -1.0
-  },
-  {
-   "week": 14,
-   "game": "TB @ BAL",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "BAL -2.5",
-   "result": "L",
-   "strength": "Pick",
-   "bet": "Spread",
-   "ml": "L",
-   "families": [
-    "Power rating"
    ],
    "units": -1.0
   },
@@ -2885,20 +2683,6 @@
   },
   {
    "week": 14,
-   "game": "KC @ CIN",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "CIN +2.5",
-   "result": "W",
-   "strength": "Pick",
-   "bet": "Spread",
-   "ml": "W",
-   "families": [
-    "Power rating"
-   ],
-   "units": 0.91
-  },
-  {
-   "week": 14,
    "game": "LAR @ SF",
    "kickoff": "Sun 4:25 PM",
    "pick": "LAR +4.5",
@@ -2928,15 +2712,15 @@
   },
   {
    "week": 14,
-   "game": "NYG @ SEA",
-   "kickoff": "Sun 4:25 PM",
-   "pick": "NYG +9.5",
+   "game": "BUF @ GB",
+   "kickoff": "Sun 8:20 PM",
+   "pick": "GB +2.5",
    "result": "L",
    "strength": "Pick",
    "bet": "Spread",
    "ml": "L",
    "families": [
-    "Power rating"
+    "Weather"
    ],
    "units": -1.0
   },
@@ -3018,147 +2802,133 @@
    "game": "ATL @ WSH",
    "kickoff": "Sun 1:00 PM",
    "pick": "WSH -5.5",
-   "result": null,
+   "result": "L",
    "strength": "Pick",
    "bet": "Spread",
-   "ml": null,
+   "ml": "L",
    "families": [
     "Late season"
    ],
-   "units": null
+   "units": -1.0
   },
   {
    "week": 15,
    "game": "ATL @ WSH",
    "kickoff": "Sun 1:00 PM",
    "pick": "Over 41.5",
-   "result": null,
+   "result": "W",
    "strength": "Pick",
    "bet": "Total",
    "ml": null,
    "families": [
     "Late season"
    ],
-   "units": null
+   "units": 0.91
   },
   {
    "week": 15,
    "game": "BAL @ PIT",
    "kickoff": "Sun 1:00 PM",
    "pick": "Under 39.5",
-   "result": null,
+   "result": "W",
    "strength": "Pick",
    "bet": "Total",
    "ml": null,
    "families": [
     "Weather"
    ],
-   "units": null
+   "units": 0.91
   },
   {
    "week": 15,
    "game": "CLE @ NYG",
    "kickoff": "Sun 1:00 PM",
    "pick": "Under 41.5",
-   "result": null,
+   "result": "W",
    "strength": "Pick",
    "bet": "Total",
    "ml": null,
    "families": [
     "Close game"
    ],
-   "units": null
-  },
-  {
-   "week": 15,
-   "game": "CLE @ NYG",
-   "kickoff": "Sun 1:00 PM",
-   "pick": "CLE +3",
-   "result": null,
-   "strength": "Pick",
-   "bet": "Spread",
-   "ml": null,
-   "families": [
-    "Power rating"
-   ],
-   "units": null
+   "units": 0.91
   },
   {
    "week": 15,
    "game": "IND @ TEN",
    "kickoff": "Sun 1:00 PM",
    "pick": "Over 48.5",
-   "result": null,
+   "result": "L",
    "strength": "Pick",
    "bet": "Total",
    "ml": null,
    "families": [
     "Late season"
    ],
-   "units": null
+   "units": -1.0
   },
   {
    "week": 15,
    "game": "MIA @ GB",
    "kickoff": "Sun 1:00 PM",
    "pick": "GB -14",
-   "result": null,
+   "result": "W",
    "strength": "Pick",
    "bet": "Spread",
-   "ml": null,
+   "ml": "W",
    "families": [
     "Late season"
    ],
-   "units": null
+   "units": 0.91
   },
   {
    "week": 15,
    "game": "MIA @ GB",
    "kickoff": "Sun 1:00 PM",
    "pick": "Over 42.5",
-   "result": null,
+   "result": "L",
    "strength": "Pick",
    "bet": "Total",
    "ml": null,
    "families": [
     "Late season"
    ],
-   "units": null
+   "units": -1.0
   },
   {
    "week": 15,
    "game": "NO @ TB",
    "kickoff": "Sun 1:00 PM",
    "pick": "NO +6.5",
-   "result": null,
+   "result": "W",
    "strength": "Pick",
    "bet": "Spread",
-   "ml": null,
+   "ml": "W",
    "families": [
     "Rivalry"
    ],
-   "units": null
+   "units": 0.91
   },
   {
    "week": 15,
    "game": "NO @ TB",
    "kickoff": "Sun 1:00 PM",
    "pick": "Over 42.5",
-   "result": null,
+   "result": "W",
    "strength": "Pick",
    "bet": "Total",
    "ml": null,
    "families": [
     "Late season"
    ],
-   "units": null
+   "units": 0.91
   },
   {
    "week": 15,
    "game": "NYJ @ ARI",
    "kickoff": "Sun 4:05 PM",
    "pick": "Over 42.5",
-   "result": null,
+   "result": "W",
    "strength": "Pick",
    "bet": "Total",
    "ml": null,
@@ -3166,27 +2936,27 @@
     "Late season",
     "Travel & rest"
    ],
-   "units": null
+   "units": 0.91
   },
   {
    "week": 15,
    "game": "DAL @ LAR",
    "kickoff": "Sun 4:25 PM",
    "pick": "Over 51.5",
-   "result": null,
+   "result": "W",
    "strength": "Pick",
    "bet": "Total",
    "ml": null,
    "families": [
     "Travel & rest"
    ],
-   "units": null
+   "units": 0.91
   },
   {
    "week": 15,
    "game": "DET @ MIN",
    "kickoff": "Sun 8:20 PM",
-   "pick": "Under 45.5",
+   "pick": "Under 46.5",
    "result": null,
    "strength": "Pick",
    "bet": "Total",
@@ -3214,7 +2984,7 @@
    "week": 15,
    "game": "NE @ KC",
    "kickoff": "Mon 8:15 PM",
-   "pick": "Under 36.5",
+   "pick": "Under 37.5",
    "result": null,
    "strength": "Pick",
    "bet": "Total",
@@ -3496,7 +3266,7 @@
    "kickoff": "Sun 1:00 PM",
    "pick": "BAL +8.5",
    "reason": "Teased from +2.5 to +8.5",
-   "result": null,
+   "result": "W",
    "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "BAL +2.5"
@@ -3562,7 +3332,7 @@
    "kickoff": "Sun 1:00 PM",
    "pick": "TEN +7.5",
    "reason": "Teased from +1.5 to +7.5",
-   "result": null,
+   "result": "W",
    "label": "Teaser: small underdog",
    "rate": 0.77,
    "from": "TEN +1.5"
@@ -4121,35 +3891,35 @@
    "week": 15,
    "game": "NE @ KC",
    "kickoff": "Mon 8:15 PM",
-   "pick": "Under 42.5",
+   "pick": "Under 43.5",
    "reason": "Winds around 20 mph expected",
    "result": null,
    "label": "Teaser: windy under",
    "rate": 0.73,
-   "from": "Under 36.5"
+   "from": "Under 37.5"
   }
  ],
  "record": {
   "all": {
    "w": 112,
-   "l": 96,
+   "l": 92,
    "p": 3,
-   "units": 5.9,
+   "units": 9.9,
    "form": {
-    "label": "Steady",
-    "recent": "10-10 last 20",
-    "run": 3
+    "label": "Hot",
+    "recent": "12-8 last 20",
+    "run": 6
    }
   },
   "teasers": {
-   "w": 34,
+   "w": 36,
    "l": 8,
    "p": 0,
    "units": 0,
    "form": {
     "label": "Hot",
     "recent": "17-3 last 20",
-    "run": 6
+    "run": 8
    }
   }
  },
@@ -4170,52 +3940,52 @@
   {
    "label": "Rivalry",
    "strength": "Pick",
-   "w": 21,
-   "l": 23,
+   "w": 23,
+   "l": 24,
    "p": 0,
-   "units": -3.9,
+   "units": -3.1,
    "form": {
     "label": "Cold",
-    "recent": "6-14 last 20",
-    "run": 0
+    "recent": "7-13 last 20",
+    "run": 1
    }
   },
   {
    "label": "Travel & rest",
    "strength": "Pick",
-   "w": 21,
+   "w": 23,
    "l": 10,
    "p": 0,
-   "units": 9.1,
+   "units": 10.9,
    "form": {
     "label": "Hot",
-    "recent": "13-7 last 20",
-    "run": 1
+    "recent": "15-5 last 20",
+    "run": 3
    }
   },
   {
    "label": "Weather",
    "strength": "Pick",
-   "w": 11,
-   "l": 14,
+   "w": 12,
+   "l": 15,
    "p": 0,
-   "units": -4.0,
+   "units": -4.1,
    "form": {
     "label": "Steady",
-    "recent": "9-11 last 20",
-    "run": 1
+    "recent": "10-10 last 20",
+    "run": 2
    }
   },
   {
-   "label": "Power rating",
+   "label": "Bounce back",
    "strength": "Pick",
-   "w": 13,
-   "l": 11,
-   "p": 0,
-   "units": 0.8,
+   "w": 9,
+   "l": 5,
+   "p": 1,
+   "units": 3.2,
    "form": {
-    "label": "Hot",
-    "recent": "12-8 last 20",
+    "label": null,
+    "recent": null,
     "run": 0
    }
   },
@@ -4233,16 +4003,16 @@
    }
   },
   {
-   "label": "Bounce back",
+   "label": "Late season",
    "strength": "Pick",
-   "w": 9,
-   "l": 5,
-   "p": 1,
-   "units": 3.2,
+   "w": 6,
+   "l": 3,
+   "p": 0,
+   "units": 2.5,
    "form": {
-    "label": null,
-    "recent": null,
-    "run": 0
+    "label": "Hot",
+    "recent": "4-0",
+    "run": 4
    }
   },
   {
@@ -4261,27 +4031,14 @@
   {
    "label": "Close game",
    "strength": "Pick",
-   "w": 2,
+   "w": 3,
    "l": 3,
    "p": 0,
-   "units": -1.2,
+   "units": -0.3,
    "form": {
     "label": null,
     "recent": null,
-    "run": 0
-   }
-  },
-  {
-   "label": "Rematch",
-   "strength": "Pick",
-   "w": 2,
-   "l": 2,
-   "p": 0,
-   "units": -0.2,
-   "form": {
-    "label": null,
-    "recent": null,
-    "run": 0
+    "run": 1
    }
   },
   {
@@ -4298,16 +4055,16 @@
    }
   },
   {
-   "label": "Late season",
+   "label": "Rematch",
    "strength": "Pick",
    "w": 2,
-   "l": 0,
+   "l": 2,
    "p": 0,
-   "units": 1.8,
+   "units": -0.2,
    "form": {
     "label": null,
     "recent": null,
-    "run": 2
+    "run": 0
    }
   },
   {
@@ -4326,14 +4083,14 @@
   {
    "label": "Teaser: small underdog",
    "strength": "Teaser",
-   "w": 34,
+   "w": 36,
    "l": 8,
    "p": 0,
    "units": 0,
    "form": {
     "label": "Hot",
     "recent": "17-3 last 20",
-    "run": 6
+    "run": 8
    }
   },
   {
@@ -4365,8 +4122,47 @@
   {
    "label": "Prop: Big underdog",
    "strength": "Prop",
-   "w": 197,
-   "l": 156,
+   "w": 199,
+   "l": 160,
+   "p": 0,
+   "units": 0.0,
+   "form": {
+    "label": "Hot",
+    "recent": "12-8 last 20",
+    "run": 2
+   }
+  },
+  {
+   "label": "Prop: Blitz matchup",
+   "strength": "Prop",
+   "w": 27,
+   "l": 19,
+   "p": 0,
+   "units": 0.0,
+   "form": {
+    "label": "Hot",
+    "recent": "13-7 last 20",
+    "run": 0
+   }
+  },
+  {
+   "label": "Prop: Stacked box",
+   "strength": "Prop",
+   "w": 141,
+   "l": 128,
+   "p": 0,
+   "units": 0.0,
+   "form": {
+    "label": "Steady",
+    "recent": "9-11 last 20",
+    "run": 0
+   }
+  },
+  {
+   "label": "Prop: Tough run defense",
+   "strength": "Prop",
+   "w": 103,
+   "l": 72,
    "p": 0,
    "units": 0.0,
    "form": {
@@ -4376,54 +4172,15 @@
    }
   },
   {
-   "label": "Prop: Blitz matchup",
-   "strength": "Prop",
-   "w": 27,
-   "l": 17,
-   "p": 0,
-   "units": 0.0,
-   "form": {
-    "label": "Hot",
-    "recent": "14-6 last 20",
-    "run": 8
-   }
-  },
-  {
-   "label": "Prop: Stacked box",
-   "strength": "Prop",
-   "w": 139,
-   "l": 122,
-   "p": 0,
-   "units": 0.0,
-   "form": {
-    "label": "Hot",
-    "recent": "12-8 last 20",
-    "run": 2
-   }
-  },
-  {
-   "label": "Prop: Tough run defense",
-   "strength": "Prop",
-   "w": 99,
-   "l": 69,
-   "p": 0,
-   "units": 0.0,
-   "form": {
-    "label": "Hot",
-    "recent": "12-8 last 20",
-    "run": 4
-   }
-  },
-  {
    "label": "Prop: Two-high safeties",
    "strength": "Prop",
-   "w": 72,
-   "l": 53,
+   "w": 77,
+   "l": 55,
    "p": 0,
    "units": 0.0,
    "form": {
-    "label": "Steady",
-    "recent": "10-10 last 20",
+    "label": "Hot",
+    "recent": "12-8 last 20",
     "run": 0
    }
   }
@@ -4433,9 +4190,9 @@
    "week": 1,
    "all": {
     "w": 7,
-    "l": 11,
+    "l": 10,
     "p": 1,
-    "units": -4.6
+    "units": -3.6
    },
    "teasers": {
     "w": 2,
@@ -4477,10 +4234,10 @@
   {
    "week": 4,
    "all": {
-    "w": 12,
-    "l": 8,
+    "w": 10,
+    "l": 7,
     "p": 0,
-    "units": 2.9
+    "units": 2.1
    },
    "teasers": {
     "w": 5,
@@ -4493,9 +4250,9 @@
    "week": 5,
    "all": {
     "w": 5,
-    "l": 4,
+    "l": 3,
     "p": 0,
-    "units": 0.6
+    "units": 1.6
    },
    "teasers": {
     "w": 2,
@@ -4508,9 +4265,9 @@
    "week": 6,
    "all": {
     "w": 9,
-    "l": 8,
+    "l": 6,
     "p": 0,
-    "units": 0.2
+    "units": 2.2
    },
    "teasers": {
     "w": 4,
@@ -4522,10 +4279,10 @@
   {
    "week": 7,
    "all": {
-    "w": 6,
+    "w": 7,
     "l": 5,
     "p": 0,
-    "units": 0.5
+    "units": 1.4
    },
    "teasers": {
     "w": 2,
@@ -4538,9 +4295,9 @@
    "week": 8,
    "all": {
     "w": 6,
-    "l": 11,
+    "l": 10,
     "p": 0,
-    "units": -5.5
+    "units": -4.5
    },
    "teasers": {
     "w": 2,
@@ -4552,10 +4309,10 @@
   {
    "week": 9,
    "all": {
-    "w": 6,
-    "l": 4,
+    "w": 5,
+    "l": 5,
     "p": 0,
-    "units": 1.5
+    "units": -0.4
    },
    "teasers": {
     "w": 0,
@@ -4567,10 +4324,10 @@
   {
    "week": 10,
    "all": {
-    "w": 4,
-    "l": 8,
+    "w": 3,
+    "l": 7,
     "p": 0,
-    "units": -4.4
+    "units": -4.3
    },
    "teasers": {
     "w": 3,
@@ -4582,10 +4339,10 @@
   {
    "week": 11,
    "all": {
-    "w": 6,
+    "w": 5,
     "l": 6,
     "p": 0,
-    "units": -0.5
+    "units": -1.4
    },
    "teasers": {
     "w": 1,
@@ -4597,10 +4354,10 @@
   {
    "week": 12,
    "all": {
-    "w": 14,
+    "w": 13,
     "l": 3,
     "p": 1,
-    "units": 9.7
+    "units": 8.8
    },
    "teasers": {
     "w": 2,
@@ -4627,10 +4384,10 @@
   {
    "week": 14,
    "all": {
-    "w": 8,
-    "l": 11,
+    "w": 5,
+    "l": 10,
     "p": 0,
-    "units": -3.7
+    "units": -5.5
    },
    "teasers": {
     "w": 3,
@@ -4642,13 +4399,13 @@
   {
    "week": 15,
    "all": {
-    "w": 3,
-    "l": 1,
+    "w": 11,
+    "l": 4,
     "p": 0,
-    "units": 1.7
+    "units": 6.0
    },
    "teasers": {
-    "w": 0,
+    "w": 2,
     "l": 0,
     "p": 0,
     "units": 0
@@ -12115,12 +11872,12 @@
    "kickoff": "Sun 1:00 PM",
    "reason": "Blitz matchup",
    "core": true,
-   "result": ""
+   "result": "L"
   },
   {
    "week": 15,
    "game": "DET @ MIN",
-   "pick": "Jared Goff Over 238.5 passing yards (-113)",
+   "pick": "Jared Goff Over 242.5 passing yards (-115)",
    "kickoff": "Sun 8:20 PM",
    "reason": "Blitz matchup",
    "core": true,
@@ -12133,7 +11890,7 @@
    "kickoff": "Sun 1:00 PM",
    "reason": "Blitz matchup",
    "core": true,
-   "result": ""
+   "result": "L"
   },
   {
    "week": 15,
@@ -12142,7 +11899,7 @@
    "kickoff": "Sun 1:00 PM",
    "reason": "Tough run defense",
    "core": false,
-   "result": ""
+   "result": "L"
   },
   {
    "week": 15,
@@ -12151,7 +11908,7 @@
    "kickoff": "Sun 1:00 PM",
    "reason": "Tough run defense",
    "core": false,
-   "result": ""
+   "result": "W"
   },
   {
    "week": 15,
@@ -12160,7 +11917,7 @@
    "kickoff": "Sun 1:00 PM",
    "reason": "Tough run defense",
    "core": false,
-   "result": ""
+   "result": "W"
   },
   {
    "week": 15,
@@ -12169,7 +11926,7 @@
    "kickoff": "Sun 1:00 PM",
    "reason": "Tough run defense",
    "core": false,
-   "result": ""
+   "result": "L"
   },
   {
    "week": 15,
@@ -12236,71 +11993,8 @@
   },
   {
    "week": 15,
-   "game": "DAL @ LAR",
-   "pick": "Javonte Williams Under 16.5 rush attempts (-100)",
-   "kickoff": "Sun 4:25 PM",
-   "reason": "Tough run defense",
-   "core": false,
-   "result": ""
-  },
-  {
-   "week": 15,
-   "game": "DEN @ LV",
-   "pick": "Ashton Jeanty Under 12.5 rush attempts (-113)",
-   "kickoff": "Sun 4:25 PM",
-   "reason": "Big underdog",
-   "core": false,
-   "result": ""
-  },
-  {
-   "week": 15,
-   "game": "DEN @ LV",
-   "pick": "Ashton Jeanty Under 43.5 rushing yards (-113)",
-   "kickoff": "Sun 4:25 PM",
-   "reason": "Big underdog",
-   "core": false,
-   "result": ""
-  },
-  {
-   "week": 15,
-   "game": "DEN @ LV",
-   "pick": "Fernando Mendoza Under 17.5 rushing yards (-115)",
-   "kickoff": "Sun 4:25 PM",
-   "reason": "Big underdog",
-   "core": false,
-   "result": ""
-  },
-  {
-   "week": 15,
-   "game": "DEN @ LV",
-   "pick": "Fernando Mendoza Under 4.5 rush attempts (-121)",
-   "kickoff": "Sun 4:25 PM",
-   "reason": "Big underdog",
-   "core": false,
-   "result": ""
-  },
-  {
-   "week": 15,
-   "game": "DEN @ LV",
-   "pick": "Mike Washington Jr. Under 26.5 rushing yards (-110)",
-   "kickoff": "Sun 4:25 PM",
-   "reason": "Big underdog",
-   "core": false,
-   "result": ""
-  },
-  {
-   "week": 15,
-   "game": "DEN @ LV",
-   "pick": "Mike Washington Jr. Under 7.5 rush attempts (-104)",
-   "kickoff": "Sun 4:25 PM",
-   "reason": "Big underdog",
-   "core": false,
-   "result": ""
-  },
-  {
-   "week": 15,
    "game": "DET @ MIN",
-   "pick": "Aaron Jones Under 32.5 rushing yards (-113)",
+   "pick": "Aaron Jones Under 34.5 rushing yards (-113)",
    "kickoff": "Sun 8:20 PM",
    "reason": "Stacked box",
    "core": false,
@@ -12309,7 +12003,7 @@
   {
    "week": 15,
    "game": "DET @ MIN",
-   "pick": "Aaron Jones Under 9.5 rush attempts (-120)",
+   "pick": "Aaron Jones Under 9.5 rush attempts (-114)",
    "kickoff": "Sun 8:20 PM",
    "reason": "Tough run defense",
    "core": false,
@@ -12318,7 +12012,7 @@
   {
    "week": 15,
    "game": "DET @ MIN",
-   "pick": "Jacob Saylors Under 3.5 rushing yards (-108)",
+   "pick": "Jacob Saylors Under 3.5 rushing yards (-105)",
    "kickoff": "Sun 8:20 PM",
    "reason": "Stacked box",
    "core": false,
@@ -12327,7 +12021,7 @@
   {
    "week": 15,
    "game": "DET @ MIN",
-   "pick": "Jahmyr Gibbs Under 85.5 rushing yards (-115)",
+   "pick": "Jahmyr Gibbs Under 84.5 rushing yards (-114)",
    "kickoff": "Sun 8:20 PM",
    "reason": "Stacked box",
    "core": false,
@@ -12336,7 +12030,7 @@
   {
    "week": 15,
    "game": "DET @ MIN",
-   "pick": "Jameson Williams Under 47.5 receiving yards (-115)",
+   "pick": "Jameson Williams Under 48.5 receiving yards (-113)",
    "kickoff": "Sun 8:20 PM",
    "reason": "Two-high safeties",
    "core": false,
@@ -12345,7 +12039,7 @@
   {
    "week": 15,
    "game": "DET @ MIN",
-   "pick": "Jordan Mason Under 12.5 rush attempts (-135)",
+   "pick": "Jordan Mason Under 11.5 rush attempts (-102)",
    "kickoff": "Sun 8:20 PM",
    "reason": "Tough run defense",
    "core": false,
@@ -12354,7 +12048,7 @@
   {
    "week": 15,
    "game": "DET @ MIN",
-   "pick": "Jordan Mason Under 42.5 rushing yards (-112)",
+   "pick": "Jordan Mason Under 42.5 rushing yards (-113)",
    "kickoff": "Sun 8:20 PM",
    "reason": "Stacked box",
    "core": false,
@@ -12367,7 +12061,7 @@
    "kickoff": "Sun 1:00 PM",
    "reason": "Two-high safeties",
    "core": false,
-   "result": ""
+   "result": "W"
   },
   {
    "week": 15,
@@ -12376,7 +12070,7 @@
    "kickoff": "Sun 1:00 PM",
    "reason": "Stacked box",
    "core": false,
-   "result": ""
+   "result": "L"
   },
   {
    "week": 15,
@@ -12385,7 +12079,7 @@
    "kickoff": "Sun 1:00 PM",
    "reason": "Stacked box",
    "core": false,
-   "result": ""
+   "result": "L"
   },
   {
    "week": 15,
@@ -12394,7 +12088,7 @@
    "kickoff": "Sun 1:00 PM",
    "reason": "Stacked box",
    "core": false,
-   "result": ""
+   "result": "L"
   },
   {
    "week": 15,
@@ -12403,7 +12097,7 @@
    "kickoff": "Sun 1:00 PM",
    "reason": "Stacked box",
    "core": false,
-   "result": ""
+   "result": "W"
   },
   {
    "week": 15,
@@ -12412,16 +12106,7 @@
    "kickoff": "Sun 1:00 PM",
    "reason": "Tough run defense",
    "core": false,
-   "result": ""
-  },
-  {
-   "week": 15,
-   "game": "JAX @ HOU",
-   "pick": "Kayshon Boutte Under 11.5 receiving yards (-108)",
-   "kickoff": "Sun 1:00 PM",
-   "reason": "Two-high safeties",
-   "core": false,
-   "result": ""
+   "result": "W"
   },
   {
    "week": 15,
@@ -12430,7 +12115,7 @@
    "kickoff": "Sun 1:00 PM",
    "reason": "Two-high safeties",
    "core": false,
-   "result": ""
+   "result": "L"
   },
   {
    "week": 15,
@@ -12439,7 +12124,7 @@
    "kickoff": "Sun 1:00 PM",
    "reason": "Two-high safeties",
    "core": false,
-   "result": ""
+   "result": "W"
   },
   {
    "week": 15,
@@ -12448,7 +12133,7 @@
    "kickoff": "Sun 1:00 PM",
    "reason": "Tough run defense",
    "core": false,
-   "result": ""
+   "result": "W"
   },
   {
    "week": 15,
@@ -12457,7 +12142,7 @@
    "kickoff": "Sun 1:00 PM",
    "reason": "Stacked box",
    "core": false,
-   "result": ""
+   "result": "W"
   },
   {
    "week": 15,
@@ -12466,7 +12151,7 @@
    "kickoff": "Sun 1:00 PM",
    "reason": "Two-high safeties",
    "core": false,
-   "result": ""
+   "result": "W"
   },
   {
    "week": 15,
@@ -12475,7 +12160,7 @@
    "kickoff": "Sun 1:00 PM",
    "reason": "Two-high safeties",
    "core": false,
-   "result": ""
+   "result": "W"
   },
   {
    "week": 15,
@@ -12484,7 +12169,7 @@
    "kickoff": "Sun 1:00 PM",
    "reason": "Tough run defense",
    "core": false,
-   "result": ""
+   "result": "L"
   },
   {
    "week": 15,
@@ -12493,7 +12178,7 @@
    "kickoff": "Sun 1:00 PM",
    "reason": "Stacked box",
    "core": false,
-   "result": ""
+   "result": "L"
   },
   {
    "week": 15,
@@ -12502,7 +12187,7 @@
    "kickoff": "Sun 1:00 PM",
    "reason": "Two-high safeties",
    "core": false,
-   "result": ""
+   "result": "L"
   },
   {
    "week": 15,
@@ -12511,7 +12196,7 @@
    "kickoff": "Sun 1:00 PM",
    "reason": "Big underdog",
    "core": false,
-   "result": ""
+   "result": "L"
   },
   {
    "week": 15,
@@ -12520,7 +12205,7 @@
    "kickoff": "Sun 1:00 PM",
    "reason": "Big underdog",
    "core": false,
-   "result": ""
+   "result": "L"
   },
   {
    "week": 15,
@@ -12529,30 +12214,12 @@
    "kickoff": "Sun 1:00 PM",
    "reason": "Two-high safeties",
    "core": false,
-   "result": ""
-  },
-  {
-   "week": 15,
-   "game": "MIA @ GB",
-   "pick": "Ollie Gordon II Under 14.5 rush attempts (+102)",
-   "kickoff": "Sun 1:00 PM",
-   "reason": "Big underdog",
-   "core": false,
-   "result": ""
-  },
-  {
-   "week": 15,
-   "game": "MIA @ GB",
-   "pick": "Ollie Gordon II Under 60.5 rushing yards (-111)",
-   "kickoff": "Sun 1:00 PM",
-   "reason": "Big underdog",
-   "core": false,
-   "result": ""
+   "result": "W"
   },
   {
    "week": 15,
    "game": "NE @ KC",
-   "pick": "Rhamondre Stevenson Under 13.5 rush attempts (-118)",
+   "pick": "Rhamondre Stevenson Under 14.5 rush attempts (-128)",
    "kickoff": "Mon 8:15 PM",
    "reason": "Tough run defense + Big underdog",
    "core": false,
@@ -12561,7 +12228,7 @@
   {
    "week": 15,
    "game": "NE @ KC",
-   "pick": "Rhamondre Stevenson Under 44.5 rushing yards (-114)",
+   "pick": "Rhamondre Stevenson Under 49.5 rushing yards (-112)",
    "kickoff": "Mon 8:15 PM",
    "reason": "Stacked box + Big underdog",
    "core": false,
@@ -12579,7 +12246,7 @@
   {
    "week": 15,
    "game": "NE @ KC",
-   "pick": "Tommy DeVito Under 14.5 rushing yards (-110)",
+   "pick": "Tommy DeVito Under 14.5 rushing yards (-109)",
    "kickoff": "Mon 8:15 PM",
    "reason": "Big underdog",
    "core": false,
@@ -12588,7 +12255,7 @@
   {
    "week": 15,
    "game": "NE @ KC",
-   "pick": "TreVeyon Henderson Under 15.5 rushing yards (-114)",
+   "pick": "TreVeyon Henderson Under 17.5 rushing yards (-115)",
    "kickoff": "Mon 8:15 PM",
    "reason": "Stacked box + Big underdog",
    "core": false,
@@ -12601,7 +12268,7 @@
    "kickoff": "Sun 1:00 PM",
    "reason": "Stacked box + Big underdog",
    "core": false,
-   "result": ""
+   "result": "L"
   },
   {
    "week": 15,
@@ -12610,7 +12277,7 @@
    "kickoff": "Sun 1:00 PM",
    "reason": "Big underdog",
    "core": false,
-   "result": ""
+   "result": "W"
   },
   {
    "week": 15,
@@ -12619,7 +12286,7 @@
    "kickoff": "Sun 1:00 PM",
    "reason": "Big underdog",
    "core": false,
-   "result": ""
+   "result": "W"
   },
   {
    "week": 15,
@@ -12628,34 +12295,7 @@
    "kickoff": "Sun 1:00 PM",
    "reason": "Stacked box + Big underdog",
    "core": false,
-   "result": ""
-  },
-  {
-   "week": 15,
-   "game": "NYJ @ ARI",
-   "pick": "Adonai Mitchell Under 39.5 receiving yards (-112)",
-   "kickoff": "Sun 4:05 PM",
-   "reason": "Two-high safeties",
-   "core": false,
-   "result": ""
-  },
-  {
-   "week": 15,
-   "game": "NYJ @ ARI",
-   "pick": "Bam Knight Under 18.5 rushing yards (+215)",
-   "kickoff": "Sun 4:05 PM",
-   "reason": "Stacked box",
-   "core": false,
-   "result": ""
-  },
-  {
-   "week": 15,
-   "game": "NYJ @ ARI",
-   "pick": "Tyler Allgeier Under 54.5 rushing yards (-112)",
-   "kickoff": "Sun 4:05 PM",
-   "reason": "Stacked box",
-   "core": false,
-   "result": ""
+   "result": "L"
   },
   {
    "week": 15,
