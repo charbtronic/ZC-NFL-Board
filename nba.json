@@ -2,9 +2,9 @@
  "title": "ZC's The Board",
  "sport": "NBA",
  "disclaimer": "Picks come from many models voting on each game, built on NBA results since 2007. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 20, 2026 7:31 PM ET",
+ "updated": "Dec 21, 2026 6:08 PM ET",
  "season": 2027,
- "today": "2026-12-20",
+ "today": "2026-12-21",
  "plays": [
   {
    "date": "2026-12-10",
@@ -241,11 +241,11 @@
    "tip": "Sun 8:00 PM",
    "pick": "BOS -8.5",
    "bet": "Spread",
-   "result": null,
+   "result": "L",
    "families": [
     "Line movement"
    ],
-   "units": null
+   "units": 0.0
   },
   {
    "date": "2026-12-20",
@@ -253,17 +253,41 @@
    "tip": "Sun 10:00 PM",
    "pick": "IND -5.5",
    "bet": "Spread",
-   "result": null,
+   "result": "W",
    "families": [
     "Line movement"
    ],
-   "units": null
+   "units": 0.0
   },
   {
    "date": "2026-12-20",
    "game": "GSW @ MIL",
    "tip": "Sun 8:00 PM",
    "pick": "MIL +3.5",
+   "bet": "Spread",
+   "result": "L",
+   "families": [
+    "Line movement"
+   ],
+   "units": 0.0
+  },
+  {
+   "date": "2026-12-20",
+   "game": "OKC @ ATL",
+   "tip": "Sun 7:00 PM",
+   "pick": "Over 228.5",
+   "bet": "Total",
+   "result": "W",
+   "families": [
+    "Short handed games over"
+   ],
+   "units": 0.0
+  },
+  {
+   "date": "2026-12-21",
+   "game": "POR @ BKN",
+   "tip": "Mon 7:30 PM",
+   "pick": "POR -9.5",
    "bet": "Spread",
    "result": null,
    "families": [
@@ -272,10 +296,82 @@
    "units": null
   },
   {
-   "date": "2026-12-20",
-   "game": "OKC @ ATL",
-   "tip": "Sun 7:00 PM",
-   "pick": "Over 228.5",
+   "date": "2026-12-21",
+   "game": "NYK @ CLE",
+   "tip": "Mon 7:00 PM",
+   "pick": "NYK +1.5",
+   "bet": "Spread",
+   "result": null,
+   "families": [
+    "Rested team vs back to back"
+   ],
+   "units": null
+  },
+  {
+   "date": "2026-12-21",
+   "game": "DEN @ LAC",
+   "tip": "Mon 10:30 PM",
+   "pick": "DEN -11.5",
+   "bet": "Spread",
+   "result": null,
+   "families": [
+    "Line movement"
+   ],
+   "units": null
+  },
+  {
+   "date": "2026-12-21",
+   "game": "CHI @ MIA",
+   "tip": "Mon 7:30 PM",
+   "pick": "CHI +7.5",
+   "bet": "Spread",
+   "result": null,
+   "families": [
+    "Line movement"
+   ],
+   "units": null
+  },
+  {
+   "date": "2026-12-21",
+   "game": "PHX @ MIN",
+   "tip": "Mon 8:00 PM",
+   "pick": "MIN -8.5",
+   "bet": "Spread",
+   "result": null,
+   "families": [
+    "Rested team vs back to back"
+   ],
+   "units": null
+  },
+  {
+   "date": "2026-12-21",
+   "game": "MIL @ SAS",
+   "tip": "Mon 8:00 PM",
+   "pick": "MIL +11.5",
+   "bet": "Spread",
+   "result": null,
+   "families": [
+    "Line movement"
+   ],
+   "units": null
+  },
+  {
+   "date": "2026-12-21",
+   "game": "SAC @ ORL",
+   "tip": "Mon 7:00 PM",
+   "pick": "Over 216.5",
+   "bet": "Total",
+   "result": null,
+   "families": [
+    "Short handed games over"
+   ],
+   "units": null
+  },
+  {
+   "date": "2026-12-21",
+   "game": "MIL @ SAS",
+   "tip": "Mon 8:00 PM",
+   "pick": "Over 223.5",
    "bet": "Total",
    "result": null,
    "families": [
