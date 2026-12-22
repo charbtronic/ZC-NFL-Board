@@ -1,7 +1,7 @@
 {
  "title": "ZC's The Board",
  "disclaimer": "Picks come from many models voting on each game, built on decades of NFL results. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 21, 2026 6:06 PM EST",
+ "updated": "Dec 22, 2026 11:35 AM EST",
  "season": 2026,
  "current_week": 15,
  "weeks": [
@@ -2985,14 +2985,14 @@
    "game": "NE @ KC",
    "kickoff": "Mon 8:15 PM",
    "pick": "Under 36.5",
-   "result": null,
+   "result": "L",
    "strength": "Pick",
    "bet": "Total",
    "ml": null,
    "families": [
     "Weather"
    ],
-   "units": null
+   "units": -1.0
   }
  ],
  "teaser_legs": [
@@ -3893,7 +3893,7 @@
    "kickoff": "Mon 8:15 PM",
    "pick": "Under 42.5",
    "reason": "Winds around 20 mph expected",
-   "result": null,
+   "result": "L",
    "label": "Teaser: windy under",
    "rate": 0.73,
    "from": "Under 36.5"
@@ -3902,9 +3902,9 @@
  "record": {
   "all": {
    "w": 113,
-   "l": 93,
+   "l": 94,
    "p": 3,
-   "units": 9.8,
+   "units": 8.8,
    "form": {
     "label": "Hot",
     "recent": "13-7 last 20",
@@ -3967,25 +3967,12 @@
    "label": "Weather",
    "strength": "Pick",
    "w": 12,
-   "l": 15,
+   "l": 16,
    "p": 0,
-   "units": -4.1,
+   "units": -5.1,
    "form": {
     "label": "Steady",
     "recent": "10-10 last 20",
-    "run": 2
-   }
-  },
-  {
-   "label": "Week 1",
-   "strength": "Pick",
-   "w": 6,
-   "l": 8,
-   "p": 0,
-   "units": -2.5,
-   "form": {
-    "label": null,
-    "recent": null,
     "run": 0
    }
   },
@@ -3996,6 +3983,19 @@
    "l": 5,
    "p": 1,
    "units": 3.2,
+   "form": {
+    "label": null,
+    "recent": null,
+    "run": 0
+   }
+  },
+  {
+   "label": "Week 1",
+   "strength": "Pick",
+   "w": 6,
+   "l": 8,
+   "p": 0,
+   "units": -2.5,
    "form": {
     "label": null,
     "recent": null,
@@ -4110,7 +4110,7 @@
    "label": "Teaser: windy under",
    "strength": "Teaser",
    "w": 5,
-   "l": 2,
+   "l": 3,
    "p": 0,
    "units": 0,
    "form": {
@@ -4122,13 +4122,13 @@
   {
    "label": "Prop: Big underdog",
    "strength": "Prop",
-   "w": 199,
-   "l": 160,
+   "w": 200,
+   "l": 163,
    "p": 0,
    "units": 0.0,
    "form": {
-    "label": "Hot",
-    "recent": "12-8 last 20",
+    "label": "Steady",
+    "recent": "10-10 last 20",
     "run": 2
    }
   },
@@ -4149,12 +4149,12 @@
    "label": "Prop: Stacked box",
    "strength": "Prop",
    "w": 144,
-   "l": 129,
+   "l": 131,
    "p": 0,
    "units": 0.0,
    "form": {
     "label": "Steady",
-    "recent": "10-10 last 20",
+    "recent": "9-11 last 20",
     "run": 0
    }
   },
@@ -4162,12 +4162,12 @@
    "label": "Prop: Tough run defense",
    "strength": "Prop",
    "w": 105,
-   "l": 72,
+   "l": 73,
    "p": 0,
    "units": 0.0,
    "form": {
     "label": "Hot",
-    "recent": "14-6 last 20",
+    "recent": "13-7 last 20",
     "run": 2
    }
   },
@@ -4175,12 +4175,12 @@
    "label": "Prop: Two-high safeties",
    "strength": "Prop",
    "w": 77,
-   "l": 56,
+   "l": 57,
    "p": 0,
    "units": 0.0,
    "form": {
-    "label": "Hot",
-    "recent": "12-8 last 20",
+    "label": "Steady",
+    "recent": "11-9 last 20",
     "run": 0
    }
   }
@@ -4400,9 +4400,9 @@
    "week": 15,
    "all": {
     "w": 12,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "units": 5.9
+    "units": 4.9
    },
    "teasers": {
     "w": 2,
@@ -12223,7 +12223,7 @@
    "kickoff": "Mon 8:15 PM",
    "reason": "Stacked box + Big underdog",
    "core": false,
-   "result": ""
+   "result": "L"
   },
   {
    "week": 15,
@@ -12232,7 +12232,7 @@
    "kickoff": "Mon 8:15 PM",
    "reason": "Tough run defense + Big underdog",
    "core": false,
-   "result": ""
+   "result": "L"
   },
   {
    "week": 15,
@@ -12241,7 +12241,7 @@
    "kickoff": "Mon 8:15 PM",
    "reason": "Stacked box + Big underdog",
    "core": false,
-   "result": ""
+   "result": "L"
   },
   {
    "week": 15,
@@ -12250,7 +12250,7 @@
    "kickoff": "Mon 8:15 PM",
    "reason": "Two-high safeties",
    "core": false,
-   "result": ""
+   "result": "L"
   },
   {
    "week": 15,
@@ -12259,16 +12259,7 @@
    "kickoff": "Mon 8:15 PM",
    "reason": "Big underdog",
    "core": false,
-   "result": ""
-  },
-  {
-   "week": 15,
-   "game": "NE @ KC",
-   "pick": "TreVeyon Henderson Under 17.5 rushing yards (-115)",
-   "kickoff": "Mon 8:15 PM",
-   "reason": "Stacked box + Big underdog",
-   "core": false,
-   "result": ""
+   "result": "W"
   },
   {
    "week": 15,
