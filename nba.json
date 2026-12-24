@@ -2,9 +2,9 @@
  "title": "ZC's The Board",
  "sport": "NBA",
  "disclaimer": "Picks come from many models voting on each game, built on NBA results since 2007. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 22, 2026 11:56 AM ET",
+ "updated": "Dec 24, 2026 12:49 AM ET",
  "season": 2027,
- "today": "2026-12-22",
+ "today": "2026-12-24",
  "plays": [
   {
    "date": "2026-12-10",
@@ -385,11 +385,11 @@
    "tip": "Tue 8:00 PM",
    "pick": "OKC -1.5",
    "bet": "Spread",
-   "result": null,
+   "result": "L",
    "families": [
     "Line movement"
    ],
-   "units": null
+   "units": 0.0
   },
   {
    "date": "2026-12-22",
@@ -397,11 +397,11 @@
    "tip": "Tue 7:00 PM",
    "pick": "WAS -1.5",
    "bet": "Spread",
-   "result": null,
+   "result": "W",
    "families": [
     "Line movement"
    ],
-   "units": null
+   "units": 0.0
   }
  ]
 }
