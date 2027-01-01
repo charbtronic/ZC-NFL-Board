@@ -1,7 +1,7 @@
 {
  "title": "ZC's The Board",
  "disclaimer": "Picks come from many models voting on each game, built on decades of NFL results. For fun, not guaranteed. Every pick is tracked, wins and losses.",
- "updated": "Dec 31, 2026 6:41 PM EST",
+ "updated": "Jan 1, 2027 12:09 PM EST",
  "season": 2026,
  "current_week": 17,
  "weeks": [
@@ -1985,12 +1985,13 @@
    "week": 17,
    "game": "PHI @ SF",
    "kickoff": "Sun 4:25 PM",
-   "pick": "Under 39.5",
+   "pick": "Under 38.5",
    "result": null,
    "strength": "Pick",
    "bet": "Total",
    "ml": null,
    "families": [
+    "Line move",
     "Weather"
    ],
    "units": null
@@ -3056,7 +3057,7 @@
    "game": "DET @ CHI",
    "kickoff": "Sun 4:25 PM",
    "pick": "Under 55.5",
-   "reason": "Winds around 15 mph expected",
+   "reason": "Winds around 20 mph expected",
    "result": null,
    "label": "Teaser: windy under",
    "rate": 0.73,
@@ -3141,19 +3142,6 @@
    }
   },
   {
-   "label": "Week 1",
-   "strength": "Pick",
-   "w": 4,
-   "l": 0,
-   "p": 0,
-   "units": 3.6,
-   "form": {
-    "label": "Hot",
-    "recent": "4-0",
-    "run": 4
-   }
-  },
-  {
    "label": "Schedule",
    "strength": "Pick",
    "w": 3,
@@ -3164,6 +3152,19 @@
     "label": null,
     "recent": null,
     "run": 2
+   }
+  },
+  {
+   "label": "Week 1",
+   "strength": "Pick",
+   "w": 4,
+   "l": 0,
+   "p": 0,
+   "units": 3.6,
+   "form": {
+    "label": "Hot",
+    "recent": "4-0",
+    "run": 4
    }
   },
   {
@@ -3248,13 +3249,13 @@
    "label": "Prop: Big underdog",
    "strength": "Prop",
    "w": 85,
-   "l": 60,
+   "l": 62,
    "p": 0,
    "units": 0.0,
    "form": {
     "label": "Hot",
-    "recent": "14-6 last 20",
-    "run": 1
+    "recent": "12-8 last 20",
+    "run": 0
    }
   },
   {
@@ -3273,14 +3274,14 @@
   {
    "label": "Prop: Tough run defense",
    "strength": "Prop",
-   "w": 114,
+   "w": 116,
    "l": 78,
    "p": 0,
    "units": 0.0,
    "form": {
     "label": "Hot",
     "recent": "13-7 last 20",
-    "run": 1
+    "run": 3
    }
   },
   {
@@ -7869,7 +7870,7 @@
   {
    "week": 17,
    "game": "BUF @ MIA",
-   "pick": "Kyle McCord Over 180.5 passing yards (-114)",
+   "pick": "Kyle McCord Over 180.5 passing yards (-113)",
    "kickoff": "Sun 1:00 PM",
    "reason": "Blitz matchup",
    "core": true,
@@ -7878,7 +7879,7 @@
   {
    "week": 17,
    "game": "DEN @ NE",
-   "pick": "Tommy DeVito Over 175.5 passing yards (-114)",
+   "pick": "Tommy DeVito Over 176.5 passing yards (-115)",
    "kickoff": "Sun 8:20 PM",
    "reason": "Blitz matchup",
    "core": true,
@@ -7887,7 +7888,7 @@
   {
    "week": 17,
    "game": "HOU @ GB",
-   "pick": "C.J. Stroud Over 221.5 passing yards (-115)",
+   "pick": "C.J. Stroud Over 224.5 passing yards (-113)",
    "kickoff": "Mon 8:15 PM",
    "reason": "Blitz matchup",
    "core": true,
@@ -7896,7 +7897,7 @@
   {
    "week": 17,
    "game": "LAR @ TB",
-   "pick": "Matthew Stafford Over 216.5 passing yards (-114)",
+   "pick": "Matthew Stafford Over 215.5 passing yards (-114)",
    "kickoff": "Sun 1:00 PM",
    "reason": "Blitz matchup",
    "core": true,
@@ -7905,7 +7906,7 @@
   {
    "week": 17,
    "game": "MIN @ NYJ",
-   "pick": "Kirk Cousins Over 232.5 passing yards (-114)",
+   "pick": "Kirk Cousins Over 229.5 passing yards (-114)",
    "kickoff": "Sun 1:00 PM",
    "reason": "Blitz matchup",
    "core": true,
@@ -7914,7 +7915,7 @@
   {
    "week": 17,
    "game": "WSH @ JAX",
-   "pick": "Jayden Daniels Over 204.5 passing yards (-114)",
+   "pick": "Jayden Daniels Over 205.5 passing yards (-114)",
    "kickoff": "Sat 4:30 PM",
    "reason": "Blitz matchup",
    "core": true,
@@ -7927,7 +7928,7 @@
    "kickoff": "Thu 8:15 PM",
    "reason": "Tough run defense",
    "core": false,
-   "result": ""
+   "result": "W"
   },
   {
    "week": 17,
@@ -7936,7 +7937,7 @@
    "kickoff": "Thu 8:15 PM",
    "reason": "Big underdog",
    "core": false,
-   "result": ""
+   "result": "L"
   },
   {
    "week": 17,
@@ -7945,7 +7946,7 @@
    "kickoff": "Thu 8:15 PM",
    "reason": "Big underdog",
    "core": false,
-   "result": ""
+   "result": "L"
   },
   {
    "week": 17,
@@ -7954,12 +7955,12 @@
    "kickoff": "Thu 8:15 PM",
    "reason": "Tough run defense",
    "core": false,
-   "result": ""
+   "result": "W"
   },
   {
    "week": 17,
    "game": "BUF @ MIA",
-   "pick": "James Cook Under 18.5 rush attempts (-109)",
+   "pick": "James Cook Under 18.5 rush attempts (-119)",
    "kickoff": "Sun 1:00 PM",
    "reason": "Tough run defense",
    "core": false,
@@ -7968,7 +7969,7 @@
   {
    "week": 17,
    "game": "BUF @ MIA",
-   "pick": "Kevin Coleman Jr. Under 12.5 receiving yards (-110)",
+   "pick": "Kevin Coleman Jr. Under 13.5 receiving yards (-110)",
    "kickoff": "Sun 1:00 PM",
    "reason": "Two-high safeties",
    "core": false,
@@ -7977,7 +7978,7 @@
   {
    "week": 17,
    "game": "BUF @ MIA",
-   "pick": "Ollie Gordon II Under 13.5 rush attempts (-126)",
+   "pick": "Ollie Gordon II Under 13.5 rush attempts (-114)",
    "kickoff": "Sun 1:00 PM",
    "reason": "Big underdog",
    "core": false,
@@ -7986,7 +7987,7 @@
   {
    "week": 17,
    "game": "DET @ CHI",
-   "pick": "D'Andre Swift Under 17.5 rush attempts (-111)",
+   "pick": "D'Andre Swift Under 17.5 rush attempts (-115)",
    "kickoff": "Sun 4:25 PM",
    "reason": "Tough run defense",
    "core": false,
@@ -7994,8 +7995,17 @@
   },
   {
    "week": 17,
+   "game": "DET @ CHI",
+   "pick": "Jahmyr Gibbs Under 19.5 rush attempts (-131)",
+   "kickoff": "Sun 4:25 PM",
+   "reason": "Big underdog",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 17,
    "game": "IND @ CLE",
-   "pick": "Jonathan Taylor Under 13.5 rush attempts (-104)",
+   "pick": "Jonathan Taylor Under 13.5 rush attempts (-105)",
    "kickoff": "Sun 1:00 PM",
    "reason": "Big underdog",
    "core": false,
@@ -8022,7 +8032,7 @@
   {
    "week": 17,
    "game": "KC @ LAC",
-   "pick": "Justin Herbert Under 4.5 rush attempts (+120)",
+   "pick": "Justin Herbert Under 4.5 rush attempts (+110)",
    "kickoff": "Sat 8:00 PM",
    "reason": "Big underdog",
    "core": false,
@@ -8031,7 +8041,7 @@
   {
    "week": 17,
    "game": "KC @ LAC",
-   "pick": "Omarion Hampton Under 15.5 rush attempts (-110)",
+   "pick": "Omarion Hampton Under 15.5 rush attempts (-106)",
    "kickoff": "Sat 8:00 PM",
    "reason": "Tough run defense + Big underdog",
    "core": false,
@@ -8040,7 +8050,7 @@
   {
    "week": 17,
    "game": "KC @ LAC",
-   "pick": "Quentin Johnston Under 47.5 receiving yards (-114)",
+   "pick": "Quentin Johnston Under 45.5 receiving yards (-114)",
    "kickoff": "Sat 8:00 PM",
    "reason": "Two-high safeties",
    "core": false,
@@ -8049,7 +8059,7 @@
   {
    "week": 17,
    "game": "LAR @ TB",
-   "pick": "Sean Tucker Under 19.5 rush attempts (-137)",
+   "pick": "Sean Tucker Under 19.5 rush attempts (-126)",
    "kickoff": "Sun 1:00 PM",
    "reason": "Tough run defense",
    "core": false,
@@ -8058,7 +8068,7 @@
   {
    "week": 17,
    "game": "LAR @ TB",
-   "pick": "Ted Hurst III Under 31.5 receiving yards (-114)",
+   "pick": "Ted Hurst III Under 31.5 receiving yards (-113)",
    "kickoff": "Sun 1:00 PM",
    "reason": "Two-high safeties",
    "core": false,
@@ -8085,7 +8095,7 @@
   {
    "week": 17,
    "game": "PHI @ SF",
-   "pick": "Tank Bigsby Under 11.5 rush attempts (-115)",
+   "pick": "Tank Bigsby Under 11.5 rush attempts (-130)",
    "kickoff": "Sun 4:25 PM",
    "reason": "Tough run defense + Big underdog",
    "core": false,
@@ -8094,7 +8104,7 @@
   {
    "week": 17,
    "game": "PIT @ TEN",
-   "pick": "DK Metcalf Under 49.5 receiving yards (-114)",
+   "pick": "DK Metcalf Under 48.5 receiving yards (-114)",
    "kickoff": "Sun 1:00 PM",
    "reason": "Two-high safeties",
    "core": false,
@@ -8112,7 +8122,7 @@
   {
    "week": 17,
    "game": "PIT @ TEN",
-   "pick": "Tony Pollard Under 19.5 rush attempts (-123)",
+   "pick": "Tony Pollard Under 19.5 rush attempts (-125)",
    "kickoff": "Sun 1:00 PM",
    "reason": "Tough run defense",
    "core": false,
@@ -8121,7 +8131,7 @@
   {
    "week": 17,
    "game": "SEA @ CAR",
-   "pick": "Chuba Hubbard Under 17.5 rush attempts (-108)",
+   "pick": "Chuba Hubbard Under 17.5 rush attempts (-119)",
    "kickoff": "Sun 1:00 PM",
    "reason": "Tough run defense",
    "core": false,
@@ -8130,7 +8140,16 @@
   {
    "week": 17,
    "game": "WSH @ JAX",
-   "pick": "Bhayshul Tuten Under 14.5 rush attempts (-124)",
+   "pick": "Austin Ekeler Under 4.5 rush attempts (+112)",
+   "kickoff": "Sat 4:30 PM",
+   "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 17,
+   "game": "WSH @ JAX",
+   "pick": "Bhayshul Tuten Under 13.5 rush attempts (-107)",
    "kickoff": "Sat 4:30 PM",
    "reason": "Tough run defense",
    "core": false,
@@ -8139,7 +8158,7 @@
   {
    "week": 17,
    "game": "WSH @ JAX",
-   "pick": "J.K. Dobbins Under 9.5 rush attempts (-133)",
+   "pick": "J.K. Dobbins Under 8.5 rush attempts (+109)",
    "kickoff": "Sat 4:30 PM",
    "reason": "Tough run defense",
    "core": false,
@@ -8151,6 +8170,15 @@
    "pick": "Jacory Croskey-Merritt Under 14.5 rush attempts (-125)",
    "kickoff": "Sat 4:30 PM",
    "reason": "Tough run defense + Big underdog",
+   "core": false,
+   "result": ""
+  },
+  {
+   "week": 17,
+   "game": "WSH @ JAX",
+   "pick": "Jayden Daniels Under 5.5 rush attempts (-134)",
+   "kickoff": "Sat 4:30 PM",
+   "reason": "Big underdog",
    "core": false,
    "result": ""
   }
