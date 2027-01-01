@@ -94,6 +94,11 @@ const formTag = (f) => f && f.label ? `<span class="form ${f.label}" title="${es
 const recOf = (ps) => { const r = { w: 0, l: 0, p: 0, units: 0 };
   ps.forEach(p => { if (p.result === 'W') r.w++; else if (p.result === 'L') r.l++; else if (p.result === 'P') r.p++; if (p.result) r.units += p.units || 0; });
   r.units = Math.round(r.units * 10) / 10; return r; };
+// playoff rounds come through as weeks 19-22
+const ROUNDS = { 19: ['Wild Card', 'WC'], 20: ['Divisional Round', 'DIV'], 21: ['Conference Championships', 'CONF'], 22: ['Super Bowl', 'SB'] };
+const wkName = (w) => ROUNDS[w] ? ROUNDS[w][0] : `Week ${w}`;
+const wkPill = (w) => ROUNDS[w] ? ROUNDS[w][1] : `W${w}`;
+const wkSpan = (a, b) => ROUNDS[b] ? `${wkName(a)} to ${wkName(b)}` : `Weeks ${a} to ${b}`;
 const graded = (ps) => ps.filter(p => p.result);
 const TABS = [['picks', "This Week's Picks"], ['season', 'This Season'], ['teasers', 'Teasers'], ['record', 'Track Record']];
 
@@ -144,7 +149,7 @@ function viewHome(app) {
   const sp = recOf(D.plays.filter(p => !isTot(p))), tot = recOf(D.plays.filter(isTot));
   app.append($(`<div><h1>Pick a <span class="acc">sport</span></h1><div class="disclaimer">Model driven picks, every one tracked, wins and losses. For fun, not guaranteed.</div></div>`));
   const hub = $(`<div class="hub"></div>`);
-  const nfl = $(`<button class="hubcard"><div class="nm">NFL</div><div class="sub">${D.season} season · Week ${D.current_week}</div>
+  const nfl = $(`<button class="hubcard"><div class="nm">NFL</div><div class="sub">${D.season} season · ${wkName(D.current_week)}</div>
     <div class="rows"><div><b>${wk}</b> ${wk === 1 ? 'pick' : 'picks'} this week</div>
     <div class="mut">Against the spread ${recTxt(sp)} · Over/Unders ${recTxt(tot)}</div></div></button>`);
   nfl.onclick = () => go('nfl', 'picks');
@@ -270,7 +275,7 @@ function nbaRecord(app) {
 }
 
 function renderNFL(app) {
-  const head = { picks: `Week ${D.current_week}`, season: `${D.season} Season`, teasers: `Week ${state.week} Teasers`, props: `Week ${state.week} Player Props`, record: 'Track Record' }[state.tab];
+  const head = { picks: `${wkName(D.current_week)}`, season: `${D.season} Season`, teasers: `${wkName(state.week)} Teasers`, props: `${wkName(state.week)} Player Props`, record: 'Track Record' }[state.tab];
   app.append($(`<div><div class="kicker">NFL · ${D.season} season</div>
     <h1>${esc(head).replace(/(\d+)/, '<span class="acc">$1</span>')}</h1>
     <div class="meta">Updated ${esc(D.updated)}</div><div class="disclaimer">${esc(D.disclaimer)}</div></div>`));
@@ -283,7 +288,7 @@ function renderNFL(app) {
   app.append(tabs);
   if (state.tab === 'season' || state.tab === 'teasers' || state.tab === 'props') {
     const pills = $(`<div class="pills"></div>`);
-    D.weeks.forEach(w => { const b = $(`<button class="pill ${w === state.week ? 'on' : ''}">W${w}</button>`); b.onclick = () => { state.week = w; render(); }; pills.append(b); });
+    D.weeks.forEach(w => { const b = $(`<button class="pill ${w === state.week ? 'on' : ''}">${wkPill(w)}</button>`); b.onclick = () => { state.week = w; render(); }; pills.append(b); });
     app.append(pills);
   }
   ({ picks: viewThisWeek, season: viewSeason, teasers: viewTeasers, props: viewProps, record: viewRecord })[state.tab](app);
@@ -320,11 +325,11 @@ function viewSeason(app) {
   if (r.w + r.l + r.p) {
     const sp = recOf(ps.filter(p => p.bet === 'Spread')), ou = recOf(ps.filter(p => p.bet === 'Total'));
     app.append($(`<div class="stats">
-    <div class="stat"><div class="v">${recTxt(r)}</div><div class="l">Week ${state.week} · ${pct(r)}</div></div>
+    <div class="stat"><div class="v">${recTxt(r)}</div><div class="l">${wkName(state.week)} · ${pct(r)}</div></div>
     <div class="stat"><div class="v">${recTxt(sp)}</div><div class="l">Against the spread · ${pct(sp)}</div></div>
     <div class="stat"><div class="v">${recTxt(ou)}</div><div class="l">Over/Unders · ${pct(ou)}</div></div>
   </div>`)); }
-  else if (ps.length) app.append($(`<div class="tip">Week ${state.week} picks haven't been graded yet.</div>`));
+  else if (ps.length) app.append($(`<div class="tip">${wkName(state.week)} picks haven't been graded yet.</div>`));
   pickBlocks(app, ps, 'No picks this week.');
 }
 
@@ -333,7 +338,7 @@ function viewProps(app) {
   const all = D.prop_picks || [], ps = all.filter(p => p.week === state.week);
   const r = recOf(ps), season = recOf(all), core = recOf(all.filter(p => p.core));
   app.append($(`<div class="stats">
-    <div class="stat"><div class="v">${recTxt(r)}</div><div class="l">Week ${state.week} props · ${pct(r)}</div></div>
+    <div class="stat"><div class="v">${recTxt(r)}</div><div class="l">${wkName(state.week)} props · ${pct(r)}</div></div>
     <div class="stat"><div class="v" style="color:var(--accent)">${recTxt(season)}</div><div class="l">${D.season} props · ${pct(season)}</div></div>
     <div class="stat"><div class="v">${recTxt(core)}</div><div class="l">Best bets · ${pct(core)}</div></div>
   </div>`));
@@ -400,9 +405,9 @@ function viewRecord(app) {
   app.append($(`<div class="section">${D.season} season</div>`));
   const tz = recOf(D.teaser_legs.filter(t => t.rate >= 0.76));
   app.append($(`<div class="stats">${card(recOf(D.plays), 'All picks', true)}${card(recOf(sp), 'Against the spread', true)}${card(recOf(tot), 'Over/Unders', true)}${card(tz, 'Best teaser legs', true)}</div>`));
-  app.append($(`<div class="section">Last week <small>Week ${lw[0]}</small></div>`));
+  app.append($(`<div class="section">Last week <small>${wkName(lw[0])}</small></div>`));
   app.append($(periodCards(lw)));
-  app.append($(`<div class="section">Last month <small>Weeks ${lm[0]} to ${lm[lm.length - 1]}</small></div>`));
+  app.append($(`<div class="section">Last month <small>${wkSpan(lm[0], lm[lm.length - 1])}</small></div>`));
   app.append($(periodCards(lm)));
   const streak = (t) => { const m = /(\d+)-(\d+)/.exec(t.form && t.form.recent || ''); return m ? +m[1] / (+m[1] + +m[2]) : 0; };
   const shown = (t) => { const r = (t.form && t.form.recent) || ''; return /last \d+/.test(r) && streak(t) >= 0.7 ? r.replace(/ last \d+$/, '') : ((t.form && t.form.run) >= 4 ? t.form.run + '-0' : ''); };
